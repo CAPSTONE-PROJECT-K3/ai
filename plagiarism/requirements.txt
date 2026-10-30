@@ -1,0 +1,5 @@
+pypdf
+cryptography
+sentence-transformers
+scikit-learn
+numpy
