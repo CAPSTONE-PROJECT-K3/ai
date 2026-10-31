@@ -4,8 +4,8 @@ import numpy as np
 from sklearn.metrics.pairwise import cosine_similarity
 
 
-INPUT_FILE = Path("data/processed/embeddings.json")
-OUTPUT_FILE = Path("data/processed/similarity_checks.json")
+INPUT_FILE = Path("plagiarism/data/processed/embeddings.json")
+OUTPUT_FILE = Path("plagiarism/data/processed/similarity_checks.json")
 
 LOW_THRESHOLD = 0.50
 HIGH_THRESHOLD = 0.75
@@ -52,6 +52,9 @@ def main():
         for j, score in enumerate(similarity_matrix[i]):
 
             if i == j:
+                continue
+
+            if current_item["document_id"] == data[j]["document_id"]:
                 continue
 
             if score > best_score:

@@ -4,8 +4,8 @@ import json
 from sentence_transformers import SentenceTransformer
 
 
-INPUT_FILE = Path("data/processed/chunks.json")
-OUTPUT_FILE = Path("data/processed/embeddings.json")
+INPUT_FILE = Path("plagiarism/data/processed/chunks.json")
+OUTPUT_FILE = Path("plagiarism/data/processed/embeddings.json")
 
 MODEL_NAME = "all-MiniLM-L6-v2"
 

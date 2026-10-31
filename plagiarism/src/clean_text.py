@@ -2,8 +2,8 @@ from pathlib import Path
 import json
 import re
 
-INPUT_FILE = Path("data/processed/documents.json")
-OUTPUT_FILE = Path("data/processed/documents_clean.json")
+INPUT_FILE = Path("plagiarism/data/processed/documents.json")
+OUTPUT_FILE = Path("plagiarism/data/processed/documents_clean.json")
 
 
 def clean_text(text):
