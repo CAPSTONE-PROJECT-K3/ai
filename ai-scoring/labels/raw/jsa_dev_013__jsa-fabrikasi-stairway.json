@@ -1,0 +1,64 @@
+{
+  "file_name": "jsa_dev_013__jsa-fabrikasi-stairway.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 100,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 75,
+    "tanggap_darurat": 25
+  },
+  "elements_found": [
+    "identitas pekerjaan (nama pekerjaan, lokasi, tanggal atau nomor dokumen)",
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "penanggung jawab atau pelaksana pekerjaan",
+    "tanda tangan/persetujuan (disusun, diperiksa, disetujui)"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "Erection Steel Structure & Install Steel Structure"},
+      {"page": 1, "quote": "No. Registrasi JSA: JTB/JSA/BKT/ /21/"},
+      {"page": 1, "quote": "APD WAJIB :"},
+      {"page": 1, "quote": "Nama Person In Charge"},
+      {"page": 1, "quote": "Disiapkan Oleh"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 1, "quote": "Residual Risk"},
+      {"page": 13, "quote": "#Crane roboh saat"},
+      {"page": 15, "quote": "#Sacfolding roboh"},
+      {"page": 20, "quote": "Probability(PR) | x | Severity/consequence Keparahan | = | RiskRangking(RR) TingkatRisiko"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 9, "quote": "Set Outrigger full dan beri"},
+      {"page": 11, "quote": "diketinggian di atas 1,8 meter."},
+      {"page": 13, "quote": "#Pastikan SILO dan SIO dalam"},
+      {"page": 15, "quote": "#Pastikan FBH layak pakai dan"},
+      {"page": 5, "quote": "Ijin Kerja / PTW dan JSA"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 6, "quote": "yang tidak memiliki SIO."},
+      {"page": 13, "quote": "#Pastikan SILO dan SIO dalam"},
+      {"page": 14, "quote": "#Pastikan rigger dan team"},
+      {"page": 5, "quote": "Ijin Kerja / PTW dan JSA"}
+    ],
+    "tanggap_darurat": [
+      {"page": 13, "quote": "#Pastikan akses jalan tidak"},
+      {"page": 17, "quote": "#Jika merasa tidak enak badan"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "Semua 7 elemen ada: identitas (aktivitas erection steel structure, proyek Jambaran Tiung Biru, no. registrasi JSA, tanggal terbit 21 Mei 2021), 16 langkah kerja, bahaya per langkah, tindakan pengendalian, daftar APD wajib, Person in Charge/Supervisor, dan kolom Disiapkan/Direview/Diverifikasi/Disetujui oleh dengan kolom tanda tangan (boleh kosong). Skor 100 (7/7).",
+    "identifikasi_bahaya_risiko": "Bahaya, akibat, dan penyebab dicantumkan per langkah dan spesifik (crane roboh, beban jatuh/swing, jatuh dari ketinggian, scaffolding roboh, sengatan listrik, kebisingan impact, panas/UV). Ada penilaian terukur PR x SV = RR dengan kriteria probability/severity lengkap dan kolom Risiko Setelah Mitigasi (risiko sisa), mis. 4x4=H menjadi 3x2=M (diverifikasi di PDF hal. 13-14 karena kolom angka sebagian hilang di teks). Beberapa langkah (pengecekan padding plate, assembling) memakai bahaya cukup umum, tetapi tetap terkait langkahnya. Skor 100.",
+    "pengendalian_risiko_apd": "Pengendalian umumnya spesifik dan dapat dilaksanakan (landasan outrigger, tagline, flagman, batas angin 10 m/s, lifting plan, inspeksi/tagging alat angkat, FBH 100% tie off, barikade, manlift maks 2 orang), memakai administratif, rekayasa dan APD, serta PTW/JSA. Daftar APD wajib spesifik (FBH, earplug, goggles). Sebagian langkah masih berisi kontrol generik ('Lakukan pekerjaan dengan hati-hati', 'Gunakan APD sesuai aktifitas') sehingga konsistensi spesifisitas tidak penuh. Karena ragu antara 75 dan 100, dipilih 75.",
+    "kepatuhan_regulasi_standar": "Tidak ada rujukan regulasi dengan nomor/nama (tidak ada UU/Permenaker/ISO). Persyaratan kompetensi cukup spesifik: SIO/SILO operator aktif dan teregister, rigger dan tim erection kompeten, alat bantu angkat lolos inspeksi dan tagging, scaffolding fit for use, lifting plan dan izin kerja disetujui main contractor. Satu sisi spesifik, sisi lain tidak ada, maka 75.",
+    "tanggap_darurat": "Hanya disinggung sekilas: akses jalan tidak boleh terganggu untuk kondisi emergency, konsultasi ke dokter site, minta bantuan turun bila tidak enak badan. Tidak ada rescue plan kerja ketinggian, kontak darurat, titik kumpul, atau APAR/P3K. Skor 25."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "JSA erection struktur baja yang lengkap dengan matriks risiko dan risiko sisa, bahaya dan kontrol crane/ketinggian spesifik. Kelemahan utama: tidak ada rujukan regulasi bernomor dan hampir tidak ada aspek tanggap darurat. Teks hasil ekstraksi acak di beberapa halaman, angka risiko sisa diverifikasi lewat PDF."
+}

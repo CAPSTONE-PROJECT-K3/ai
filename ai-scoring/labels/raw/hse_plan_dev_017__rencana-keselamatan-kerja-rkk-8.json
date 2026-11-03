@@ -1,0 +1,70 @@
+{
+  "file_name": "hse_plan_dev_017__rencana-keselamatan-kerja-rkk-8.pdf",
+  "category": "hse_plan",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 50,
+    "kepatuhan_regulasi_standar": 75,
+    "tanggap_darurat": 75
+  },
+  "elements_found": [
+    "identitas proyek/kontraktor dan ruang lingkup pekerjaan",
+    "kebijakan K3/HSE",
+    "organisasi K3 beserta tugas dan tanggung jawab",
+    "identifikasi bahaya dan penilaian risiko",
+    "program K3",
+    "APD dan peralatan keselamatan",
+    "prosedur tanggap darurat",
+    "pelaporan/investigasi insiden atau pemantauan kinerja K3"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "REHABILITASI RUAS JALAN SUKABUMI (BAROS) - SAGARANTEN (ABT)"},
+      {"page": 2, "quote": "PAKTA KOMITMEN KESELAMATAN KONSTRUKSI"},
+      {"page": 3, "quote": "A. KEBIJAKAN K3"},
+      {"page": 13, "quote": "Menyedikan petugas K3 Sesuai dengan struktur organisasi yang diusulkan"},
+      {"page": 13, "quote": "Memberi rekomendasi dan pertimbangan kepada direktur mengenai masalah-masalah yang berkaitan dengan K3"},
+      {"page": 26, "quote": "TEBEL 2. PENGENDALIAN RESIKO, PENILAIAN RESIKO, SKALA PRIORITAS & PENANGGUNG JAWAB"},
+      {"page": 12, "quote": "Melakukan inspeksi secara rutin terhadap kondisi dan cara kerja berbahaya"},
+      {"page": 15, "quote": "Prosedur Tanggap Darurat Pengujian dan Evaluasi"},
+      {"page": 13, "quote": "Investigasi dan melaporkan kecelakaan, dan merekomendasikan sesuai kegiatannya"},
+      {"page": 18, "quote": "Tingkat penerapan elemen SMK3 minimal 80 %"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 4, "quote": "Terjadi Kemacetan Lalu Lintas, Terjadi Kecelakaan Lalu Lintas, Terkenaalat"},
+      {"page": 5, "quote": "Terkenamaterialhotmix>lukabakar"},
+      {"page": 9, "quote": "Runtuhnya Lereng Galian,"},
+      {"page": 26, "quote": "KEKERAPAN | KEPARAHAN | TINGKAT RISIKO"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 4, "quote": "(APD) (Safety Helmet , Masker, Safety Shoes, sarung tangan)"},
+      {"page": 9, "quote": "PadaPekerjaanPenggalianLerengdilakukanperkuatanTanah"},
+      {"page": 9, "quote": "Padapekerjaanpenggalianmenggunakanperalatanpenunjang"},
+      {"page": 26, "quote": "Prioritas3 | Substisusi | Pengawas Lapangan/Quality Engineer"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 11, "quote": "g. Peraturan Pemerintah Nomor 50 tahun 2012 tentang Penerapan SMK3"},
+      {"page": 3, "quote": "memenuhi persyaratan ISO 9001:2008, OHSAS 18001:2007 dan ISO 14001:2004"},
+      {"page": 2, "quote": "Menggunakan tenaga kerja kompeten bersertifikat"}
+    ],
+    "tanggap_darurat": [
+      {"page": 13, "quote": "Terjadi Kebakaran ataupun Terjadi Ledakan, Menghentikan Pekerjaan dan mematikan seluruh sumber daya ataupun bahan"},
+      {"page": 14, "quote": "Menghitung semua personil di titik Muster Point sesuai daftar yang ada."},
+      {"page": 14, "quote": "stretcher / tandu yang dibutuhkan"},
+      {"page": 15, "quote": "Emergency drill rutin dilakukan sesuai jadwal"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "8/8 elemen HSE Plan ada: lembar pengesahan/identitas proyek dan kontraktor, pakta komitmen dan kebijakan K3, struktur organisasi + tugas, tabel identifikasi bahaya dan penilaian risiko, program K3 (inspeksi, pelatihan), APD, prosedur tanggap darurat, serta investigasi kecelakaan dan sasaran/evaluasi kinerja K3. Anchor 100.",
+    "identifikasi_bahaya_risiko": "Bahaya diidentifikasi per jenis pekerjaan jalan (aspal, galian, beton, tulangan, pasangan batu) dan ada tabel penilaian kekerapan/keparahan/tingkat risiko (persen). Namun banyak bahaya generik dan berulang di hampir semua pekerjaan ('gangguan kesehatan akibat tidak memakai perlengkapan', 'terkena peralatan kerja', iritasi debu), penilaian di Tabel 2 tidak menyebut bahaya yang dinilai, memuat sisa salinan yang tidak relevan (hewan buas, arus air), dan tidak ada risiko sisa. Ragu antara 50 dan 75, dipilih 50.",
+    "pengendalian_risiko_apd": "Pengendalian hampir seluruhnya berupa kalimat yang sama: APD seragam (helmet, masker, safety shoes, sarung tangan) dan 'memasang rambu K3L sesuai SOP'. Ada beberapa kontrol spesifik (perkuatan tanah lereng, tangga pijakan dan tali pengaman, material jauh dari lintas pekerja, polis-line, peralatan di luar arus lintas) dan kolom hierarki (substitusi/rekayasa/APD), tetapi mayoritas generik/hanya APD, tanpa APD khusus (rompi, ear plug, dll) atau izin kerja. Anchor 50.",
+    "kepatuhan_regulasi_standar": "Rujukan regulasi spesifik dan relevan: UU 1/1970, UU 18/1999, Permen PU 09/PRT/M/2008, PP 50/2012, Permenaker PER.05/MEN/1996 dan PER.01/MEN/1980, serta ISO 9001/OHSAS 18001/ISO 14001. Persyaratan kompetensi hanya umum ('tenaga kerja kompeten bersertifikat', First Aider terlatih), tanpa sertifikasi/SIO/Ahli K3 yang spesifik. Anchor 75.",
+    "tanggap_darurat": "Ada prediksi dan prosedur untuk kecelakaan ringan/berat/fatal dan kebakaran/ledakan, peran per jabatan (Team Leader, HSE, Manajer Konstruksi, HRD), muster point, hitung personil, First Aid Kit, tandu, radio, evakuasi ke klinik/rumah sakit, drill rutin, serta bagian P3K rinci. Skenario cukup umum (tidak spesifik pekerjaan jalan, menyebut yard/klinik perusahaan) dan tidak ada daftar kontak darurat bernomor. Anchor 75."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "RK3K proyek rehabilitasi jalan dengan struktur lengkap dan rujukan regulasi spesifik, tetapi tabel bahaya dan pengendalian sebagian besar generik/berulang (APD seragam, rambu sesuai SOP). Teks tabel pada halaman 31-33 (Tabel 3) rusak karena ekstraksi tetapi tidak mengubah penilaian."
+}

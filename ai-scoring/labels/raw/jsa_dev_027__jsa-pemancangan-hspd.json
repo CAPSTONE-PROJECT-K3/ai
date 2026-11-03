@@ -1,0 +1,50 @@
+{
+  "file_name": "jsa_dev_027__jsa-pemancangan-hspd.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 25,
+    "tanggap_darurat": 25
+  },
+  "elements_found": [
+    "identitas pekerjaan",
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "penanggung jawab/pelaksana",
+    "tanda tangan/persetujuan"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "Aktifitas Pekerjaan"},
+      {"page": 1, "quote": "Person In Charge Name"},
+      {"page": 1, "quote": "Disetujui oleh,"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 2, "quote": "Crane terguling"},
+      {"page": 3, "quote": "Spunpilebergerakdan melukairigger"},
+      {"page": 4, "quote": "TerkenapercikanApidari pengelasan"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 2, "quote": "Cranedikawalolehsinyalman"},
+      {"page": 2, "quote": "Pasangstellplateuntuklandasancrane"},
+      {"page": 4, "quote": "SediakanAPARyangstandby"},
+      {"page": 1, "quote": "APDyangdipakai&digunakan"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/7 elemen ada: nama pekerjaan (Pemancangan pile HSPD) dan proyek (field nomor/tanggal/lokasi tersedia tetapi kosong), 13 langkah, kolom bahaya dan konsekuensi, rekomendasi keselamatan, daftar APD, Person In Charge (Robby F, Project Manager), serta blok Dibuat oleh/Diperiksa/Disetujui oleh dengan kolom Tanda Tangan.",
+    "identifikasi_bahaya_risiko": "Bahaya per langkah spesifik untuk pemancangan dengan crane (crane terguling, pile rubuh, sling putus, percikan api las, tersenggol HSPD) dan ada kolom konsekuensi. Tidak ada penilaian tingkat risiko (matriks/skor) maupun risiko sisa, sehingga anchor 50. Beberapa langkah sepele (pembersihan, markin titik).",
+    "pengendalian_risiko_apd": "Pengendalian spesifik untuk sebagian besar bahaya (signalman, stell plate, outrigger, safety line, pile stopper, kode sinyal rigger, APAR standby, APD khusus pengelasan) dengan campuran rekayasa, administratif, APD. Sebagian generik ('Menggunakan APD lengkap', 'prosedur pemancangan yang benar'); LOTO/PTW hanya disinggung sekilas ('JSA dan Work Permit'). Anchor 75.",
+    "kepatuhan_regulasi_standar": "Tidak ada regulasi atau standar, tidak ada persyaratan sertifikasi (SIO operator, sertifikat sling/crane). Hanya 'sesuai SOP' dan 'Work Permit' sekilas, sehingga anchor 25.",
+    "tanggap_darurat": "Tidak ada instruksi darurat, kontak darurat, titik kumpul atau rescue plan. Hanya APAR standby di area pengelasan yang disebut sekilas, anchor 25."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "JSA pemancangan HSPD dengan 13 langkah, bahaya, konsekuensi, dan rekomendasi spesifik, serta blok tanda tangan lengkap. Lemah pada penilaian risiko, rujukan regulasi/sertifikasi, dan tanggap darurat. Ekstraksi tabel kehilangan spasi tetapi isi terbaca."
+}

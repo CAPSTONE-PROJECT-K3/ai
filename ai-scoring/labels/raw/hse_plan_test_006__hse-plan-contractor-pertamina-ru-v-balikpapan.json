@@ -1,0 +1,66 @@
+{
+  "file_name": "hse_plan_test_006__hse-plan-contractor-pertamina-ru-v-balikpapan.pdf",
+  "category": "hse_plan",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 75,
+    "tanggap_darurat": 50
+  },
+  "elements_found": [
+    "identitas proyek/kontraktor dan ruang lingkup pekerjaan",
+    "kebijakan K3/HSE",
+    "organisasi K3 beserta tugas dan tanggung jawab",
+    "identifikasi bahaya dan penilaian risiko",
+    "program K3",
+    "APD dan peralatan keselamatan",
+    "prosedur tanggap darurat",
+    "pelaporan/investigasi insiden atau pemantauan kinerja K3"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "PENYEDIAAN TENAGA KERJA JASA PENUNJANG PEKERJAAN"},
+      {"page": 9, "quote": "KOMITMEN HSSE"},
+      {"page": 7, "quote": "STRUKTUR ORGANISASI PROYEK"},
+      {"page": 8, "quote": "Tugas dan Tanggung Jawab Personil"},
+      {"page": 4, "quote": "Draft Job Safety Analysis :"},
+      {"page": 10, "quote": "Program inspeksi yang direncanakan"},
+      {"page": 11, "quote": "Readiness Stock APD"},
+      {"page": 10, "quote": "b. Alur Pelaporan Keadaan Darurat"},
+      {"page": 12, "quote": "Key Performance Indicator (KPI)"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 4, "quote": "Potensi bahaya kelelahan (fatigue), Tertusuk benda tajam"},
+      {"page": 5, "quote": "Bahaya saat membersihkan AC (mesin pendingin ruangan)"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 4, "quote": "Yakinkan bahwa pekerja yang akan dipekerjakandalamkondisiFitToWork dengan hasil MCU dari ON Site clinic RUV"},
+      {"page": 5, "quote": "Pastikan kabel mesin vacum tidak terdapatsobekanatauluka"},
+      {"page": 6, "quote": "terutama sarung tangan karet"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 8, "quote": "Calon Ahli K3 Umum"},
+      {"page": 8, "quote": "SertifikatAK3Umum"},
+      {"page": 10, "quote": "InspeksiSIKA"}
+    ],
+    "tanggap_darurat": [
+      {"page": 11, "quote": "a. Daftar noomor telepon keadaan darurat"},
+      {"page": 11, "quote": "Namaruahsakityangdirujuk :RSPBBalikpapan"},
+      {"page": 11, "quote": "APAR | Ada | 9Unit"},
+      {"page": 7, "quote": "Posedur Keadaan darurat"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "8/8 elemen. Profil dan data proyek (jasa cleaning service di area Pertamina RU V), Komitmen HSSE bertanda tangan Direktur (kebijakan HSE dilampirkan), struktur organisasi proyek dan CV serta tugas petugas HSE, JSA dan potensi bahaya utama, program inspeksi, promosi, pemeriksaan kesehatan, stok APD dan alat keselamatan, alur pelaporan dan kontak keadaan darurat, program pelaporan insiden dan KPI. Beberapa isi masih kosong atau 'terlampir', tetapi elemen tetap ada. Skor 100.",
+    "identifikasi_bahaya_risiko": "Bahaya per tahap spesifik terhadap jasa cleaning (fatigue, terpeleset, debu, kabel vacuum cleaner, pembersihan AC, mesin pemotong rumput, bahan kimia pembersih, Covid-19) dan tahap persiapan/finishing. Namun tidak ada penilaian tingkat risiko: 'Resiko Kerja: High / Medium / Low' tidak dipilih, tidak ada matriks atau risiko sisa. Anchor 50 (tanpa penilaian risiko).",
+    "pengendalian_risiko_apd": "Pengendalian spesifik per bahaya dan multi tingkat: fit to work dan MCU, izin kerja disetujui HSSE, JSA di toolbox meeting, cek kabel vacuum, AC dimatikan atau dicabut, pengaman mesin pemotong rumput, protokol Covid-19, pengawasan safetyman, serta APD termasuk sarung tangan karet dan kacamata/sepatu safety. Sebagian generik (daftar APD sama untuk semua tahap, 'berperilaku kerja aman', bahan kimia hanya APD). Anchor 75.",
+    "kepatuhan_regulasi_standar": "Tidak ada rujukan regulasi dengan nomor (hanya 'peraturan PT Pertamina yang berlaku'). Ada prosedur/standar klien (SIKA, izin kerja HSSE RU V, daftar prosedur kerja) dan kompetensi spesifik petugas HSE (sertifikat Ahli K3 Umum). Tabel kompetensi pekerja kosong. Hanya satu sisi spesifik, anchor 75.",
+    "tanggap_darurat": "Ada daftar telepon darurat (direktur, safety officer, GS manager), rumah sakit rujukan (nama saja, nomor kosong), diagram alur pelaporan keadaan darurat (nama pejabat kosong), APAR 9 unit, body harness, dan 'Prosedur Keadaan darurat' hanya disebut di daftar prosedur. Tidak ada uraian prosedur, titik kumpul/evakuasi, P3K, drill, atau skenario spesifik. Anchor 50."
+  },
+  "text_quality": "baik",
+  "overall_note": "HSE Plan kontraktor jasa cleaning di Pertamina RU V yang lengkap strukturnya (8/8) dan JSA relevan, tetapi tanpa penilaian risiko, tanpa rujukan regulasi bernomor, dan tanggap darurat hanya kontak dan alur pelaporan. Banyak isian masih kosong."
+}

@@ -1,0 +1,113 @@
+{
+  "version": "v1",
+  "scale": [0, 25, 50, 75, 100],
+  "recommendation_thresholds": {
+    "QUALIFIED": 75,
+    "CONDITIONAL": 50
+  },
+  "risk_flag_by_score": {
+    "0": "CRITICAL",
+    "25": "HIGH",
+    "50": "MEDIUM",
+    "75": "LOW",
+    "100": "NONE"
+  },
+  "criteria": [
+    {
+      "key": "kelengkapan_dokumen",
+      "name": "Kelengkapan Dokumen",
+      "weight": 20,
+      "aliases": ["kelengkapan dokumen", "kelengkapan hse plan", "kelengkapan berkas"],
+      "description": "Keberadaan elemen wajib dokumen (bukan kualitas isinya).",
+      "elements": {
+        "hse_plan": [
+          "identitas proyek/kontraktor dan ruang lingkup pekerjaan",
+          "kebijakan K3/HSE yang ditandatangani pimpinan",
+          "organisasi K3 beserta tugas dan tanggung jawab",
+          "identifikasi bahaya dan penilaian risiko (HIRADC/IBPR/HIRA)",
+          "program K3 (induction, toolbox meeting, inspeksi, pelatihan)",
+          "APD dan peralatan keselamatan",
+          "prosedur tanggap darurat",
+          "pelaporan/investigasi insiden atau pemantauan kinerja K3 (KPI)"
+        ],
+        "jsa": [
+          "identitas pekerjaan (nama pekerjaan, lokasi, tanggal atau nomor dokumen)",
+          "urutan langkah kerja",
+          "potensi bahaya per langkah",
+          "pengendalian per bahaya",
+          "APD yang dibutuhkan",
+          "penanggung jawab atau pelaksana pekerjaan",
+          "tanda tangan/persetujuan (disusun, diperiksa, disetujui)"
+        ]
+      },
+      "anchors": {
+        "100": "Semua elemen wajib ada (HSE Plan 8/8, JSA 7/7).",
+        "75": "Kurang satu elemen (HSE Plan 7/8, JSA 6/7).",
+        "50": "Kurang dua sampai tiga elemen (HSE Plan 5-6/8, JSA 4-5/7).",
+        "25": "Hanya sebagian kecil elemen (HSE Plan 3-4/8, JSA 2-3/7).",
+        "0": "Elemen inti hampir tidak ada (HSE Plan <=2/8, JSA <=1/7) atau bukan dokumen JSA/HSE Plan."
+      },
+      "keywords": ["kebijakan", "policy", "organisasi", "struktur", "tanggung jawab", "responsibilit", "ruang lingkup", "scope", "lingkup pekerjaan", "proyek", "project", "lokasi", "tanggal", "disusun", "diperiksa", "disetujui", "prepared", "reviewed", "approved", "tanda tangan", "penanggung jawab", "pengawas", "supervisor", "langkah", "job step", "daftar isi"]
+    },
+    {
+      "key": "identifikasi_bahaya_risiko",
+      "name": "Identifikasi Bahaya & Penilaian Risiko",
+      "weight": 25,
+      "aliases": ["identifikasi bahaya & penilaian risiko", "identifikasi bahaya dan penilaian risiko", "manajemen risiko", "identifikasi bahaya"],
+      "description": "Kualitas identifikasi bahaya: spesifik terhadap langkah kerja/aktivitas, mencakup kategori bahaya utama pekerjaan, disertai penilaian tingkat risiko (matriks kemungkinan x keparahan) dan risiko sisa.",
+      "anchors": {
+        "100": "Bahaya spesifik untuk setiap langkah/aktivitas, kategori bahaya utama pekerjaan tercakup, ada penilaian risiko terukur (matriks/nilai/tingkat) dan risiko sisa.",
+        "75": "Bahaya spesifik untuk sebagian besar langkah dan ada penilaian risiko, tetapi risiko sisa tidak ada atau beberapa bahaya utama terlewat.",
+        "50": "Bahaya teridentifikasi tetapi banyak yang generik/berulang di semua langkah, atau tidak ada penilaian tingkat risiko sama sekali.",
+        "25": "Hanya daftar bahaya umum tanpa kaitan dengan langkah kerja dan tanpa penilaian risiko.",
+        "0": "Tidak ada identifikasi bahaya."
+      },
+      "keywords": ["bahaya", "hazard", "risiko", "risk", "potensi", "hiradc", "hira", "ibpr", "ibprp", "jsa", "job safety", "matriks", "matrix", "likelihood", "kemungkinan", "keparahan", "severity", "consequence", "konsekuensi", "tingkat risiko", "risk level", "risk rating", "residual", "risiko sisa", "aspek", "dampak", "terjatuh", "tersengat", "terbakar", "terjepit", "tertimpa", "ketinggian"]
+    },
+    {
+      "key": "pengendalian_risiko_apd",
+      "name": "Pengendalian Risiko & APD",
+      "weight": 25,
+      "aliases": ["pengendalian risiko & apd", "pengendalian risiko dan apd", "pengendalian risiko", "kapasitas teknis", "kapasitas teknis k3ll"],
+      "description": "Pengendalian yang spesifik dan dapat dilaksanakan untuk tiap bahaya, memakai hierarki pengendalian (eliminasi, substitusi, rekayasa, administratif, APD), APD spesifik sesuai bahaya, dan izin kerja/prosedur khusus (PTW, LOTO, gas test) bila relevan.",
+      "anchors": {
+        "100": "Setiap bahaya punya pengendalian spesifik yang dapat dilaksanakan, memakai lebih dari satu tingkat hierarki (rekayasa/administratif dan APD), APD disebut spesifik sesuai bahaya, izin kerja/prosedur khusus disebut bila relevan.",
+        "75": "Sebagian besar bahaya punya pengendalian spesifik; hierarki dipakai tetapi tidak konsisten atau sebagian APD masih generik.",
+        "50": "Pengendalian ada tetapi sebagian besar generik ('hati-hati', 'gunakan APD lengkap') atau hanya mengandalkan APD.",
+        "25": "Pengendalian sangat minim, hanya untuk sebagian kecil bahaya.",
+        "0": "Tidak ada pengendalian."
+      },
+      "keywords": ["pengendalian", "control", "mitigasi", "pencegahan", "tindakan", "apd", "ppe", "helm", "helmet", "safety shoes", "sepatu", "sarung tangan", "gloves", "kacamata", "goggle", "masker", "respirator", "body harness", "full body", "earplug", "eliminasi", "substitusi", "rekayasa", "engineering", "administratif", "administrative", "izin kerja", "permit", "ptw", "loto", "lock out", "gas test", "barikade", "barricade", "rambu", "inspeksi"]
+    },
+    {
+      "key": "kepatuhan_regulasi_standar",
+      "name": "Kepatuhan Regulasi & Standar",
+      "weight": 15,
+      "aliases": ["kepatuhan regulasi & standar", "kepatuhan regulasi dan standar", "kepatuhan regulasi", "kepatuhan k3"],
+      "description": "Rujukan ke regulasi/standar yang relevan (UU 1/1970, PP 50/2012 SMK3, Permenaker, Permen PUPR SMKK, ISO 45001/OHSAS 18001, standar klien) dan persyaratan kompetensi/sertifikasi personel atau peralatan (Ahli K3, SIO, SIA, riksa uji).",
+      "anchors": {
+        "100": "Merujuk regulasi/standar spesifik (nomor/nama) yang relevan dengan pekerjaan dan mensyaratkan kompetensi/sertifikasi personel atau peralatan secara spesifik.",
+        "75": "Salah satu dari keduanya disebut secara spesifik; yang lain hanya umum atau tidak ada.",
+        "50": "Hanya pernyataan umum tentang kepatuhan atau kompetensi ('sesuai peraturan yang berlaku', 'personel kompeten') tanpa rujukan spesifik.",
+        "25": "Hanya disinggung sekilas (misalnya satu kata 'sesuai SOP') tanpa konteks.",
+        "0": "Tidak ada rujukan regulasi, standar, maupun persyaratan kompetensi."
+      },
+      "keywords": ["undang-undang", "uu no", "uu nomor", "peraturan", "pp no", "pp nomor", "50 tahun 2012", "1 tahun 1970", "permenaker", "per.", "kepmenaker", "permen", "pupr", "smkk", "smk3", "iso 45001", "iso 14001", "ohsas", "18001", "standar", "standard", "regulasi", "regulation", "sertifikat", "sertifikasi", "certified", "certificate", "sio", "sia", "ahli k3", "ak3", "kompeten", "competent", "lisensi", "riksa uji", "sop", "prosedur"]
+    },
+    {
+      "key": "tanggap_darurat",
+      "name": "Kesiapsiagaan Tanggap Darurat",
+      "weight": 15,
+      "aliases": ["kesiapsiagaan tanggap darurat", "tanggap darurat", "keadaan darurat"],
+      "description": "HSE Plan: prosedur tanggap darurat, tim/struktur darurat, kontak darurat, jalur evakuasi dan titik kumpul, P3K/APAR/fasilitas medis, latihan (drill), skenario darurat sesuai pekerjaan. JSA: instruksi darurat terkait pekerjaan (rescue plan, APAR untuk hot work, kontak darurat, titik kumpul).",
+      "anchors": {
+        "100": "Prosedur darurat dengan skenario yang relevan dengan pekerjaan, sarana (kontak darurat, evakuasi/titik kumpul, P3K/APAR) dan peran/penanggung jawab.",
+        "75": "Prosedur dan sebagian besar sarana ada, tetapi skenario kurang spesifik terhadap pekerjaan.",
+        "50": "Hanya beberapa elemen (misalnya APAR dan titik kumpul) tanpa prosedur yang jelas.",
+        "25": "Hanya disebut sekilas ('siapkan P3K').",
+        "0": "Tidak ada aspek tanggap darurat."
+      },
+      "keywords": ["darurat", "emergency", "evakuasi", "evacuation", "titik kumpul", "muster", "assembly point", "p3k", "first aid", "apar", "fire extinguisher", "pemadam", "kebakaran", "fire", "rescue", "pertolongan", "ambulans", "ambulance", "rumah sakit", "hospital", "klinik", "kontak", "telepon", "nomor", "drill", "simulasi", "ert", "tim tanggap"]
+    }
+  ]
+}

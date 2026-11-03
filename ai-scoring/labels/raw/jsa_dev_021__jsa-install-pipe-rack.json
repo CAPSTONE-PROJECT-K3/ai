@@ -1,0 +1,60 @@
+{
+  "file_name": "jsa_dev_021__jsa-install-pipe-rack.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 75,
+    "tanggap_darurat": 25
+  },
+  "elements_found": [
+    "identitas pekerjaan",
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "penanggung jawab atau pelaksana pekerjaan",
+    "tanda tangan/persetujuan"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "JobDescription: Install pipe Rack"},
+      {"page": 1, "quote": "DATEISSUED"},
+      {"page": 1, "quote": "PPERequiredtodothisJob:"},
+      {"page": 2, "quote": "Pergunakansarungtangan"},
+      {"page": 5, "quote": "Disetujui oleh SHE PT.PG"},
+      {"page": 6, "quote": "WORK LEADER AND WORK TEAM TO CONFIRM SSP REVIEW HAS BEEN HELD, DISCUSSED AND UNDERSTOOD"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 3, "quote": "Kebakaran Peledakandarialat"},
+      {"page": 4, "quote": "Terpaparradiasidarisinar radiokatif"},
+      {"page": 4, "quote": "Kebocorantidakterdeteksi/ tidakdiketemukan"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 2, "quote": "Pakaialatyangsudahdiperiksadanadatandalulusinpeksi (taghijau)"},
+      {"page": 3, "quote": "pembasahanareakerjadenganfire , hoseyangtelahdisambungkandenganhydrant"},
+      {"page": 4, "quote": "Bebaskanarea/lokasiaktifitasradiografidaripekerja"},
+      {"page": 4, "quote": "Pressuregaugeharussesuaidengankebutuhandan"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 2, "quote": "Pastikanmobiltrailerdikemudikanolehsopiryangmempunyai SIMpolisidanSIMperusahaan"},
+      {"page": 2, "quote": "PastikanForklifthanyadioperasikanolehOperatoryang berpengalamandanmempunyaiSIO"},
+      {"page": 4, "quote": "mempunyaikualifikasisebagaipenetrandanradiografer"},
+      {"page": 1, "quote": "References:HSEStandardManual"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/7 dengan catatan banyak isian masih kosong. Ada nama pekerjaan (Install pipe Rack), area/unit (Project ROP Garnulasi II), tanggal terbit Januari 2009 (nomor dokumen masih titik-titik); 9 langkah kerja (penomoran tidak konsisten); bahaya dan pengendalian per langkah; daftar PPE required (kotak centang tidak ada yang dicentang di PDF) ditambah penyebutan sarung tangan dan APD yang diwajibkan di kolom pengendalian; Work Leader dan Work Team Member (tabel kosong); baris Dibuat/Diketahui/Ditinjau/Disetujui oleh dengan tanda tangan kosong (tetap dihitung ada).",
+    "identifikasi_bahaya_risiko": "Bahaya terkait langkah (kebakaran/peledakan kerja panas, paparan radiasi NDT, kebocoran dan kegagalan uji tekan, debu semen, terpukul alat), tetapi banyak butir berupa kesalahan administratif yang berulang ('Salah membaca gambar isometric', 'Salah menentukan...'). Tidak ada penilaian tingkat risiko sama sekali (tanpa matriks atau risiko sisa). Bahaya utama pemasangan pipe rack seperti jatuh dari ketinggian dan beban angkat/crane hampir tidak tercantum. Anchor 50.",
+    "pengendalian_risiko_apd": "Pengendalian untuk sebagian besar langkah cukup spesifik: work permit, gas detector bertag hijau, area diblokir, fire blanket, fire hose ke hydrant dan APAR untuk kerja panas, JSA Welding dan X-Ray, radius aman dengan survey meter, prosedur uji tekan bertahap dengan pressure gauge terkalibrasi, signboard dan barikade. APD sebagian besar generik ('Pakai APD yang diwajibkan', 'sarung tangan'), checklist PPE tidak diisi. Anchor 75.",
+    "kepatuhan_regulasi_standar": "Tidak ada regulasi bernomor; rujukan hanya 'HSE Standard Manual' dan 'regulasi, SOP' secara umum. Persyaratan kompetensi spesifik: sopir ber-SIM polisi dan SIM perusahaan, operator forklift ber-SIO, penetrant dan radiografer berkualifikasi, tag inspeksi alat, pressure gauge terkalibrasi, persetujuan pihak berwenang klien. Anchor 75."
+    ,
+    "tanggap_darurat": "Hanya perlengkapan pemadam untuk kerja panas (fire blanket, fire hose terhubung hydrant, APAR berfungsi) dan area radiografi dikosongkan. Tidak ada kontak darurat, titik kumpul, rescue plan, atau prosedur darurat. Anchor 25."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "JSA pemasangan pipe rack yang formatnya lengkap tetapi tanpa penilaian risiko dan dengan banyak bahaya berupa kesalahan prosedural; pengendalian dan persyaratan kompetensi (SIO, SIM, radiografer) cukup spesifik. Tanggap darurat hanya perlengkapan pemadam."
+}

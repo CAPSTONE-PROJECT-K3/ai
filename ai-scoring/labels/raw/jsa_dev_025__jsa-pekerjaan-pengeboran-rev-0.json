@@ -1,0 +1,53 @@
+{
+  "file_name": "jsa_dev_025__jsa-pekerjaan-pengeboran-rev-0.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 50,
+    "kepatuhan_regulasi_standar": 50,
+    "tanggap_darurat": 25
+  },
+  "elements_found": [
+    "identitas pekerjaan",
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "penanggung jawab atau pelaksana",
+    "tanda tangan/persetujuan"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "GEI-KLD-SFT-JSA-007"},
+      {"page": 1, "quote": "PreparedBy | ApprovedBy | AkcknowledgeBy"},
+      {"page": 1, "quote": "DilaksanakanOleh/ PIC"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 2, "quote": "Pengendaratidak kompeten"},
+      {"page": 4, "quote": "Terjepit Alat Bor"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 3, "quote": "Pasang garis pengaman / Rambu-Rambu K3 di areayang tidak aman"},
+      {"page": 4, "quote": "Pastikan peralatan yang digunakan dalam posisi amandan tidak mudah roboh"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 2, "quote": "Pastikan pengemudi memiliki lisence dan masih berlaku"}
+    ],
+    "tanggap_darurat": [
+      {"page": 3, "quote": "Pastikan P3K tersedia"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/7 elemen ada: judul pekerjaan, nomor dokumen, revisi, nomor kontrak; 6 langkah kerja; potensi bahaya dan tindakan pencegahan; APD disebut di kolom tindakan (helm, safety shoes, rompi, gloves); kolom PIC (PGAS); blok Prepared/Approved/Acknowledge By dengan kolom tanda tangan (sebagian kosong).",
+    "identifikasi_bahaya_risiko": "Bahaya teridentifikasi per langkah, tetapi banyak yang umum (terjatuh, tersandung, terpeleset berulang) dan tidak ada penilaian tingkat risiko maupun risiko sisa. Langkah inti pengeboran hanya memuat benda tajam, tertimpa peralatan, terpeleset, dan terjepit alat bor; tidak ada bahaya bising/listrik/lumpur bor. Anchor 50.",
+    "pengendalian_risiko_apd": "Langkah awal punya kontrol cukup spesifik (batas kecepatan, cek kendaraan, lisensi pengemudi, area disterilkan, rambu K3, JSA dan ijin kerja), tetapi langkah pengeboran inti banyak mengandalkan APD generik ('Menggunakan APD') dan 'hati-hati dan tidak tergesa-gesa'. Dinilai anchor 50 karena sebagian besar kontrol pekerjaan inti generik.",
+    "kepatuhan_regulasi_standar": "Tidak ada rujukan regulasi/standar bernomor. Hanya pernyataan umum: SOP masih valid, lisensi pengemudi berlaku, pekerja memiliki keahlian, JSA dan ijin kerja disetujui PMC dan pemilik.",
+    "tanggap_darurat": "Hanya satu sebutan sekilas 'Pastikan P3K tersedia'. Tidak ada prosedur, kontak, titik kumpul, atau APAR."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "JSA pengeboran sumber air dengan struktur lengkap dan kolom PIC, tetapi bahaya dan kontrol pada langkah pengeboran inti generik, tanpa penilaian risiko, tanpa rujukan regulasi, dan tanggap darurat hanya sebutan P3K. Teks ekstraksi kehilangan sebagian spasi."
+}

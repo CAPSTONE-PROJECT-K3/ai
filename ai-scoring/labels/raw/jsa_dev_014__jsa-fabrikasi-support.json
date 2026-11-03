@@ -1,0 +1,60 @@
+{
+  "file_name": "jsa_dev_014__jsa-fabrikasi-support.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 50,
+    "tanggap_darurat": 25
+  },
+  "elements_found": [
+    "identitas pekerjaan",
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "penanggung jawab atau pelaksana pekerjaan",
+    "tanda tangan/persetujuan"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "Nama Proyek : Citra Tower Kemayoran"},
+      {"page": 1, "quote": "Nama Pekerjaan : Fabrikasi Support"},
+      {"page": 1, "quote": "Tanggal: 07 Desember 2017"},
+      {"page": 1, "quote": "No | UrutanLangkahPekerjaan | ResikoBahaya | RekomendasiPengendalianBahaya | Keterangan"},
+      {"page": 4, "quote": "DisusunOleh , | DitinjauOleh , | DisetujuiOleh ,"},
+      {"page": 4, "quote": "ArifAndrianto ST , SiteManager | NanaSupriatna HSEManager | IchsanIskandar ST , ProjectManager"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 2, "quote": "2 Ressibonpecahakibatputaran . yangtidaksesuaistandar"},
+      {"page": 3, "quote": "4 Ledakantabunggas/acetylene . 5 Rusak/bocortabung . gas/acetyleneatauselang"},
+      {"page": 2, "quote": "4 Terlilit/tertarikputaranmesin ."}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 2, "quote": "22Pasangressibonuntukukuranyangdiperlukan . denganmemerhatikanbataskecepatan maksimum/MaximumOperationSpeed(MOS)yang"},
+      {"page": 3, "quote": "43Pasangflashbackarrestorantaraselangdanwelding . torch"},
+      {"page": 2, "quote": "11SediakanAPARdankarunggonisaatakan . melakukanpekerjaanpengelasan"},
+      {"page": 2, "quote": "13GunakanAPDKhususpengelasan(Face . shieldSarungTanganLas) ,"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 2, "quote": "14Pastikanpekerjaanpengelasandilakukanolehorang . yangkompetendibidangnya"},
+      {"page": 4, "quote": "34SediakanMSDSuntukcatdanthineryangakan"}
+    ],
+    "tanggap_darurat": [
+      {"page": 3, "quote": "22Apabailamataterasaperihberistirahat dancucimata . , denganairmengalir"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/7 elemen: nama proyek Citra Tower Kemayoran, no/rev dokumen, lokasi Basement 2, tanggal 07 Desember 2017, nama pekerjaan Fabrikasi Support; langkah pekerjaan (persiapan, pengangkatan, pemotongan, pengeboran, pengelasan, oxy-acetylene, pengecatan, housekeeping); risiko bahaya; rekomendasi pengendalian; APD tercantum dalam pengendalian; disusun oleh Site Manager (penyusun/penanggung jawab), ditinjau HSE Manager, disetujui Project Manager. Tidak ada kolom penanggung jawab terpisah; Site Manager sebagai penyusun dihitung sebagai penanggung jawab.",
+    "identifikasi_bahaya_risiko": "Bahaya sangat spesifik per langkah dan mencakup bahaya utama fabrikasi/hot work (resibon pecah, serpihan, terlilit mesin, tersengat listrik, kebakaran, ledakan/kebocoran tabung acetylene, gangguan penglihatan dan pernafasan, bau cat/thinner, limbah B3). Namun tidak ada penilaian tingkat risiko sama sekali (tidak ada skala, nilai, atau dampak) dan tidak ada risiko sisa. Anchor 50.",
+    "pengendalian_risiko_apd": "Pengendalian spesifik dan berlapis: inspeksi dan tagging alat, batas beban angkat manual (Lk<20kg, Pr<15kg), cover gerinda/cutting wheel, pengecekan MOS resibon, rambut diikat dan baju dikancing, kabel power diperiksa, APAR + karung goni, larangan merokok, flashback arrestor, tabung berdiri dan terikat di trolley, cek kebocoran, ventilasi/masker, MSDS, pemisahan limbah B3. APD spesifik per bahaya (face shield, sarung tangan las, masker, kacamata). Kekurangan: tidak ada izin kerja panas (hot work permit) dan gas test. Anchor 75.",
+    "kepatuhan_regulasi_standar": "Tidak ada regulasi atau standar bernama/bernomor. Hanya 'pekerjaan pengelasan dilakukan oleh orang yang kompeten di bidangnya', pelatihan pengangkatan manual, batas MOS resibon, pelabelan alat 'sesuai standar' dan MSDS tanpa rujukan spesifik atau sertifikasi. Anchor 50.",
+    "tanggap_darurat": "Hanya APAR dan karung goni saat pengelasan/pengecatan, serta instruksi pertolongan pertama mata perih dan menghirup udara segar. Tidak ada kontak darurat, titik kumpul, P3K, atau prosedur darurat. Anchor 25."
+  },
+  "text_quality": "baik",
+  "overall_note": "JSA fabrikasi dengan bahaya dan pengendalian teknis yang spesifik serta struktur lengkap (7/7), tetapi tanpa penilaian tingkat risiko, tanpa izin kerja panas, tanpa rujukan regulasi, dan tanggap darurat minim. Teks ekstraksi kehilangan spasi dan susunan kolom agak bercampur tetapi dapat dibaca."
+}

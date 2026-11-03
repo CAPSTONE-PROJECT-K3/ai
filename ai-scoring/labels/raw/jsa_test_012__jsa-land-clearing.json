@@ -1,0 +1,50 @@
+{
+  "file_name": "jsa_test_012__jsa-land-clearing.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 50,
+    "tanggap_darurat": 0
+  },
+  "elements_found": [
+    "identitas pekerjaan",
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "penanggung jawab atau pelaksana",
+    "tanda tangan/persetujuan"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "No | : FM -SHE -01"},
+      {"page": 4, "quote": "Dianalisa oleh | Diperiksa oleh | Disetujui oleh"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 1, "quote": "Terbalik dan Operator Terjatuh"},
+      {"page": 2, "quote": "Kejatuhan Kayu / ranting kering"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 2, "quote": "Dilarang travel di bukit yang kemiringannya lebih dari"},
+      {"page": 3, "quote": "Pasang Cover Grill untuk mengantisipasi kayu yang"},
+      {"page": 2, "quote": "Gunakan Seat Belt"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 1, "quote": "Hanya orang yang dalam keadaan sehat dan sudah"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/7 elemen ada: nomor form, project/site, tanggal, jenis pekerjaan, lokasi; 9 langkah aktivitas; potensi bahaya dan tindakan pengendalian bernomor; daftar APD; Department/Bagian dan nama penganalisa; blok Dianalisa/Diperiksa/Disetujui dengan kolom paraf. Elemen penanggung jawab tipis (nama penganalisa dan departemen).",
+    "identifikasi_bahaya_risiko": "Bahaya spesifik per langkah (unit terbalik, tertimpa pohon, kayu melenting, kaca excavator pecah, kayu mengenai cylinder blade, tersengat lebah), tetapi tidak ada penilaian tingkat risiko dan tidak ada risiko sisa. Anchor 50.",
+    "pengendalian_risiko_apd": "Kontrol sangat spesifik dan dapat dilaksanakan (seat belt, 3 titik tumpu, batas kemiringan 35 derajat, teknik memotong horizontal, cover grill, jarak aman pengawas, larangan kerja saat hujan, radio komunikasi, jarak parkir). APD hanya dirinci di header dan satu langkah; tidak ada izin kerja khusus. Hierarki campuran rekayasa/administratif/APD, tetapi APD per bahaya belum konsisten.",
+    "kepatuhan_regulasi_standar": "Tidak ada rujukan regulasi atau standar bernomor. Hanya pernyataan umum kompetensi (sehat, orientasi khusus, berpengalaman) dan 'sesuai SOP yang berlaku'; tidak ada sertifikasi operator atau riksa uji alat yang spesifik.",
+    "tanggap_darurat": "Tidak ada instruksi darurat, kontak, titik kumpul, P3K, APAR, atau skenario darurat (kebakaran lahan, unit terbalik, evakuasi korban)."
+  },
+  "text_quality": "baik",
+  "overall_note": "JSA land clearing alat berat dengan format tabel jelas, bahaya per langkah dan kontrol sangat operasional, tetapi tanpa penilaian risiko, tanpa rujukan regulasi, dan tanpa tanggap darurat."
+}

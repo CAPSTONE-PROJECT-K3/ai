@@ -1,0 +1,57 @@
+{
+  "file_name": "hse_plan_dev_014__rencana-k3-7.pdf",
+  "category": "hse_plan",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 75,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 50,
+    "kepatuhan_regulasi_standar": 75,
+    "tanggap_darurat": 25
+  },
+  "elements_found": [
+    "identitas proyek/kontraktor dan ruang lingkup pekerjaan",
+    "kebijakan K3/HSE",
+    "organisasi K3 beserta tugas dan tanggung jawab",
+    "identifikasi bahaya dan penilaian risiko (HIRADC/IBPR/HIRA)",
+    "program K3",
+    "APD dan peralatan keselamatan",
+    "pelaporan/investigasi insiden atau pemantauan kinerja K3 (KPI)"
+  ],
+  "elements_missing": [
+    "prosedur tanggap darurat"
+  ],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "Pra-Rencana Keselamatan & Kesehatan Kerja Kontrak"},
+      {"page": 3, "quote": "Penyusunan Manual Operasi dan Pemeliharaan Situ dan Embung"},
+      {"page": 4, "quote": "Menyediakan petugas K3 sesuai dengan struktur organisasi yang diusulkan."},
+      {"page": 4, "quote": "Semua pekerja wajib memakai APD yang sesuai bahaya dan risiko pekerjaannya masing-masing;"},
+      {"page": 18, "quote": "Pemantauan, pengukuran, analisis dan evaluasi kinerja"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 2, "quote": "Terkiliratauciderakaki akibattertusukbenda tajam"},
+      {"page": 2, "quote": "Terkenaswingdaribucket excavatorpadasaat bekerja"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 2, "quote": "Menggunakanpelampung padasaatbekerjadi sungai"},
+      {"page": 2, "quote": "Menggunakantali pengamanpadasaat bekerjadiketinggian"},
+      {"page": 17, "quote": "pengelolaan izin kerja khusus;"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 3, "quote": "UU No. 1 Tahun 1970 tentang Keselamatan Kerja;"},
+      {"page": 3, "quote": "Peraturan Menteri Tenaga Kerja R.I. No. Per.01/MEN/1989 tentang Kwalifikasi dan Syarat-syarat Operator"},
+      {"page": 9, "quote": "mengadopsi ISO 45001:2018 dengan beberapa penyesuaian"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/8 elemen ada (anchor 75). Tidak ada prosedur tanggap darurat, hanya kotak P3K/Emergency pada bagan organisasi. Kebijakan K3, program K3, dan organisasi K3 hanya berupa judul bagian dengan isi singkat/generik, tetapi tetap dihitung ada.",
+    "identifikasi_bahaya_risiko": "Tabel bahaya per jenis pekerjaan (topografi, supervisi) cukup spesifik, tetapi dua baris pertama identik (copy-paste), beberapa bahaya supervisi tanpa pasangan kontrol, dan tidak ada penilaian tingkat risiko (matriks/nilai) maupun risiko sisa. Anchor 50.",
+    "pengendalian_risiko_apd": "Ada pengendalian per bahaya pada tabel (pelampung, tali pengaman, rambu, pagar pengaman, lampu) namun APD sebagian besar generik ('APD lengkap'), beberapa bahaya (tertimbun, terperosok, tertimpa, tertabrak truck mixer) tanpa kontrol yang terbaca, dan izin kerja khusus hanya disebut sebagai daftar generik. Anchor 50.",
+    "kepatuhan_regulasi_standar": "Daftar regulasi spesifik dan banyak (UU 1/1970, Permen PU 09/PRT/M/2008, Permenaker, ISO 45001:2018, Permen PUPR 21/PRT/M/2019), termasuk rujukan Ahli K3 dan operator keran angkat. Persyaratan kompetensi/sertifikasi untuk proyek ini hanya umum ('memiliki kompetensi di bidangnya'). Anchor 75.",
+    "tanggap_darurat": "Hanya disinggung sekilas: kotak 'Pertolongan Darurat' / P3K di bagan organisasi, 'Penyediaan perlengkapan P3K', dan kalimat generik 'mempersiapkan dan menanggapi situasi darurat'. Tidak ada prosedur, kontak, evakuasi, atau titik kumpul. Anchor 25."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "Pra-RK3K proyek konsultansi/pengawasan yang sebagian besar menyalin teks SMKK generik; bagian spesifik pekerjaan hanya satu tabel bahaya-pengendalian pendek. Teks ekstraksi tabel kehilangan spasi tetapi masih dapat dipahami."
+}

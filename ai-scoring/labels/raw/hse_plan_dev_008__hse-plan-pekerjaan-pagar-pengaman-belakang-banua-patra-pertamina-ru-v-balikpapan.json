@@ -1,0 +1,67 @@
+{
+  "file_name": "hse_plan_dev_008__hse-plan-pekerjaan-pagar-pengaman-belakang-banua-patra-pertamina-ru-v-balikpapan.pdf",
+  "category": "hse_plan",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 50,
+    "tanggap_darurat": 75
+  },
+  "elements_found": [
+    "identitas proyek/kontraktor dan ruang lingkup pekerjaan",
+    "kebijakan K3/HSE yang ditandatangani pimpinan",
+    "organisasi K3 beserta tugas dan tanggung jawab",
+    "identifikasi bahaya dan penilaian risiko (HIRADC/IBPR/HIRA)",
+    "program K3 (induction, toolbox meeting, inspeksi, pelatihan)",
+    "APD dan peralatan keselamatan",
+    "prosedur tanggap darurat",
+    "pelaporan/investigasi insiden atau pemantauan kinerja K3 (KPI)"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "PEKERJAAN PAGAR PENGAMAN BELAKANG BANUA PATRA"},
+      {"page": 24, "quote": "PT. Karya Patra Abadi berupaya untuk mewujudkan menjadi kontraktor lokal profesional yang terkemuka untuk solusi"},
+      {"page": 25, "quote": "Balikpapan, 07 Mei 2021"},
+      {"page": 23, "quote": "STRUKTUR ORGANISASI PROYEK"},
+      {"page": 4, "quote": "Draft Job Safety Analysis :"},
+      {"page": 26, "quote": "15. Program inspeksi yang direncanakan"},
+      {"page": 28, "quote": "Readiness Stock APD"},
+      {"page": 14, "quote": "Posedur Keadaan darurat"},
+      {"page": 11, "quote": "PROSEDURE PELAPORAN KECELAKAAN KERJA"},
+      {"page": 30, "quote": "Key Performance Indicator (KPI)"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 4, "quote": "Bahaya tersengat arus listrik, Bahaya bekerja dengan alat cutting torch, Bahaya pekerjaan penggalian,"},
+      {"page": 4, "quote": "Draft Job Safety Analysis :"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 4, "quote": "Membuat ijin kerja yang telah didiskusikan dengan Direksi dan Pengawas pekerjaan serta telah di"},
+      {"page": 6, "quote": "pemadam api ringan APAR di area kerja"},
+      {"page": 7, "quote": "penggalian tidak terdapat kabel power & kabel optik dan yakinkan telah"},
+      {"page": 4, "quote": "seluruh pekerja harus dalam keadan Fit To Work dengan melakukanMCU"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 4, "quote": "Menyiapkan Alat keselamatan (APEDI)yangsesuaidenganpotensi bahaya pada setiap tahapan pekerjaan dan yang sesuai standart PT Pertamina RU V serta masih"},
+      {"page": 24, "quote": "Mematuhi segala peraturan dan perundangan keselamatan dan kesehatan kerja."}
+    ],
+    "tanggap_darurat": [
+      {"page": 14, "quote": "Prosedur Kerja ini dibuat untuk mengantisipasi kemungkinan terjadinya keadaan darurat yang terjadi di"},
+      {"page": 16, "quote": "Siaga (Kode #1)"},
+      {"page": 28, "quote": "a. Daftar nomor telepon keadaan darurat"},
+      {"page": 28, "quote": "b. Rumah sakit rujukan"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "8/8 elemen ada (anchor 100): cover, profil perusahaan dan data proyek (no. kontrak/tender, lokasi), kebijakan HSE bertanda tangan Direktur, struktur organisasi proyek dan tugas petugas HSE, daftar potensi bahaya utama dan Draft JSA per tahap kerja (dihitung sebagai elemen identifikasi bahaya; penilaian risiko hanya klasifikasi proyek tingkat atas), program inspeksi, rencana promosi HSE dan pemeriksaan kesehatan, stok APD, prosedur keadaan darurat, prosedur pelaporan dan investigasi insiden, serta KPI. Beberapa isian kosong (lama pekerjaan, jumlah pekerja, tabel kompetensi pekerja) tidak mengubah keberadaan elemen.",
+    "identifikasi_bahaya_risiko": "Ada daftar potensi bahaya utama dan Draft JSA 3 tahap dengan bahaya per tahap yang cukup spesifik (cutting torch, pengelasan, genset/tegangan listrik, penggalian, limbah B3). Namun set bahaya fisik/kelelahan/debu/benda tajam/suhu diulang persis di tahap pembongkaran-galian dan pondasi-pemasangan pagar, dan tidak ada penilaian tingkat risiko per bahaya (tidak ada matriks, kekerapan, keparahan, maupun risiko sisa; hanya 'High Risk' tingkat proyek pada data proyek). Bahaya ketinggian/tertimpa material saat pemasangan pagar tidak diangkat. Anchor 50.",
+    "pengendalian_risiko_apd": "Kolom pencegahan memberi tindakan per bahaya: izin kerja disetujui HSSE RU V, JSA di toolbox meeting, fit to work/MCU, pemeriksaan alat oleh HSSE, gas test sebelum pengelasan, APAR di area cutting/las/genset, pengecekan kabel listrik dan optik bawah tanah sebelum menggali, jarak aman, didampingi safetyman, istirahat untuk kelelahan dan paparan panas, pemilahan limbah. APD dicantumkan per tahap (coverall, masker debu, sarung tangan las, safety shoes, helmet, kacamata las). Kekurangan: banyak kalimat 'yakinkan pekerja agar fokus/berhati-hati', dominan administratif, hampir tidak ada pengendalian rekayasa (barikade, grounding), dan APD pada tahap berbeda hampir sama. Anchor 75.",
+    "kepatuhan_regulasi_standar": "Tidak ada rujukan regulasi bernomor atau bernama (UU, PP, Permenaker) selain pernyataan umum 'mematuhi segala peraturan dan perundangan' dan acuan umum 'peraturan perundangan Tata Cara Pengemasan Limbah B3'. Ada acuan ke standar klien (standar PT Pertamina RU V, SIKA, MCU/DCU, form KK2 ke Depnaker 2x24 jam) dan sertifikat Ahli K3 Umum petugas HSE di CV, tetapi tidak sebagai persyaratan kompetensi/regulasi yang eksplisit; tabel kompetensi pekerja kosong. Anchor 50 (batas dengan 75, dipilih yang lebih rendah).",
+    "tanggap_darurat": "Prosedur keadaan darurat lengkap: tujuan, ruang lingkup (kecelakaan, kebakaran/ledakan, gas beracun, bencana alam), definisi, alur pemberitahuan ('Darurat!'), klasifikasi tingkat (Siaga, Darurat Lokal, Darurat Umum), aktivasi rencana, struktur tim dan tanggung jawab (Kepala, Koordinator, Komandan, Tim Inti, Tim Investigasi, Tim Pendukung), berita acara dan laporan, daftar kontak darurat, rumah sakit rujukan, area P3K, APAR 9 unit. Kekurangan: skenario generik kilang/perusahaan (bukan spesifik pemasangan pagar), tidak ada titik kumpul/jalur evakuasi tertulis dan tidak ada drill. Anchor 75."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "HSE Plan kontraktor Pertamina dengan struktur lengkap dan prosedur darurat serta pelaporan insiden yang kuat, tetapi JSA tidak punya penilaian risiko dan rujukan regulasi hanya umum. Teks tabel JSA (hal. 4-9) tergabung dan terpotong antar halaman namun masih bisa dibaca; beberapa kolom (kompetensi pekerja, rencana limbah) kosong di sumbernya."
+}

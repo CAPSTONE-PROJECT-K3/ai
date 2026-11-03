@@ -1,0 +1,49 @@
+{
+  "file_name": "jsa_test_005__jsa-bongkar-tiang-pju.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 75,
+    "tanggap_darurat": 0
+  },
+  "elements_found": [
+    "identitas pekerjaan",
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "penanggung jawab atau pelaksana",
+    "tanda tangan/persetujuan"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "Doc No:TKS/HSE/FORM/019"},
+      {"page": 6, "quote": "Prepared by: Disiapkan Oleh:"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 2, "quote": "12Crane tidak layak operasi"},
+      {"page": 3, "quote": "41 Adanya aliran listrik aktif"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 3, "quote": "Pastikanaliran listrik sudahdi off kandiberi LogOutTag Outuntuk"},
+      {"page": 4, "quote": "531 Pastikancranelayak operasidengan melakukanpre stratchecklist"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 2, "quote": "dibuktikan denganmemiliki , , SIO"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/7 elemen ada: identitas (judul pekerjaan, lokasi, tanggal, nomor dokumen), 9 langkah kerja, bahaya dan pengendalian bernomor per langkah, checklist APD, tim/HSE Officer/Supervisor, blok Prepared by/Reviewed by.",
+    "identifikasi_bahaya_risiko": "Bahaya spesifik per langkah (crane tidak layak, aliran listrik aktif, tiang tidak terikat, material jatuh, cuaca hujan), tetapi tidak ada penilaian tingkat risiko (matriks/nilai) maupun risiko sisa, sehingga tertahan di anchor 50.",
+    "pengendalian_risiko_apd": "Mayoritas bahaya punya kontrol spesifik (LOTO, pre-start checklist crane, lines sling, tiang diikat ke crane, SIO, izin kerja, sarung tangan, helm, kacamata). Hierarki dipakai tetapi tidak konsisten; kontrol untuk cuaca hujan tidak jelas, beberapa langkah (Unsafe Condition) generik.",
+    "kepatuhan_regulasi_standar": "Ada persyaratan kompetensi spesifik (operator dan rigger ber-SIO, pelatihan) tetapi tidak ada rujukan regulasi/standar bernomor atau bernama.",
+    "tanggap_darurat": "Tidak ada instruksi darurat, kontak, titik kumpul, atau rescue. Item Fire Extinguisher hanya muncul di checklist tanpa dicentang."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "JSA pembongkaran tiang PJU dengan crane, lengkap secara struktur dan bahaya per langkah cukup spesifik, namun tanpa penilaian risiko, tanpa rujukan regulasi, dan tanpa aspek tanggap darurat. Teks ekstraksi kehilangan spasi tetapi masih dapat dibaca."
+}

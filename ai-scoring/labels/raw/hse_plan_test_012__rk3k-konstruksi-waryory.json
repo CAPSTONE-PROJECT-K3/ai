@@ -1,0 +1,77 @@
+{
+  "file_name": "hse_plan_test_012__rk3k-konstruksi-waryory.pdf",
+  "category": "hse_plan",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 75,
+    "pengendalian_risiko_apd": 50,
+    "kepatuhan_regulasi_standar": 100,
+    "tanggap_darurat": 50
+  },
+  "elements_found": [
+    "identitas proyek/kontraktor dan ruang lingkup pekerjaan",
+    "kebijakan K3/HSE",
+    "organisasi K3 beserta tugas dan tanggung jawab",
+    "identifikasi bahaya dan penilaian risiko",
+    "program K3",
+    "APD dan peralatan keselamatan",
+    "prosedur tanggap darurat",
+    "pelaporan/investigasi insiden atau pemantauan kinerja K3"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 52, "quote": "Pembangunan Jalan Waryori - Wasirawi Distrik Masni"},
+      {"page": 52, "quote": "Papua Barat - Kab.Pegunungan Arfak"},
+      {"page": 51, "quote": "PAKTA KOMITMEN KESELAMATAN KONSTRUKSI"},
+      {"page": 7, "quote": "Penanggung Jawab Quality Assurance"},
+      {"page": 7, "quote": "Memimipin penerapan program K3 di proyek yang menjadi tanggung jawabnya"},
+      {"page": 52, "quote": "IDENTIFIKASI BAHAYA, PENILAIAN RISIKO, PENETAPAN PENGENDALIAN RISIKO K3"},
+      {"page": 13, "quote": "Melakukan inspeksi secara rutin terhadap kondisi dan cara Kerja berbahaya"},
+      {"page": 13, "quote": "Melakukan traning kepada petugas K3 dan personil lapangan tentang K3 konstruksi."},
+      {"page": 8, "quote": "Sepatu Proyek, Dipakai setiap hari dilapangan / site;"},
+      {"page": 8, "quote": "Apabila terjadi kebakaran kecil agar ditangani sendiri dengan menggunakan peralatan"},
+      {"page": 47, "quote": "Nihil Kecelakaan kerja yang fatal ( Zero Fatal Accidents) pada pekerjaan Konstruksi."},
+      {"page": 61, "quote": "Pemantauan dan Evaluasi dilakukan secara berkala untuk meningkatkan kinerja K3 di setiap area kerja dalam pelaksanaan pekerjaan"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 52, "quote": "Alat berat terguling dari tronton --> luka"},
+      {"page": 52, "quote": "Terjatuh ke lubang --> luka berat"},
+      {"page": 52, "quote": "Tertimbun bahan galian --> luka berat"},
+      {"page": 54, "quote": "Nilai 6 - 9 : Resiko Tinggi - Skala Prioritas Tinggi"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 52, "quote": "Koordinasi dengan Kepolisian"},
+      {"page": 52, "quote": "f. Rompi Keselamatan"},
+      {"page": 54, "quote": "Instruksi Kerja dan ijin Kerja"},
+      {"page": 10, "quote": "Operator mempunyai surat ijin mengoperasikan peralatan"},
+      {"page": 9, "quote": "Life Jacket (Pelampung), untuk bekerja diatas air dipakai setiap menggunakan transportasi air"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 60, "quote": "Peraturan Menteri PUPR No 5/PRT/M/2014 tentang Pedoman Sistem Manajem Keselamatan dan Kesehatan Kerja (SMK3) Konstruksi Bidang Pekerjaan"},
+      {"page": 60, "quote": "Undang-undang No. 1 tahun 1970 tentang Keselamatan Kerja"},
+      {"page": 22, "quote": "Peraturan Pemerintah Nomor 50 tahun 2012 tentang Penerapan SMK 3:"},
+      {"page": 22, "quote": "Setiap Operator alat angkat harus memiliki SIO (Surat Izin Operasi) alat yang di keluarkan"},
+      {"page": 61, "quote": "telah menyiapkan Tenaga Ahli K3 yang bersertifikasi"}
+    ],
+    "tanggap_darurat": [
+      {"page": 7, "quote": "Segera berikan pertolongan pertama pada kecelakaan sesuai dengan jenis kecelakaan"},
+      {"page": 7, "quote": "Hubungi kepolisian Babinsa setempat apabila kecelakaan tersebut memerlukan pertolongan"},
+      {"page": 8, "quote": "Jika terjadi kebakaran besar yang tidak dapat ditangani sendiri,utamakan manusia dengan"},
+      {"page": 8, "quote": "Peralatan pemadam api / Fire extinguisher, harus disediakan pada tempat-tempat rawan"},
+      {"page": 11, "quote": "Menghentikan penyebaran racun dengan mengikat bagian pangkal atau sumber aliran"},
+      {"page": 54, "quote": "Siapkan Fasilitas Saran Kesehatan"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "Dokumen berupa gabungan beberapa berkas RK3K/pra-RK3K (CV DORERI, PT Coisi Key Jaya) ditambah lampiran non-K3 (analisa harga, biaya alat). Gabungan tersebut memuat 8/8 elemen HSE Plan: identitas proyek dan lingkup, pakta komitmen/kebijakan K3, tanggung jawab organisasi K3, tabel identifikasi bahaya dan penilaian risiko, program K3 (inspeksi, pelatihan), APD, penanganan kecelakaan/kebakaran, serta sasaran dan pemantauan/evaluasi kinerja K3. Anchor 100.",
+    "identifikasi_bahaya_risiko": "Tabel PT Coisi Key Jaya mengidentifikasi bahaya spesifik per pekerjaan jalan (alat berat terguling dari tronton, jatuh ke lubang galian, tertimbun galian, tertimpa pohon, terkena alat pemotong, kecelakaan pengaturan lalu lintas) dengan dampak, kekerapan x keparahan = tingkat risiko, dan skala prioritas, lengkap dengan legenda skala. Nilai risiko hampir seragam (2x3=6) dan tidak ada risiko sisa; bagian CV DORERI lebih generik tanpa nilai risiko. Anchor 75.",
+    "pengendalian_risiko_apd": "Kolom pengendalian untuk hampir semua pekerjaan adalah daftar salinan yang sama (rambu, kerucut lalu lintas, enam jenis APD, 'pengarahan serta pengawasan'), tidak disesuaikan dengan bahaya (tidak ada shoring/penahan galian, prosedur penebangan pohon, spotter alat berat). Ada beberapa elemen spesifik (pengawalan kepolisian, rompi keselamatan, life jacket kerja di atas air, operator ber-izin, instruksi kerja dan ijin kerja, APAR). Mayoritas generik dan berbasis APD/rambu: anchor 50.",
+    "kepatuhan_regulasi_standar": "Daftar regulasi spesifik dengan nomor dan nama yang relevan (UU 1/1970, UU 18/1999, PP 50/2012, Permen PU 09/PRT/M/2008, Permen PUPR 5/PRT/M/2014, Permenaker PER.05/MEN/1996, Kepmenaker 186/MEN/1999). Persyaratan kompetensi spesifik: Tenaga Ahli K3 bersertifikasi, operator ber-SIO/surat izin mengoperasikan alat, pengemudi ber-SIM. Beberapa rujukan kurang relevan (PP 19/1973 pertambangan, Stoom Ordonnantie) tetapi tidak mengurangi kelengkapan. Anchor 100.",
+    "tanggap_darurat": "Ada prosedur ringkas penanganan kecelakaan dan kebakaran, tabel penanganan kecelakaan (luka, keracunan, luka bakar, gigitan ular, sengatan lebah, panas), serta sarana P3K/tandu/tabung oksigen/ruang P3K/APAR dan petugas P3K-kebakaran-emergency di struktur organisasi. Tidak ada kontak darurat bernomor, titik kumpul/jalur evakuasi, maupun latihan (drill); prosedur kebakaran sangat singkat. Ragu antara 50 dan 75, dipilih 50."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "Berkas gabungan beberapa RK3K dan lampiran non-K3 (analisa harga, biaya operasi alat); bagian utama PT Coisi Key Jaya (Jalan Waryori-Wasirawi) memiliki tabel risiko spesifik tetapi pengendalian seragam. Teks tabel halaman 12-13, 18-20, 48-49, 53, 58-59 rusak karena ekstraksi, halaman 5-6 (gambar rambu/APD) dan 21 (kosong) tanpa teks; sudah dicek pada PDF."
+}

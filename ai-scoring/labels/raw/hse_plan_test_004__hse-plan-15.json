@@ -1,0 +1,64 @@
+{
+  "file_name": "hse_plan_test_004__hse-plan-15.pdf",
+  "category": "hse_plan",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 50,
+    "identifikasi_bahaya_risiko": 25,
+    "pengendalian_risiko_apd": 50,
+    "kepatuhan_regulasi_standar": 50,
+    "tanggap_darurat": 50
+  },
+  "elements_found": [
+    "Identitas proyek/kontraktor dan ruang lingkup pekerjaan",
+    "Organisasi K3 beserta tugas dan tanggung jawab",
+    "Program K3 (induction, toolbox meeting, inspeksi, pelatihan)",
+    "APD dan peralatan keselamatan",
+    "Prosedur tanggap darurat",
+    "Pelaporan/investigasi insiden atau pemantauan kinerja K3 (KPI)"
+  ],
+  "elements_missing": [
+    "Kebijakan K3/HSE yang ditandatangani pimpinan",
+    "Identifikasi bahaya dan penilaian risiko (HIRADC/IBPR/HIRA)"
+  ],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 6, "quote": "HSE Plan ini dibuat sebagai acuan bagi penerapan prosedur & standard"},
+      {"page": 9, "quote": "5. TUGAS DAN TANGGUNG JAWAB"},
+      {"page": 11, "quote": "HSE Induction dilakukan untuk memberikan pengarahan tentang K3L"},
+      {"page": 13, "quote": "7.1 Alat Pelindung Diri"},
+      {"page": 12, "quote": "Setiap kecelakaan kerja dan pencemaran lingkungan akan dicatat dan"},
+      {"page": 17, "quote": "9. TANGGAP DARURAT"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 11, "quote": "Potensi bahaya lain yang lebih detail akan dituangkan dalam HIRADC"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 15, "quote": "mengharuskan pekerja menggunakan alat pelindung diri yang sesuai"},
+      {"page": 15, "quote": "Proyek harus menyediakan spillage control dan digunakan bila terjadi"},
+      {"page": 13, "quote": "tertuang pada instruksi kerja bekerja ketinggian IW-HSE-026."},
+      {"page": 12, "quote": "langsung memberikan perintah lisan ditempat untuk menghentikan"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 7, "quote": "UU Keselamatan dan Kesehatan Kerja Lingkungan"},
+      {"page": 17, "quote": "diregister dan di service setiap 6 bulan sekali oleh perusahaan yang"},
+      {"page": 19, "quote": "Pemantauan dilakukan oleh personel yang kompeten, dengan peralatan yang"}
+    ],
+    "tanggap_darurat": [
+      {"page": 17, "quote": "Lokasi muster point terletak di area terbuka yang berdekatan dengan pintu"},
+      {"page": 17, "quote": "P3K harus selalu di cek dan di update."},
+      {"page": 17, "quote": "Rumah Sakit Ibnu Sina Rapak Telp 0542 427811"},
+      {"page": 14, "quote": "Latihan&Simulasi Memadamkan Api"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "6/8 elemen (anchor 50 = 5-6/8). Ada: identitas+lingkup (hlm 1,2,7), organisasi + tugas tanggung jawab (hlm 8-10; bagan dari gambar), program K3 (induksi, toolbox, HSE patrol/inspeksi, pelatihan hlm 11-14), tabel APD (hlm 13), tanggap darurat (hlm 17), pelaporan kecelakaan/near miss/laporan bulanan dan pemantauan (hlm 12, 18-19). Tidak ada: pernyataan kebijakan K3/HSE (hlm 2 hanya halaman pengesahan rencana, bukan kebijakan); HIRADC hanya dirujuk ke lampiran B / dokumen terpisah yang tidak disertakan (lampiran A-D hanya tercantum daftarnya).",
+    "identifikasi_bahaya_risiko": "Tidak ada daftar bahaya maupun penilaian risiko di dalam dokumen. Bagian 6.1 hanya menyatakan bahaya akan diidentifikasi (lihat lampiran B) dan HIRADC didokumentasikan terpisah; kedua lampiran itu tidak ada. Bahaya hanya tersirat sekilas (kebakaran/ledakan, tumpahan B3, kerja ketinggian, penggalian) tanpa kaitan langkah kerja dan tanpa penilaian risiko, sehingga paling cocok anchor 25.",
+    "pengendalian_risiko_apd": "Anchor 50. Pengendalian ada tetapi sebagian besar berupa rujukan prosedur/pernyataan umum: tabel APD standar per peran (helmet, safety shoe, body harness, kacamata, masker las, dll.), instruksi kerja ketinggian dan penggalian hanya disebut nomor dokumennya, ada pengendalian B3 yang cukup konkret (MSDS, spillage control, rambu, penyimpanan, pencatatan limbah), HSE patrol dengan wewenang stop work, surat izin kerja disebut sekilas. Tidak ada pengendalian per bahaya/langkah kerja dan hierarki pengendalian tidak diuraikan.",
+    "kepatuhan_regulasi_standar": "Anchor 50. Rujukan hanya generik: 'UU Keselamatan dan Kesehatan Kerja Lingkungan' dan 'Standar K3L' tanpa nomor/nama spesifik. Persyaratan kompetensi bersifat umum (personel kompeten, APAR diregister dan diservis tiap 6 bulan oleh perusahaan berkompetensi, pemantauan dengan alat terkalibrasi, evaluasi kepatuhan peraturan). Tidak ada nomor regulasi, sertifikasi spesifik, atau SIO/Ahli K3.",
+    "tanggap_darurat": "Anchor 50. Ada sarana: struktur tim tanggap darurat (ERT, fire fighter, warden, first aider, security; dari gambar hlm 8), kontak darurat dengan nomor telepon, muster point, lokasi P3K/APAR dikenalkan saat induksi, APAR diregister dan diservis berkala, simulasi 2x setahun, jadwal latihan pemadaman/P3K/evakuasi. Namun prosedur tindakan darurat dirujuk ke lampiran D dan denah evakuasi ke lampiran C yang tidak disertakan; prosedur hanya satu kalimat (lapor ke security) dan skenario generik (kebakaran/ledakan, kecelakaan, pencemaran) tidak spesifik pekerjaan. Tidak memenuhi seluruh syarat anchor 75."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "HSE Plan generik berisi 21 halaman untuk proyek workshop dan warehouse; struktur manajemen, program, APD, dan tanggap darurat ada, tetapi tidak ada kebijakan K3, HIRADC/lampiran bahaya tidak disertakan, dan regulasi hanya disebut umum. Teks sebagian rusak (tabel APD dan kegiatan K3 tergabung; bagan organisasi berupa gambar yang dibaca dari PDF)."
+}

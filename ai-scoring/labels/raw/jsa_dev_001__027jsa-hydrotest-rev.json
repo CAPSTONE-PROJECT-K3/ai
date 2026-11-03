@@ -1,0 +1,59 @@
+{
+  "file_name": "jsa_dev_001__027jsa-hydrotest-rev.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 100,
+    "pengendalian_risiko_apd": 100,
+    "kepatuhan_regulasi_standar": 75,
+    "tanggap_darurat": 25
+  },
+  "elements_found": [
+    "identitas pekerjaan",
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "penanggung jawab atau pelaksana pekerjaan",
+    "tanda tangan/persetujuan"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "Jobactivity | : | HYDROTESTPIPES"},
+      {"page": 1, "quote": "Date | : | 02Oktober2017"},
+      {"page": 1, "quote": "Position/Titlejob | : | HydrotestSupervisor"},
+      {"page": 1, "quote": "PreparedBy | Reviewby | Approvedby"},
+      {"page": 3, "quote": "menggunakanfullbody hardnessdandikaitkan"},
+      {"page": 4, "quote": "Pressurerize/Holding Time"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 4, "quote": "Pressurerize/Holding Time | Tekanantinggi | Pekerjacedera | Cederapada pekerja | 4 | 5 | 20"},
+      {"page": 2, "quote": "Operation(live facility) | Flammablegas , Heatradiation | -Fire burn | 3 | 4 | 12"},
+      {"page": 3, "quote": "Bekerjadiatas ketinggian | Pekerjaterjatuh | Cederaserius padapekerja | 3 | 5 | 15"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 2, "quote": "Lakukan gas test sebelum melakukanpekerjaan(jika , pekerjaanpanas)"},
+      {"page": 2, "quote": "makagunakanmartildari bahantembaga"},
+      {"page": 3, "quote": "pastikanpekerjatelahlulus trainingbekerjadiketinggian"},
+      {"page": 4, "quote": "Pastikanconectionhose Terpasangdenganaman"},
+      {"page": 4, "quote": "Pakaiearmuff"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 3, "quote": "pastikanpekerjatelahlulus trainingbekerjadiketinggian"},
+      {"page": 2, "quote": "valve(loto)"},
+      {"page": 7, "quote": "HierarchyofControl"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/7. Ada nama pekerjaan (hydrotest pipes), perusahaan, proyek Banggai Ammonia Plant, nomor dokumen HSE-FF-A.1, tanggal 02 Oktober 2017; 9 langkah kerja; bahaya, risiko, konsekuensi; tindakan pengendalian; APD disebut per langkah (sarung tangan, full body harness, earplug, earmuff); penanggung jawab Heriyanto (Hydrotest Supervisor); kolom Prepared/Review/Approved by dengan tanda tangan dan tanggal. Tidak ada kotak daftar APD terpisah, tetapi APD tercantum di pengendalian.",
+    "identifikasi_bahaya_risiko": "Bahaya spesifik di setiap dari 9 langkah (area licin, bahaya subkon lain, gas mudah terbakar di fasilitas live, alat terlempar, kerja ketinggian, naik turun tangki, air meluap, tekanan tinggi, kebisingan venting, manual handling, blind flange jatuh). Bahaya utama hydrotest (tekanan tinggi, jatuh dari ketinggian, kebakaran gas) tercakup. Ada penilaian PR x SV = RR sebelum dan sesudah kontrol (risiko sisa) beserta matriks dan bobot. Anchor 100.",
+    "pengendalian_risiko_apd": "Pengendalian spesifik per bahaya dan multi tingkat: gas test, fire blanket dan APAR, LOTO valve, palu tembaga non-spark, tools diikat di ketinggian, platform dengan handrail, training kerja ketinggian dan full body harness, 3 point contact, standby saat pengisian air dengan pressure gauge, barikade dan radius aman saat pressurize, earmuff saat venting, debriefing manual handling, material diturunkan dengan tali. Beberapa baris hanya 'pengawasan yang memadai' tetapi mayoritas spesifik. Anchor 100.",
+    "kepatuhan_regulasi_standar": "Tidak ada regulasi atau standar bernomor. Persyaratan kompetensi spesifik tetapi terbatas: pekerja harus lulus training bekerja di ketinggian, praktik LOTO dan gas test, hierarki pengendalian, serta kualifikasi personel di tabel bobot probabilitas. Anchor 75.",
+    "tanggap_darurat": "Hanya disinggung sekilas: fire protection (fire blanket dan APAR) untuk risiko api di fasilitas live, safety alert lewat TOA. Tidak ada kontak darurat, titik kumpul, rescue plan kerja ketinggian, atau prosedur darurat tekanan tinggi. Anchor 25."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "JSA hydrotest yang kuat: bahaya per langkah dengan penilaian risiko awal dan sisa, pengendalian spesifik (gas test, LOTO, harness, barikade). Kelemahannya tidak ada regulasi bernomor dan tanggap darurat hanya APAR dan fire blanket. Halaman 6 sampai 13 sebagian berisi tabel referensi matriks risiko."
+}

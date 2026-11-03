@@ -1,0 +1,58 @@
+{
+  "file_name": "hse_plan_dev_020__rencana-keslamatan-konstruksi-rk3k.pdf",
+  "category": "hse_plan",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 75,
+    "identifikasi_bahaya_risiko": 25,
+    "pengendalian_risiko_apd": 50,
+    "kepatuhan_regulasi_standar": 100,
+    "tanggap_darurat": 50
+  },
+  "elements_found": [
+    "Identitas proyek/kontraktor dan ruang lingkup pekerjaan",
+    "Kebijakan K3/HSE yang ditandatangani pimpinan",
+    "Organisasi K3 beserta tugas dan tanggung jawab",
+    "Identifikasi bahaya dan penilaian risiko (HIRADC/IBPR/HIRA)",
+    "Program K3 (induction, toolbox meeting, inspeksi, pelatihan)",
+    "APD dan peralatan keselamatan",
+    "Pelaporan/investigasi insiden atau pemantauan kinerja K3 (KPI)"
+  ],
+  "elements_missing": [
+    "Prosedur tanggap darurat"
+  ],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 5, "quote": ": Pembuatan Gazebo Tenda Glamping di Lombongo"},
+      {"page": 4, "quote": "PAKTA KOMITMEN KESELAMATAN KONSTRUKSI"},
+      {"page": 14, "quote": "Jabatan | Tugas dan Tanggung Jawab"},
+      {"page": 13, "quote": "Tabel C-3 Jadwal Program Komunikasi"},
+      {"page": 21, "quote": "E.1. Pemantauan dan evaluasi"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 16, "quote": "Metode Pekerjaan Beton harus sesuia dengan Metode"},
+      {"page": 18, "quote": "Pagar pengaman yang digunakan pada lokasi yang berbatasan"},
+      {"page": 21, "quote": "Terdapat tempat sampah yang dipisahkan berdasarkan jenis sampah yaitu"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 9, "quote": "UU No 1/1970 Tentang Keselamatan Kerja ."},
+      {"page": 9, "quote": "Peraturan Pemerintah Nomor 50 tahun 2012 tentang Penerapan SMK3"},
+      {"page": 11, "quote": "Terdapat bukti Surat Izin Operator (SIO) berdasarkan peralatan yang"},
+      {"page": 11, "quote": "a. Surat Ijin Kelaikan Operasi (SILO)"}
+    ],
+    "tanggap_darurat": [
+      {"page": 14, "quote": "Mengumumkan kondisi darurat di tempat kerja kepada , seluruh pekerja"},
+      {"page": 20, "quote": "Terdapat peralatan P3K dengan jumlah 1 kotak P3K untuk setiap 25 pekerja dan"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7 dari 8 elemen ada: identitas CV Sinar Family dan proyek Gazebo Glamping; Pakta Komitmen ditandatangani Direktur; struktur organisasi beserta tugas; tabel IBPR; program komunikasi/induksi/toolbox dan jadwal inspeksi-audit; daftar APD di lembar JSA; E.1 pelaporan kecelakaan. Prosedur tanggap darurat tidak ada (bagian D.2 hanya berisi daftar induk prosedur), sehingga 7/8 = 75.",
+    "identifikasi_bahaya_risiko": "Tabel IBPR hanya memuat satu baris (pekerjaan perkuatan beton, bahaya tertusuk material tajam, nilai risiko 8 = SEDANG). Risiko sisa N/A. Sebagian besar bahaya utama pekerjaan konstruksi gazebo tidak teridentifikasi. Hanya sebagian kecil yang tercakup, sehingga mendekati anchor 25.",
+    "pengendalian_risiko_apd": "Pengendalian yang terkait bahaya hanya satu dan generik ('harus menggunakan perlengkapan kerja yang standar (APD)', pemeriksaan dini oleh Petugas K3). Daftar APD di JSA berupa centang umum tidak dikaitkan dengan bahaya. Ada pengendalian tingkat program yang cukup banyak (jenis PTW, pagar pengaman, ID card, pemisahan sampah, 1 kotak P3K per 25 pekerja, stiker laik operasi) tetapi umum dan berupa teks template, tidak dikaitkan dengan bahaya pekerjaan. Sesuai anchor 50 (ada tetapi sebagian besar generik).",
+    "kepatuhan_regulasi_standar": "Ada daftar regulasi spesifik bernomor/nama (UU 1/1970, PP 50/2012, Permenaker 01/Men/1980, Permen juru las, pesawat angkat, dll.) dan persyaratan kompetensi/sertifikasi spesifik (Ahli Utama/Madya/Muda K3 Konstruksi, SIO operator, SILO, petugas P3K bersertifikat). Keduanya spesifik dan relevan konstruksi, anchor 100.",
+    "tanggap_darurat": "Tidak ada prosedur darurat (D.2 kosong dari isi darurat). Hanya beberapa elemen: petugas tanggap darurat dan petugas P3K dengan tugasnya, spesifikasi kotak P3K (1 per 25 pekerja), petugas peran kebakaran disebut. Tidak ada kontak darurat, jalur evakuasi/titik kumpul, drill, atau skenario. Anchor 50 (beberapa elemen tanpa prosedur jelas)."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "RK3K sangat singkat, sebagian besar berupa teks template SMKK dengan isi spesifik proyek minimal (hanya satu baris IBPR dan satu baris JSA). Regulasi dan kompetensi cukup kuat, tetapi bahaya, pengendalian, dan tanggap darurat sangat lemah. Tabel regulasi (hal. 10) dan program kepedulian (hal. 12) terekstraksi berantakan."
+}

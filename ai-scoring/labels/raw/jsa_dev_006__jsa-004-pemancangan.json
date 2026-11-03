@@ -1,0 +1,106 @@
+{
+  "file_name": "jsa_dev_006__jsa-004-pemancangan.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 75,
+    "tanggap_darurat": 0
+  },
+  "elements_found": [
+    "identitas pekerjaan",
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "penanggung jawab atau pelaksana pekerjaan",
+    "tanda tangan/persetujuan"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {
+        "page": 1,
+        "quote": "JOB SAFETY & ENVIRONMENT ANALYSIS"
+      },
+      {
+        "page": 1,
+        "quote": "BBP/HSE/JSA-004/XII/2019"
+      },
+      {
+        "page": 1,
+        "quote": "PotensiBahaya | Pengendalian/Kontrol | Penanggung Jawab"
+      },
+      {
+        "page": 4,
+        "quote": "Dibuat oleh :"
+      },
+      {
+        "page": 4,
+        "quote": "Disetujui oleh :"
+      },
+      {
+        "page": 4,
+        "quote": "Tanda Tangan :"
+      }
+    ],
+    "identifikasi_bahaya_risiko": [
+      {
+        "page": 2,
+        "quote": "Tenggelam - Suarabising - Terti mpamaterial -"
+      },
+      {
+        "page": 2,
+        "quote": "Tiangpancangretak/ - terpotongdanambruk"
+      },
+      {
+        "page": 1,
+        "quote": "Alatjatuhkenakaki"
+      }
+    ],
+    "pengendalian_risiko_apd": [
+      {
+        "page": 2,
+        "quote": "menggunakanFullbodyharnessdoublehookdan"
+      },
+      {
+        "page": 2,
+        "quote": "Memastikanpekerjamemakaipelampung - Pastikanpekerjamemakaiearplug"
+      },
+      {
+        "page": 3,
+        "quote": "Pemberianbantalankayusetebal5cmdiantara"
+      },
+      {
+        "page": 4,
+        "quote": "Peralatan kerja disimpan dengan baik dan dibersihkan"
+      }
+    ],
+    "kepatuhan_regulasi_standar": [
+      {
+        "page": 1,
+        "quote": "MemastikanoperatorkendaranberatmemilikiSIM - atauSIMPERsesuaidenganunityangdioperasikan"
+      },
+      {
+        "page": 1,
+        "quote": "Memastikananggotakerjamemilikikompetensi"
+      },
+      {
+        "page": 2,
+        "quote": "Memastikanpekerjatelahmendapatkanpelatihan - bekerjapadaketi nggian"
+      }
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/7 elemen ada: lokasi, pekerjaan, nomor JSEA BBP/HSE/JSA-004/XII/2019, urutan pekerjaan, potensi bahaya, kontrol, APD, kolom Penanggung Jawab (HSE, Supervisor, Foreman, Pekerja), serta blok Dibuat/Diperiksa/Disetujui oleh dengan tanda tangan (kosong tetapi dihitung ada). Catatan: hanya langkah 1, 2, dan 15 yang ada (3-14 tidak ada), dan langkah yang ada hanya mencakup pemancangan, bukan concrete repair atau pemasangan fender.",
+    "identifikasi_bahaya_risiko": "Bahaya spesifik pekerjaan pemancangan di perairan (tenggelam, kerja ketinggian, tiang pancang ambruk, sling putus, suara bising), tetapi hanya 3 langkah dan tidak ada penilaian tingkat risiko maupun risiko sisa. Anchor 50.",
+    "pengendalian_risiko_apd": "Hampir semua bahaya punya kontrol spesifik (full body harness double hook, pelampung, earplug, barikade dan rambu K3, komunikasi signalman, cek sling, bantalan kayu 5 cm, inspeksi alat) dengan kombinasi administratif, rekayasa, dan APD. Belum 100 karena APD diulang generik ('APD lengkap' termasuk kacamata dan sarung tangan las yang tidak relevan) dan tidak ada izin kerja/PTW atau rescue plan untuk kerja ketinggian dan di atas air.",
+    "kepatuhan_regulasi_standar": "Persyaratan kompetensi spesifik (SIO or other licenses, SIM/SIMPER operator, pelatihan kerja ketinggian, rigger/signalman) tetapi tidak ada rujukan regulasi atau standar bernomor/bernama. Anchor 75.",
+    "tanggap_darurat": "Tidak ada prosedur darurat, kontak darurat, APAR, P3K, rescue plan, atau titik kumpul. Pelampung hanya APD, bukan instruksi darurat."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "JSEA pemancangan dengan struktur lengkap, kontrol spesifik, dan persyaratan kompetensi (SIO, SIM/SIMPER, pelatihan), tetapi tanpa penilaian risiko, tanpa regulasi bernomor, dan tanpa tanggap darurat. Teks kehilangan spasi, isi sudah diverifikasi pada PDF halaman 1-5."
+}

@@ -1,0 +1,912 @@
+{
+  "documents": 96,
+  "total_chars": 2120461,
+  "documents_with_empty_pages": [
+    "jsa_dev_003__52-jsa-pengecatan-dinding.pdf",
+    "jsa_dev_019__jsa-install-grounding-rod.pdf",
+    "jsa_test_003__jsa-assembly-pc2000-bnt-rev.pdf",
+    "jsa_test_013__jsa-pemasangan-gantry-crane.pdf",
+    "jsa_test_015__jsa-pengecoran-17.pdf",
+    "jsa_test_019__jsa-pengelasan-2.pdf",
+    "hse_plan_dev_002__3e-rkk-rencana-keselamatan-kerja.pdf",
+    "hse_plan_dev_004__dokumen-rk3k.pdf",
+    "hse_plan_test_004__hse-plan-15.pdf",
+    "hse_plan_test_005__hse-plan-53.pdf",
+    "hse_plan_test_012__rk3k-konstruksi-waryory.pdf"
+  ],
+  "jsa_table_row_ratio_mean": 0.388,
+  "rows": [
+    {
+      "file_name": "jsa_dev_001__027jsa-hydrotest-rev.pdf",
+      "category": "jsa",
+      "pages_manifest": 13,
+      "pages_with_text": 13,
+      "chars": 14533,
+      "empty_pages": [],
+      "table_row_ratio": 0.669
+    },
+    {
+      "file_name": "jsa_dev_002__1-jsa-install-scaffolding.pdf",
+      "category": "jsa",
+      "pages_manifest": 37,
+      "pages_with_text": 36,
+      "chars": 39125,
+      "empty_pages": [],
+      "table_row_ratio": 0.605
+    },
+    {
+      "file_name": "jsa_dev_003__52-jsa-pengecatan-dinding.pdf",
+      "category": "jsa",
+      "pages_manifest": 8,
+      "pages_with_text": 7,
+      "chars": 3508,
+      "empty_pages": [
+        6
+      ],
+      "table_row_ratio": 0.365
+    },
+    {
+      "file_name": "jsa_dev_004__form-jsa-penggalian.pdf",
+      "category": "jsa",
+      "pages_manifest": 8,
+      "pages_with_text": 8,
+      "chars": 5236,
+      "empty_pages": [],
+      "table_row_ratio": 0.16
+    },
+    {
+      "file_name": "jsa_dev_005.pdf",
+      "category": "jsa",
+      "pages_manifest": 14,
+      "pages_with_text": 14,
+      "chars": 28614,
+      "empty_pages": [],
+      "table_row_ratio": 0.8
+    },
+    {
+      "file_name": "jsa_dev_006__jsa-004-pemancangan.pdf",
+      "category": "jsa",
+      "pages_manifest": 5,
+      "pages_with_text": 5,
+      "chars": 4471,
+      "empty_pages": [],
+      "table_row_ratio": 0.107
+    },
+    {
+      "file_name": "jsa_dev_007__jsa-011-pemasangan-sirtu.pdf",
+      "category": "jsa",
+      "pages_manifest": 7,
+      "pages_with_text": 7,
+      "chars": 7635,
+      "empty_pages": [],
+      "table_row_ratio": 0.64
+    },
+    {
+      "file_name": "jsa_dev_008__jsa-034-pemasangan-scaffolding-9.pdf",
+      "category": "jsa",
+      "pages_manifest": 9,
+      "pages_with_text": 9,
+      "chars": 12259,
+      "empty_pages": [],
+      "table_row_ratio": 0.81
+    },
+    {
+      "file_name": "jsa_dev_009__jsa-2-4.pdf",
+      "category": "jsa",
+      "pages_manifest": 10,
+      "pages_with_text": 10,
+      "chars": 18764,
+      "empty_pages": [],
+      "table_row_ratio": 0.512
+    },
+    {
+      "file_name": "jsa_dev_010__jsa-amp-hira-loading-amp-unloading-kereta.pdf",
+      "category": "jsa",
+      "pages_manifest": 5,
+      "pages_with_text": 5,
+      "chars": 7384,
+      "empty_pages": [],
+      "table_row_ratio": 0.636
+    },
+    {
+      "file_name": "jsa_dev_011__jsa-bongkar-1-ton.pdf",
+      "category": "jsa",
+      "pages_manifest": 8,
+      "pages_with_text": 7,
+      "chars": 10272,
+      "empty_pages": [],
+      "table_row_ratio": 0.904
+    },
+    {
+      "file_name": "jsa_dev_012__jsa-drainase.pdf",
+      "category": "jsa",
+      "pages_manifest": 6,
+      "pages_with_text": 6,
+      "chars": 6093,
+      "empty_pages": [],
+      "table_row_ratio": 0.213
+    },
+    {
+      "file_name": "jsa_dev_013__jsa-fabrikasi-stairway.pdf",
+      "category": "jsa",
+      "pages_manifest": 23,
+      "pages_with_text": 23,
+      "chars": 47838,
+      "empty_pages": [],
+      "table_row_ratio": 0.026
+    },
+    {
+      "file_name": "jsa_dev_014__jsa-fabrikasi-support.pdf",
+      "category": "jsa",
+      "pages_manifest": 4,
+      "pages_with_text": 4,
+      "chars": 5831,
+      "empty_pages": [],
+      "table_row_ratio": 0.585
+    },
+    {
+      "file_name": "jsa_dev_015__jsa-galian.pdf",
+      "category": "jsa",
+      "pages_manifest": 3,
+      "pages_with_text": 3,
+      "chars": 2687,
+      "empty_pages": [],
+      "table_row_ratio": 0.346
+    },
+    {
+      "file_name": "jsa_dev_016__jsa-hira-cleaning-servis.pdf",
+      "category": "jsa",
+      "pages_manifest": 9,
+      "pages_with_text": 9,
+      "chars": 11666,
+      "empty_pages": [],
+      "table_row_ratio": 0.182
+    },
+    {
+      "file_name": "jsa_dev_017__jsa-hot-work-in-confined-spaces.pdf",
+      "category": "jsa",
+      "pages_manifest": 7,
+      "pages_with_text": 7,
+      "chars": 11155,
+      "empty_pages": [],
+      "table_row_ratio": 0.109
+    },
+    {
+      "file_name": "jsa_dev_018__jsa-instalasi-overhead-crane-station-dumai-dan-station-duri.pdf",
+      "category": "jsa",
+      "pages_manifest": 11,
+      "pages_with_text": 11,
+      "chars": 10120,
+      "empty_pages": [],
+      "table_row_ratio": 0.058
+    },
+    {
+      "file_name": "jsa_dev_019__jsa-install-grounding-rod.pdf",
+      "category": "jsa",
+      "pages_manifest": 5,
+      "pages_with_text": 3,
+      "chars": 5476,
+      "empty_pages": [
+        5
+      ],
+      "table_row_ratio": 0.008
+    },
+    {
+      "file_name": "jsa_dev_020__jsa-install-orifice.pdf",
+      "category": "jsa",
+      "pages_manifest": 8,
+      "pages_with_text": 7,
+      "chars": 6908,
+      "empty_pages": [],
+      "table_row_ratio": 0.619
+    },
+    {
+      "file_name": "jsa_dev_021__jsa-install-pipe-rack.pdf",
+      "category": "jsa",
+      "pages_manifest": 6,
+      "pages_with_text": 6,
+      "chars": 10169,
+      "empty_pages": [],
+      "table_row_ratio": 0.425
+    },
+    {
+      "file_name": "jsa_dev_022__jsa-install-shelter.pdf",
+      "category": "jsa",
+      "pages_manifest": 25,
+      "pages_with_text": 25,
+      "chars": 35972,
+      "empty_pages": [],
+      "table_row_ratio": 0.198
+    },
+    {
+      "file_name": "jsa_dev_023__jsa-land-clearing-area.pdf",
+      "category": "jsa",
+      "pages_manifest": 5,
+      "pages_with_text": 5,
+      "chars": 5316,
+      "empty_pages": [],
+      "table_row_ratio": 0.708
+    },
+    {
+      "file_name": "jsa_dev_024__jsa-loading-unloading-pondasi.pdf",
+      "category": "jsa",
+      "pages_manifest": 16,
+      "pages_with_text": 16,
+      "chars": 43194,
+      "empty_pages": [],
+      "table_row_ratio": 0.171
+    },
+    {
+      "file_name": "jsa_dev_025__jsa-pekerjaan-pengeboran-rev-0.pdf",
+      "category": "jsa",
+      "pages_manifest": 4,
+      "pages_with_text": 4,
+      "chars": 5263,
+      "empty_pages": [],
+      "table_row_ratio": 0.75
+    },
+    {
+      "file_name": "jsa_dev_026__jsa-pemancangan-darat.pdf",
+      "category": "jsa",
+      "pages_manifest": 3,
+      "pages_with_text": 3,
+      "chars": 5310,
+      "empty_pages": [],
+      "table_row_ratio": 0.514
+    },
+    {
+      "file_name": "jsa_dev_027__jsa-pemancangan-hspd.pdf",
+      "category": "jsa",
+      "pages_manifest": 5,
+      "pages_with_text": 5,
+      "chars": 7693,
+      "empty_pages": [],
+      "table_row_ratio": 0.258
+    },
+    {
+      "file_name": "jsa_dev_028__jsa-pemancangan-hspd-3.pdf",
+      "category": "jsa",
+      "pages_manifest": 9,
+      "pages_with_text": 7,
+      "chars": 8800,
+      "empty_pages": [],
+      "table_row_ratio": 0.5
+    },
+    {
+      "file_name": "jsa_dev_029__jsa-pemancangan-rev001.pdf",
+      "category": "jsa",
+      "pages_manifest": 7,
+      "pages_with_text": 7,
+      "chars": 7899,
+      "empty_pages": [],
+      "table_row_ratio": 0.083
+    },
+    {
+      "file_name": "jsa_dev_030__jsa-pemasangan-instalasi-ipal-.pdf",
+      "category": "jsa",
+      "pages_manifest": 5,
+      "pages_with_text": 5,
+      "chars": 6924,
+      "empty_pages": [],
+      "table_row_ratio": 0.776
+    },
+    {
+      "file_name": "jsa_dev_031__jsa-pemasangan-panel.pdf",
+      "category": "jsa",
+      "pages_manifest": 1,
+      "pages_with_text": 1,
+      "chars": 1890,
+      "empty_pages": [],
+      "table_row_ratio": 0.806
+    },
+    {
+      "file_name": "jsa_dev_032__jsa-pemasangan-tiang-beton-listrik.pdf",
+      "category": "jsa",
+      "pages_manifest": 5,
+      "pages_with_text": 4,
+      "chars": 6338,
+      "empty_pages": [],
+      "table_row_ratio": 0.897
+    },
+    {
+      "file_name": "jsa_dev_033__jsa-pengelasan-14.pdf",
+      "category": "jsa",
+      "pages_manifest": 4,
+      "pages_with_text": 3,
+      "chars": 4495,
+      "empty_pages": [],
+      "table_row_ratio": 0.514
+    },
+    {
+      "file_name": "jsa_dev_034__jsa-pengelasan-diatas-scaffolding.pdf",
+      "category": "jsa",
+      "pages_manifest": 2,
+      "pages_with_text": 2,
+      "chars": 8646,
+      "empty_pages": [],
+      "table_row_ratio": 0.088
+    },
+    {
+      "file_name": "jsa_dev_035__jsa-penggalian.pdf",
+      "category": "jsa",
+      "pages_manifest": 9,
+      "pages_with_text": 8,
+      "chars": 9293,
+      "empty_pages": [],
+      "table_row_ratio": 0.267
+    },
+    {
+      "file_name": "jsa_dev_036__jsa-penggalian-drainase.pdf",
+      "category": "jsa",
+      "pages_manifest": 6,
+      "pages_with_text": 6,
+      "chars": 4758,
+      "empty_pages": [],
+      "table_row_ratio": 0.0
+    },
+    {
+      "file_name": "jsa_dev_037__jsa-pondasi.pdf",
+      "category": "jsa",
+      "pages_manifest": 2,
+      "pages_with_text": 2,
+      "chars": 2145,
+      "empty_pages": [],
+      "table_row_ratio": 0.391
+    },
+    {
+      "file_name": "jsa_dev_038__jsa-scaffolding-7.pdf",
+      "category": "jsa",
+      "pages_manifest": 54,
+      "pages_with_text": 54,
+      "chars": 33279,
+      "empty_pages": [],
+      "table_row_ratio": 0.094
+    },
+    {
+      "file_name": "jsa_dev_039__jsa-scaffolding-perancah.pdf",
+      "category": "jsa",
+      "pages_manifest": 3,
+      "pages_with_text": 3,
+      "chars": 3976,
+      "empty_pages": [],
+      "table_row_ratio": 0.364
+    },
+    {
+      "file_name": "jsa_dev_040__jsa-uphk-crane-50-ton.pdf",
+      "category": "jsa",
+      "pages_manifest": 1,
+      "pages_with_text": 1,
+      "chars": 1449,
+      "empty_pages": [],
+      "table_row_ratio": 0.467
+    },
+    {
+      "file_name": "jsa_test_001__03-jsa-pekerjaan-bekisting-balok-dan-pelat-lantai.pdf",
+      "category": "jsa",
+      "pages_manifest": 2,
+      "pages_with_text": 2,
+      "chars": 4193,
+      "empty_pages": [],
+      "table_row_ratio": 0.206
+    },
+    {
+      "file_name": "jsa_test_002__form-jsa-4.pdf",
+      "category": "jsa",
+      "pages_manifest": 6,
+      "pages_with_text": 6,
+      "chars": 6899,
+      "empty_pages": [],
+      "table_row_ratio": 0.183
+    },
+    {
+      "file_name": "jsa_test_003__jsa-assembly-pc2000-bnt-rev.pdf",
+      "category": "jsa",
+      "pages_manifest": 11,
+      "pages_with_text": 10,
+      "chars": 15664,
+      "empty_pages": [
+        5
+      ],
+      "table_row_ratio": 0.385
+    },
+    {
+      "file_name": "jsa_test_004__jsa-bongkar-bop.pdf",
+      "category": "jsa",
+      "pages_manifest": 2,
+      "pages_with_text": 2,
+      "chars": 2558,
+      "empty_pages": [],
+      "table_row_ratio": 0.19
+    },
+    {
+      "file_name": "jsa_test_005__jsa-bongkar-tiang-pju.pdf",
+      "category": "jsa",
+      "pages_manifest": 6,
+      "pages_with_text": 6,
+      "chars": 5776,
+      "empty_pages": [],
+      "table_row_ratio": 0.913
+    },
+    {
+      "file_name": "jsa_test_006__jsa-esdv-makassar-rev3.pdf",
+      "category": "jsa",
+      "pages_manifest": 14,
+      "pages_with_text": 14,
+      "chars": 32213,
+      "empty_pages": [],
+      "table_row_ratio": 0.655
+    },
+    {
+      "file_name": "jsa_test_007__jsa-fabrikasi.pdf",
+      "category": "jsa",
+      "pages_manifest": 3,
+      "pages_with_text": 3,
+      "chars": 3000,
+      "empty_pages": [],
+      "table_row_ratio": 0.3
+    },
+    {
+      "file_name": "jsa_test_008__jsa-galian-3.pdf",
+      "category": "jsa",
+      "pages_manifest": 3,
+      "pages_with_text": 3,
+      "chars": 4892,
+      "empty_pages": [],
+      "table_row_ratio": 0.32
+    },
+    {
+      "file_name": "jsa_test_009__jsa-gathering-station-2-.pdf",
+      "category": "jsa",
+      "pages_manifest": 7,
+      "pages_with_text": 7,
+      "chars": 14706,
+      "empty_pages": [],
+      "table_row_ratio": 0.304
+    },
+    {
+      "file_name": "jsa_test_010__jsa-golden-joint-2.pdf",
+      "category": "jsa",
+      "pages_manifest": 5,
+      "pages_with_text": 5,
+      "chars": 8745,
+      "empty_pages": [],
+      "table_row_ratio": 0.317
+    },
+    {
+      "file_name": "jsa_test_011__jsa-install-squer-tank200bbls.pdf",
+      "category": "jsa",
+      "pages_manifest": 3,
+      "pages_with_text": 2,
+      "chars": 2443,
+      "empty_pages": [],
+      "table_row_ratio": 0.217
+    },
+    {
+      "file_name": "jsa_test_012__jsa-land-clearing.pdf",
+      "category": "jsa",
+      "pages_manifest": 4,
+      "pages_with_text": 4,
+      "chars": 5387,
+      "empty_pages": [],
+      "table_row_ratio": 0.356
+    },
+    {
+      "file_name": "jsa_test_013__jsa-pemasangan-gantry-crane.pdf",
+      "category": "jsa",
+      "pages_manifest": 5,
+      "pages_with_text": 4,
+      "chars": 4643,
+      "empty_pages": [
+        5
+      ],
+      "table_row_ratio": 0.33
+    },
+    {
+      "file_name": "jsa_test_014__jsa-pemasangan-oil-boom.pdf",
+      "category": "jsa",
+      "pages_manifest": 9,
+      "pages_with_text": 8,
+      "chars": 6550,
+      "empty_pages": [],
+      "table_row_ratio": 0.126
+    },
+    {
+      "file_name": "jsa_test_015__jsa-pengecoran-17.pdf",
+      "category": "jsa",
+      "pages_manifest": 32,
+      "pages_with_text": 17,
+      "chars": 4075,
+      "empty_pages": [
+        10,
+        11,
+        12,
+        26,
+        27,
+        31
+      ],
+      "table_row_ratio": 0.13
+    },
+    {
+      "file_name": "jsa_test_016__jsa-pengecoran-menggunakan-excavator.pdf",
+      "category": "jsa",
+      "pages_manifest": 1,
+      "pages_with_text": 1,
+      "chars": 2833,
+      "empty_pages": [],
+      "table_row_ratio": 0.64
+    },
+    {
+      "file_name": "jsa_test_017__jsa-pengecoran-pondasi-2.pdf",
+      "category": "jsa",
+      "pages_manifest": 8,
+      "pages_with_text": 8,
+      "chars": 8805,
+      "empty_pages": [],
+      "table_row_ratio": 0.345
+    },
+    {
+      "file_name": "jsa_test_018__jsa-pengelasan.pdf",
+      "category": "jsa",
+      "pages_manifest": 7,
+      "pages_with_text": 7,
+      "chars": 7946,
+      "empty_pages": [],
+      "table_row_ratio": 0.248
+    },
+    {
+      "file_name": "jsa_test_019__jsa-pengelasan-2.pdf",
+      "category": "jsa",
+      "pages_manifest": 3,
+      "pages_with_text": 2,
+      "chars": 1363,
+      "empty_pages": [
+        1
+      ],
+      "table_row_ratio": 0.364
+    },
+    {
+      "file_name": "jsa_test_020__jsa-penggalian-manual-dan-mekanis-2018.pdf",
+      "category": "jsa",
+      "pages_manifest": 12,
+      "pages_with_text": 12,
+      "chars": 13143,
+      "empty_pages": [],
+      "table_row_ratio": 0.233
+    },
+    {
+      "file_name": "jsa_test_021__jsa-penggalian-tanah.pdf",
+      "category": "jsa",
+      "pages_manifest": 10,
+      "pages_with_text": 10,
+      "chars": 24375,
+      "empty_pages": [],
+      "table_row_ratio": 0.184
+    },
+    {
+      "file_name": "jsa_test_022__jsa-truck-mixer.pdf",
+      "category": "jsa",
+      "pages_manifest": 4,
+      "pages_with_text": 4,
+      "chars": 6370,
+      "empty_pages": [],
+      "table_row_ratio": 0.467
+    },
+    {
+      "file_name": "hse_plan_dev_001__03-rkk-rencana-keselamatan-kerja.pdf",
+      "category": "hse_plan",
+      "pages_manifest": 18,
+      "pages_with_text": 18,
+      "chars": 33952,
+      "empty_pages": [],
+      "table_row_ratio": 0.048
+    },
+    {
+      "file_name": "hse_plan_dev_002__3e-rkk-rencana-keselamatan-kerja.pdf",
+      "category": "hse_plan",
+      "pages_manifest": 41,
+      "pages_with_text": 40,
+      "chars": 52728,
+      "empty_pages": [
+        24
+      ],
+      "table_row_ratio": 0.278
+    },
+    {
+      "file_name": "hse_plan_dev_003__dokumen-pra-rk3k.pdf",
+      "category": "hse_plan",
+      "pages_manifest": 8,
+      "pages_with_text": 7,
+      "chars": 12074,
+      "empty_pages": [],
+      "table_row_ratio": 0.079
+    },
+    {
+      "file_name": "hse_plan_dev_004__dokumen-rk3k.pdf",
+      "category": "hse_plan",
+      "pages_manifest": 27,
+      "pages_with_text": 23,
+      "chars": 33838,
+      "empty_pages": [
+        9,
+        10
+      ],
+      "table_row_ratio": 0.08
+    },
+    {
+      "file_name": "hse_plan_dev_005__draft-hsse-plan-rev-2-2019-rahma-mandiri.pdf",
+      "category": "hse_plan",
+      "pages_manifest": 20,
+      "pages_with_text": 20,
+      "chars": 19432,
+      "empty_pages": [],
+      "table_row_ratio": 0.285
+    },
+    {
+      "file_name": "hse_plan_dev_006__hse-plan-8.pdf",
+      "category": "hse_plan",
+      "pages_manifest": 10,
+      "pages_with_text": 10,
+      "chars": 14265,
+      "empty_pages": [],
+      "table_row_ratio": 0.146
+    },
+    {
+      "file_name": "hse_plan_dev_007__hse-plan-k3-dyahpdf.pdf",
+      "category": "hse_plan",
+      "pages_manifest": 16,
+      "pages_with_text": 16,
+      "chars": 21154,
+      "empty_pages": [],
+      "table_row_ratio": 0.144
+    },
+    {
+      "file_name": "hse_plan_dev_008__hse-plan-pekerjaan-pagar-pengaman-belakang-banua-patra-pertamina-ru-v-balikpapan.pdf",
+      "category": "hse_plan",
+      "pages_manifest": 31,
+      "pages_with_text": 31,
+      "chars": 75724,
+      "empty_pages": [],
+      "table_row_ratio": 0.084
+    },
+    {
+      "file_name": "hse_plan_dev_009__hse-plan-pt-amka-persero.pdf",
+      "category": "hse_plan",
+      "pages_manifest": 61,
+      "pages_with_text": 60,
+      "chars": 117250,
+      "empty_pages": [],
+      "table_row_ratio": 0.099
+    },
+    {
+      "file_name": "hse_plan_dev_010__hse-plan-pt-bgm.pdf",
+      "category": "hse_plan",
+      "pages_manifest": 30,
+      "pages_with_text": 29,
+      "chars": 34015,
+      "empty_pages": [],
+      "table_row_ratio": 0.288
+    },
+    {
+      "file_name": "hse_plan_dev_011__hse-plan-rencana-k3ll-pt-dian-bahari-sejati.pdf",
+      "category": "hse_plan",
+      "pages_manifest": 21,
+      "pages_with_text": 21,
+      "chars": 39417,
+      "empty_pages": [],
+      "table_row_ratio": 0.008
+    },
+    {
+      "file_name": "hse_plan_dev_012__pra-rencana-keselamatan-dan-kesehatan-kerja-kontrak-pra-rk3k-.pdf",
+      "category": "hse_plan",
+      "pages_manifest": 13,
+      "pages_with_text": 13,
+      "chars": 23433,
+      "empty_pages": [],
+      "table_row_ratio": 0.077
+    },
+    {
+      "file_name": "hse_plan_dev_013__pra-rk3k-17.pdf",
+      "category": "hse_plan",
+      "pages_manifest": 23,
+      "pages_with_text": 23,
+      "chars": 25941,
+      "empty_pages": [],
+      "table_row_ratio": 0.093
+    },
+    {
+      "file_name": "hse_plan_dev_014__rencana-k3-7.pdf",
+      "category": "hse_plan",
+      "pages_manifest": 20,
+      "pages_with_text": 20,
+      "chars": 37865,
+      "empty_pages": [],
+      "table_row_ratio": 0.014
+    },
+    {
+      "file_name": "hse_plan_dev_015__rencana-keselamatan-kerja-rkk-4.pdf",
+      "category": "hse_plan",
+      "pages_manifest": 22,
+      "pages_with_text": 13,
+      "chars": 31553,
+      "empty_pages": [],
+      "table_row_ratio": 0.0
+    },
+    {
+      "file_name": "hse_plan_dev_016__rencana-keselamatan-kerja-rkk-5.pdf",
+      "category": "hse_plan",
+      "pages_manifest": 12,
+      "pages_with_text": 12,
+      "chars": 17240,
+      "empty_pages": [],
+      "table_row_ratio": 0.211
+    },
+    {
+      "file_name": "hse_plan_dev_017__rencana-keselamatan-kerja-rkk-8.pdf",
+      "category": "hse_plan",
+      "pages_manifest": 34,
+      "pages_with_text": 34,
+      "chars": 88197,
+      "empty_pages": [],
+      "table_row_ratio": 0.29
+    },
+    {
+      "file_name": "hse_plan_dev_018__rencana-keselamatan-kesehatan-kerja-dan-lingkungan-rk3l.pdf",
+      "category": "hse_plan",
+      "pages_manifest": 18,
+      "pages_with_text": 18,
+      "chars": 29211,
+      "empty_pages": [],
+      "table_row_ratio": 0.071
+    },
+    {
+      "file_name": "hse_plan_dev_019__rencana-keselematan-kerja-rkk.pdf",
+      "category": "hse_plan",
+      "pages_manifest": 46,
+      "pages_with_text": 45,
+      "chars": 85351,
+      "empty_pages": [],
+      "table_row_ratio": 0.137
+    },
+    {
+      "file_name": "hse_plan_dev_020__rencana-keslamatan-konstruksi-rk3k.pdf",
+      "category": "hse_plan",
+      "pages_manifest": 24,
+      "pages_with_text": 24,
+      "chars": 33153,
+      "empty_pages": [],
+      "table_row_ratio": 0.075
+    },
+    {
+      "file_name": "hse_plan_dev_021__rk3k-22.pdf",
+      "category": "hse_plan",
+      "pages_manifest": 39,
+      "pages_with_text": 39,
+      "chars": 24787,
+      "empty_pages": [],
+      "table_row_ratio": 0.16
+    },
+    {
+      "file_name": "hse_plan_dev_022__rk3k-57.pdf",
+      "category": "hse_plan",
+      "pages_manifest": 36,
+      "pages_with_text": 32,
+      "chars": 73916,
+      "empty_pages": [],
+      "table_row_ratio": 0.07
+    },
+    {
+      "file_name": "hse_plan_test_001__321728259-rencana-k3-proyek-konstruksi-rk3k-pdf.pdf",
+      "category": "hse_plan",
+      "pages_manifest": 18,
+      "pages_with_text": 18,
+      "chars": 17349,
+      "empty_pages": [],
+      "table_row_ratio": 0.076
+    },
+    {
+      "file_name": "hse_plan_test_002__a-kebijakan-k3-rencana-keselamatan-dan-kesehatan-kerja-konstruksi-rk3k.pdf",
+      "category": "hse_plan",
+      "pages_manifest": 23,
+      "pages_with_text": 23,
+      "chars": 44078,
+      "empty_pages": [],
+      "table_row_ratio": 0.0
+    },
+    {
+      "file_name": "hse_plan_test_003__contoh-hse-plan-subcont-pdf.pdf",
+      "category": "hse_plan",
+      "pages_manifest": 19,
+      "pages_with_text": 19,
+      "chars": 27404,
+      "empty_pages": [],
+      "table_row_ratio": 0.054
+    },
+    {
+      "file_name": "hse_plan_test_004__hse-plan-15.pdf",
+      "category": "hse_plan",
+      "pages_manifest": 21,
+      "pages_with_text": 20,
+      "chars": 19179,
+      "empty_pages": [
+        5
+      ],
+      "table_row_ratio": 0.077
+    },
+    {
+      "file_name": "hse_plan_test_005__hse-plan-53.pdf",
+      "category": "hse_plan",
+      "pages_manifest": 58,
+      "pages_with_text": 53,
+      "chars": 62065,
+      "empty_pages": [
+        22
+      ],
+      "table_row_ratio": 0.069
+    },
+    {
+      "file_name": "hse_plan_test_006__hse-plan-contractor-pertamina-ru-v-balikpapan.pdf",
+      "category": "hse_plan",
+      "pages_manifest": 13,
+      "pages_with_text": 13,
+      "chars": 15639,
+      "empty_pages": [],
+      "table_row_ratio": 0.147
+    },
+    {
+      "file_name": "hse_plan_test_007__hse-plan-crp-pbbce-dumai-update.pdf",
+      "category": "hse_plan",
+      "pages_manifest": 125,
+      "pages_with_text": 121,
+      "chars": 170553,
+      "empty_pages": [],
+      "table_row_ratio": 0.042
+    },
+    {
+      "file_name": "hse_plan_test_008__pra-rencana-keselamatan-dan-kesehatan-kerja-kontrak.pdf",
+      "category": "hse_plan",
+      "pages_manifest": 19,
+      "pages_with_text": 18,
+      "chars": 23853,
+      "empty_pages": [],
+      "table_row_ratio": 0.285
+    },
+    {
+      "file_name": "hse_plan_test_009__pra-rk3k-irigasi-salimbatu.pdf",
+      "category": "hse_plan",
+      "pages_manifest": 7,
+      "pages_with_text": 7,
+      "chars": 16312,
+      "empty_pages": [],
+      "table_row_ratio": 0.049
+    },
+    {
+      "file_name": "hse_plan_test_010__rk3k-10.pdf",
+      "category": "hse_plan",
+      "pages_manifest": 31,
+      "pages_with_text": 31,
+      "chars": 33534,
+      "empty_pages": [],
+      "table_row_ratio": 0.03
+    },
+    {
+      "file_name": "hse_plan_test_011__rk3k-40.pdf",
+      "category": "hse_plan",
+      "pages_manifest": 8,
+      "pages_with_text": 8,
+      "chars": 9112,
+      "empty_pages": [],
+      "table_row_ratio": 0.1
+    },
+    {
+      "file_name": "hse_plan_test_012__rk3k-konstruksi-waryory.pdf",
+      "category": "hse_plan",
+      "pages_manifest": 61,
+      "pages_with_text": 57,
+      "chars": 97924,
+      "empty_pages": [
+        23
+      ],
+      "table_row_ratio": 0.113
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "file_name": "jsa_dev_037__jsa-pondasi.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 0,
+    "tanggap_darurat": 0
+  },
+  "elements_found": [
+    "identitas pekerjaan",
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "penanggung jawab atau pelaksana pekerjaan",
+    "tanda tangan/persetujuan"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "Lokasi :PertaminaRUII"},
+      {"page": 1, "quote": "Tgl Analisa:11/19//2015"},
+      {"page": 1, "quote": "PimpinanProyek/Penanggungjawab"},
+      {"page": 1, "quote": "Disetujuioleh(Client):"},
+      {"page": 1, "quote": "SafetyShoes SafetyHelmet SafetyGlasses HandGloves Earplug"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 1, "quote": "Tertusuk besi tajam - Tertimpa tiang besi"},
+      {"page": 2, "quote": "Housekeeping | Ceceran tanah"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 2, "quote": "Gunakan peralatan mekanik untuk mendirikan"},
+      {"page": 1, "quote": "Pasang papan petunjuk pekerjaan penggalian danbarricadeline"},
+      {"page": 1, "quote": "Gunakan APD yang sesuai dan layak"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/7 elemen ada: judul 'Pengecoran', lokasi Pertamina RU II, tanggal analisa; 4 langkah kerja; bahaya dan pengendalian per langkah; daftar APD (safety shoes, helmet, glasses, gloves, ear plug); Pimpinan Tim JSA dan Penanggungjawab Pekerjaan; kolom 'Disetujui oleh (Client)' tersedia walau kosong (dihitung ada sesuai rubrik). Anchor 100.",
+    "identifikasi_bahaya_risiko": "Bahaya tercantum per langkah dan cukup spesifik (tertusuk besi tajam, tertimpa tiang besi, terpleset lantai becek), tetapi tidak ada penilaian tingkat risiko sama sekali (tanpa matriks/nilai) dan tanpa risiko sisa. Anchor 50 (tidak ada penilaian tingkat risiko).",
+    "pengendalian_risiko_apd": "Sebagian besar langkah punya pengendalian yang dapat dilaksanakan dan memakai lebih dari satu tingkat hierarki: rekayasa (peralatan mekanik untuk mendirikan tiang), administratif (toolbox meeting, barricade line dan safety sign, pastikan area aman dari jalur orang/kendaraan), serta APD (sarung tangan, daftar APD di header). Sebagian kontrol masih generik ('Hati-hati saat melangkah', 'Gunakan APD yang sesuai dan layak'), pengendalian tidak dipetakan satu-satu ke tiap bahaya, dan tidak ada izin kerja khusus. Anchor 75.",
+    "kepatuhan_regulasi_standar": "Tidak ada rujukan regulasi/standar maupun persyaratan kompetensi atau sertifikasi personel/alat. Kolom 'SOP & Izin Kerja yang Disyaratkan' hanya berisi daftar APD. Anchor 0.",
+    "tanggap_darurat": "Tidak ada instruksi darurat, rescue plan, APAR, P3K, kontak darurat, maupun titik kumpul. Anchor 0."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "JSA pengecoran pondasi tiang sebanyak 4 langkah dengan format lengkap (7/7 elemen) tetapi tanpa penilaian risiko, tanpa rujukan regulasi/kompetensi, dan tanpa aspek tanggap darurat. Teks ekstraksi kehilangan spasi tetapi isinya terbaca dan cocok dengan PDF asli."
+}

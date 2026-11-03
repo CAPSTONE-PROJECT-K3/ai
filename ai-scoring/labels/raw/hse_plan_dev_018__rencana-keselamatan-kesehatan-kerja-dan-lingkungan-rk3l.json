@@ -1,0 +1,59 @@
+{
+  "file_name": "hse_plan_dev_018__rencana-keselamatan-kesehatan-kerja-dan-lingkungan-rk3l.pdf",
+  "category": "hse_plan",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 75,
+    "identifikasi_bahaya_risiko": 0,
+    "pengendalian_risiko_apd": 50,
+    "kepatuhan_regulasi_standar": 50,
+    "tanggap_darurat": 50
+  },
+  "elements_found": [
+    "Identitas proyek/kontraktor dan ruang lingkup pekerjaan",
+    "Kebijakan K3/HSE yang ditandatangani pimpinan",
+    "Organisasi K3 beserta tugas dan tanggung jawab",
+    "Program K3 (induction, toolbox meeting, inspeksi, pelatihan)",
+    "APD dan peralatan keselamatan",
+    "Prosedur tanggap darurat",
+    "Pelaporan/investigasi insiden atau pemantauan kinerja K3 (KPI)"
+  ],
+  "elements_missing": [
+    "Identifikasi bahaya dan penilaian risiko (HIRADC/IBPR/HIRA)"
+  ],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "SITE LEVELING AND COAL JETTY FACILITIES"},
+      {"page": 5, "quote": "PT Tractus Multi Services berkomitment untuk memelihara suatu sistem Manajemen K3L yang memberikan"},
+      {"page": 7, "quote": "Project Manager adalah Penganggung Jawab tertinggi terhadap masalah K3L selama pekerjaan proyek"},
+      {"page": 10, "quote": "Alat Pelindung Diri (APD) wajib yang harus dipakai oleh setiap karyawan selama melakukan pekerjaan"},
+      {"page": 11, "quote": "Pertemuan K3L akan dilakukan secara berkala."},
+      {"page": 15, "quote": "KONTRAKTOR menetapkan suatu sistem tanggap darurat untuk meminimalkan konseskuensi yang timbul"},
+      {"page": 14, "quote": "Total recordable rate (TRIR)"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 10, "quote": "Sarung tangan"},
+      {"page": 10, "quote": "Kontrakator wajib menyediakan APD yang diperlukan untuk pekerjaan"},
+      {"page": 14, "quote": "Menyediakan driptary pada lokasi penyimpanan sementara bahan bakar/ bahan kimia"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 8, "quote": "KONTRAKTOR akan menerapkan dan melaksanakan kegiatan K3L sesuai dengan Standar KONTRAKTOR"},
+      {"page": 9, "quote": "KONTRAKTOR harus memastikan hanya personel yang kompeten yang ditugaskan untuk meyelesaikan"}
+    ],
+    "tanggap_darurat": [
+      {"page": 16, "quote": "Team tanggap darurat project akan dibentuk untuk melakukan antisipasi penanganan kondisi darurat selama"},
+      {"page": 17, "quote": "Rumah sakit rujukan"},
+      {"page": 17, "quote": "Pertolongan"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/8 elemen ada: identitas proyek/kontraktor (cover), kebijakan K3L (bagian 2.1, tidak ditandatangani, tetap dihitung ada), organisasi dan tugas, program K3 (induksi, pertemuan, inspeksi, pelatihan), APD, sistem tanggap darurat dengan flowchart, KPI dan pelaporan/investigasi. Elemen IBPR tidak ada: bagian 4.2 hanya menyatakan kewajiban dan merujuk Lampiran 6 yang tidak disertakan (PDF hanya 18 halaman, tanpa lampiran). 7/8 = 75.",
+    "identifikasi_bahaya_risiko": "Tidak ada satu pun bahaya pekerjaan yang diidentifikasi atau dinilai. Bagian 4.2 hanya pernyataan bahwa IBPR harus dilakukan dan merujuk Lampiran 6 yang tidak ada. Anchor 0.",
+    "pengendalian_risiko_apd": "Tidak ada pengendalian per bahaya. Yang ada adalah ketentuan tingkat program yang sebagian besar generik: APD minimum (helm, sepatu safety, pakaian tertutup) plus APD tambahan 'sesuai kebutuhan', MCU, housekeeping, klasifikasi limbah, driptray dan spill kit, aturan subkontraktor. Tidak ada PTW/LOTO/gas test. Anchor 50 (ada tetapi generik, banyak mengandalkan APD).",
+    "kepatuhan_regulasi_standar": "Hanya pernyataan umum ('sesuai peraturan perundangan yang berlaku', 'personel yang kompeten') dan rujukan ke Daftar Legal K3L di Lampiran 4 yang tidak disertakan. Tidak ada UU/Permenaker/ISO bernomor; hanya kode prosedur internal (HSE-QPG, HSE-QMS) dan HSE officer sebagai 'ahli K3' tanpa sertifikasi spesifik. Anchor 50.",
+    "tanggap_darurat": "Ada sistem tanggap darurat, pembentukan tim ERT, dan flowchart kecelakaan (first aider, observasi korban, notifikasi site manager, medivac, evakuasi ke RSU rujukan Tanjung Balai Karimun) dengan penanggung jawab per langkah. Namun skenario terbatas pada cedera/medis, tidak ada kontak darurat, titik kumpul, APAR, drill, atau skenario kebakaran/jatuh/tumpahan. Lampiran 8 tidak ada. Anchor 50."
+  },
+  "text_quality": "baik",
+  "overall_note": "RK3L generik dari kontraktor yang berisi komitmen dan struktur manajemen, tanpa hasil IBPR, tanpa daftar regulasi (lampiran dirujuk tetapi tidak disertakan). Satu-satunya isi operasional spesifik adalah flowchart darurat medis dan ketentuan tumpahan."
+}

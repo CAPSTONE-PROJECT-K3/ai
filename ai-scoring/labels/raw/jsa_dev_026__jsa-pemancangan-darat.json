@@ -1,0 +1,55 @@
+{
+  "file_name": "jsa_dev_026__jsa-pemancangan-darat.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 75,
+    "tanggap_darurat": 75
+  },
+  "elements_found": [
+    "identitas pekerjaan",
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "penanggung jawab atau pelaksana",
+    "tanda tangan/persetujuan"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "JOB SAFETY ANALYSIS (JSA)"},
+      {"page": 1, "quote": "Direviewoleh HSE | Disahkanoleh , CM/SM/PM"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 2, "quote": "71 Cranetidakterkendali Uncompetendperson"},
+      {"page": 2, "quote": "82 Pekerjatersengatlistrik"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 2, "quote": "711 PastikanOperatorCraneberkompetendanbersertifikat"},
+      {"page": 2, "quote": "741 GunakanTaglineuntukmengontrolbarangyangdiangkat"},
+      {"page": 3, "quote": "1011 GunakanPelindungmata"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 2, "quote": "762 Pastikanliftinggearyangdigunakantelahdisertifikasidanmasihvalid"},
+      {"page": 2, "quote": "711 PastikanOperatorCraneberkompetendanbersertifikat"}
+    ],
+    "tanggap_darurat": [
+      {"page": 3, "quote": "3 HubungiEmergencyCall PTPP"},
+      {"page": 3, "quote": "TindakanlebihlanjutevakuasiolehTimMedisdibantuFirstAideruntukdibawakeklinikterdekat"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/7 elemen ada: judul, pekerjaan, tanggal review, department, lokasi; 11 langkah kerja; kolom potensi bahaya dan kontrol bahaya; checklist PPE; Diajukan oleh Surahman (Pelaksana); kolom Diajukan/Direview HSE/Disahkan CM/SM/PM.",
+    "identifikasi_bahaya_risiko": "Bahaya spesifik per langkah (crane tidak terkendali, overweight, sling rusak, tersengat listrik vibrator, tertimpa tiang pancang, bising, debu, paparan sinar/percikan las). Tidak ada penilaian tingkat risiko (hanya anjuran 'penilaian risiko pada menit terakhir') dan tidak ada risiko sisa. Anchor 50.",
+    "pengendalian_risiko_apd": "Mayoritas kontrol spesifik: operator crane bersertifikat, checklist alat, lifting gear tersertifikasi, tagline, load chart, lifting plan, pelindung telinga/pernapasan/mata, kedok las, cover pulley; checklist izin (hot work/cold work permit, tagging/locking, barikade). Beberapa langkah persiapan generik ('APD standar', 'posisi tubuh yang benar'), dan sebagian bahaya (nomor 93) tidak lengkap.",
+    "kepatuhan_regulasi_standar": "Persyaratan kompetensi/sertifikasi spesifik (operator crane bersertifikat, lifting gear tersertifikasi dan valid, certificate competent person, load chart). Tidak ada rujukan regulasi atau standar bernomor/bernama; hanya 'sesuai peraturan di site'.",
+    "tanggap_darurat": "Ada Rescue Plan: tindakan awal (hentikan pekerjaan, amankan lokasi), hubungi HSE, Emergency Call, PIC; informasi yang disampaikan (lokasi, jumlah korban, jenis pertolongan); evakuasi oleh tim medis dan First Aider ke klinik; checklist APAR, first aid kit, ring buoy. Nomor kontak dan titik kumpul tidak ada, dan skenario cukup umum (terjatuh, tertimpa, kesetrum, dehidrasi)."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "JSA pemancangan darat dengan banyak kontrol spesifik (lifting, sertifikasi, izin kerja) dan rescue plan, tetapi tanpa penilaian risiko dan tanpa rujukan regulasi bernomor. Teks ekstraksi kehilangan spasi tetapi dapat dibaca."
+}

@@ -1,0 +1,54 @@
+{
+  "file_name": "jsa_dev_029__jsa-pemancangan-rev001.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 75,
+    "tanggap_darurat": 25
+  },
+  "elements_found": [
+    "identitas pekerjaan",
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "penanggung jawab/pelaksana",
+    "tanda tangan/persetujuan"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "No Referensi JSA.: 001/JSA/TJA/VIVO_PARUNG/XI/2019"},
+      {"page": 1, "quote": "Disiapkan Oleh: Abdul Charis"},
+      {"page": 7, "quote": "Seluruh pekerja mengakui bahwa mereka memahami dan akan mematuhi tindakan pencegahan diatas"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 4, "quote": "Berkerjadiketinggian"},
+      {"page": 4, "quote": "AliranListrikdarigeneratorlistrik"},
+      {"page": 5, "quote": "Tertimpamaterial"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 4, "quote": "Gunakansafetyharnessjikabekerjadiketinggiandiareayangtidakberpagar"},
+      {"page": 5, "quote": "SediakanAPARdiareayangdekat/mudahterjangkaudaripekerjaan"},
+      {"page": 3, "quote": "Pekerja dilarang berada dibawah beban yang sedang diangkat termasuk area"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 2, "quote": "SIOdariDISNAKERTRANSatauLEMIGAS"},
+      {"page": 1, "quote": "PastikanpekerjamemilikisafetypassportL4"},
+      {"page": 4, "quote": "Mesinharusmempunyaisertifikatdaribadansertifikasiyangsah"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/7 elemen ada: identitas (no referensi JSA, tanggal, area, deskripsi), 9 langkah kerja, bahaya dan kontrol per langkah, APD dicentang di halaman 6, nama penyusun dan perusahaan, tabel pengakuan pekerja (kosong tetapi tersedia). Hanya ada 'Disiapkan Oleh', tidak ada kolom diperiksa/disetujui terpisah, tetapi blok tanda tangan tersedia sehingga dihitung ada.",
+    "identifikasi_bahaya_risiko": "Bahaya per langkah cukup spesifik untuk pemancangan (mobile crane, hydraulic piling, kerja ketinggian, listrik generator, mesin las, tertimpa material). Beberapa langkah generik ('pekerja tidak kompeten', 'tidak peduli dengan bahaya'). Tidak ada penilaian tingkat risiko (matriks/nilai) dan tidak ada risiko sisa, sehingga anchor 50.",
+    "pengendalian_risiko_apd": "Kontrol spesifik dan dapat dilaksanakan untuk sebagian besar bahaya (traffic man, SWL, pengganjal, safety harness, grounding generator, APAR, kedok las, barikade) dengan campuran rekayasa, administratif dan APD. APD ditentukan lewat daftar centang ikon dan sebagian generik ('APD Lengkap'); sistem PTW/Ijin Kerja Beresiko disebut di level dokumen. Tidak sepenuhnya konsisten untuk semua langkah (cuaca, pembersihan), sehingga anchor 75.",
+    "kepatuhan_regulasi_standar": "Tidak ada rujukan nama/nomor regulasi. Persyaratan kompetensi spesifik: operator SIO dari DISNAKERTRANS atau LEMIGAS, safety passport L4, sertifikat mesin dari badan sertifikasi, maintenance record, medical check up operator. Salah satu aspek spesifik, yang lain tidak ada, sehingga anchor 75.",
+    "tanggap_darurat": "Hanya APAR di area pengelasan, 'barikade dan evakuasi saat pemindahan' serta pengamat keselamatan. Tidak ada prosedur darurat, kontak, titik kumpul, atau rescue plan. Disebut sekilas, anchor 25."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "JSA pemancangan yang lengkap secara format dengan bahaya dan kontrol per langkah, tetapi tanpa penilaian risiko, tanpa rujukan regulasi nama/nomor, dan tanggap darurat hanya APAR. Teks tabel hasil ekstraksi kehilangan spasi tetapi isi masih terbaca."
+}

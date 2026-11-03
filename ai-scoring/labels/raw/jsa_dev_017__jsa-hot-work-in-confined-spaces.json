@@ -1,0 +1,51 @@
+{
+  "file_name": "jsa_dev_017__jsa-hot-work-in-confined-spaces.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 100,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 75,
+    "tanggap_darurat": 25
+  },
+  "elements_found": [
+    "identitas pekerjaan",
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "penanggung jawab atau pelaksana pekerjaan",
+    "tanda tangan/persetujuan"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "Jobactivity Hotworkinconfinedspaces"},
+      {"page": 1, "quote": "PreparedBy Reviewby Approvedby"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 1, "quote": "pengecekan atmosfer"},
+      {"page": 4, "quote": "kebocorantabung gasasetelin/LPG"},
+      {"page": 1, "quote": "RiskAssessment* | Recommendationaction TindakanPengendalian | ResultRisk*)"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 2, "quote": "Memberlakukansistem LOTO"},
+      {"page": 4, "quote": "StandbyAPAR"},
+      {"page": 5, "quote": "Pastikan sling dicek"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 2, "quote": "sertifikasibekerjadiarea ruangterbatas"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/7 elemen ada: Job activity Hot work in confined spaces, project/lokasi, nomor dokumen HSE-FF-A.1 (tanggal dan No Reg kosong); 8 tahapan pekerjaan; bahaya/risiko/akibat; tindakan pengendalian; APD WAJIB; Person in charge/SPV; kolom Prepared by, Review by, Approved by.",
+    "identifikasi_bahaya_risiko": "Bahaya spesifik di setiap tahapan dan mencakup bahaya utama kerja panas di ruang terbatas (atmosfer O2/LEL, kebocoran tabung asetilen/LPG, percikan las, kesetrum, kekurangan oksigen, jatuh dari ketinggian, sling putus). Ada penilaian terukur PR x SV = RR sebelum dan sesudah pengendalian (PR', SV', RR' sebagai risiko sisa) dan legenda hierarki kontrol.",
+    "pengendalian_risiko_apd": "Pengendalian spesifik dan dapat dilaksanakan: gas check, LOTO, MCU, sertifikat ruang terbatas, permit kerja dan JSA, standby APAR, flashback arrestor, penempatan blower, cek sling, full body harness. Namun APD sering generik ('APD lengkap selalu digunakan') dan checklist APD wajib tidak dikaitkan per bahaya, tidak ada SCBA atau sistem rescue pada kontrol. Anchor 75.",
+    "kepatuhan_regulasi_standar": "Tidak ada rujukan regulasi (kolom Referensi kosong). Ada persyaratan kompetensi spesifik: sertifikasi bekerja di ruang terbatas, MCU, pengikatan oleh orang berpengalaman, kendaraan lulus inspeksi. Satu sisi spesifik, sisi lain tidak ada: anchor 75.",
+    "tanggap_darurat": "Hanya 'Standby APAR' pada pekerjaan las/gerinda; tidak ada prosedur darurat, rescue plan ruang terbatas, kontak darurat, titik kumpul. Anchor 25."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "JSA kerja panas di ruang terbatas dengan penilaian risiko sebelum dan sesudah kontrol serta kontrol yang cukup spesifik (gas check, LOTO, sertifikat), tetapi tanpa rujukan regulasi dan tanpa rencana darurat/rescue. Ekstraksi teks halaman 3-5 berantakan tetapi isi tetap terbaca."
+}

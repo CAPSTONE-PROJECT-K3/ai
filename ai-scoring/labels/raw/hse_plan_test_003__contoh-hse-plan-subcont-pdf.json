@@ -1,0 +1,61 @@
+{
+  "file_name": "hse_plan_test_003__contoh-hse-plan-subcont-pdf.pdf",
+  "category": "hse_plan",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 75,
+    "identifikasi_bahaya_risiko": 25,
+    "pengendalian_risiko_apd": 50,
+    "kepatuhan_regulasi_standar": 100,
+    "tanggap_darurat": 50
+  },
+  "elements_found": [
+    "identitas proyek/kontraktor dan ruang lingkup",
+    "kebijakan K3/HSE",
+    "organisasi K3 beserta tugas dan tanggung jawab",
+    "program K3",
+    "APD dan peralatan keselamatan",
+    "prosedur tanggap darurat",
+    "pelaporan/investigasi insiden atau pemantauan kinerja K3"
+  ],
+  "elements_missing": [
+    "identifikasi bahaya dan penilaian risiko"
+  ],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 4, "quote": "PT. Alfa Stilindo sebagai perusahaan konstruksi struktur baja dalam menjalan aktivitas pekerjaannya"},
+      {"page": 6, "quote": "Kebijakan Keselamatan, Kesehatan Kerja dan Lindungan Lingkungan (K3LL) merupakan landasan"},
+      {"page": 8, "quote": "Tenaga HSE dan Wewenang Serta Tanggungjawab"},
+      {"page": 10, "quote": "Safety Induction akan dilakukan oleh Petugas HSE PT. Adhi Persada Gedung atau"},
+      {"page": 14, "quote": "5.5.11 Alat Pelindung Diri (APD)"},
+      {"page": 15, "quote": "RENCANA TANGGAP DARURAT"},
+      {"page": 16, "quote": "Dalam kurun waktu 1 x 24 jam Supervisor HSE harus melaporkan setiap kejadian kecelakaan dan"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 11, "quote": "Izin bekerja di ketinggian (working at height)"},
+      {"page": 10, "quote": "wajib memiliki SILO (Surat Ijin Layak Operasi)"},
+      {"page": 14, "quote": "Fall Protection (ANSI/ASSE Z359 Fall)"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 5, "quote": "Undang-Undang Nomor 1 Tahun 1970 tentang Keselamatan Kerja."},
+      {"page": 5, "quote": "Peraturan Menteri Tenaga Kerja Nomor : Per.05/Men/1985 tentang Pesawat Angkat dan Angkut."},
+      {"page": 6, "quote": "Kerja Dalam Pekerjaan Pada Ketinggian."},
+      {"page": 10, "quote": "untuk Rigger"}
+    ],
+    "tanggap_darurat": [
+      {"page": 15, "quote": "Prosedur Komunikasi dan koordinasi dalam kondisi darurat."},
+      {"page": 15, "quote": "Menguji prosedur tanggap darurat dengan melaksanakan latihan dan simulasi secara berkala."},
+      {"page": 16, "quote": "Kebakaran dan ledakan"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/8 elemen (anchor 75). Bagian 5.4 Penilaian Resiko hanya berupa kewajiban umum untuk mengidentifikasi bahaya, tanpa HIRADC/daftar bahaya/matriks, jadi elemen 4 dianggap tidak ada. Kebijakan/komitmen manajemen ada (tidak bertanda tangan, tetap dihitung ada).",
+    "identifikasi_bahaya_risiko": "Tidak ada register bahaya atau penilaian tingkat risiko. Hanya penyebutan kategori bahaya umum (fisik, kimia, biologi) dan pekerjaan berisiko tinggi di Pre Job Safety Meeting, tanpa kaitan ke langkah kerja (anchor 25).",
+    "pengendalian_risiko_apd": "Pengendalian tingkat program cukup spesifik (sistem izin kerja per jenis pekerjaan, SILO/SIO, induksi, MSDS, daftar APD dengan standar ANSI/EN), tetapi tidak dipetakan ke bahaya tertentu dan hampir seluruhnya administratif + APD, tanpa pengendalian rekayasa (anchor 50).",
+    "kepatuhan_regulasi_standar": "Rujukan spesifik UU 1/1970, PP 50/2012, Per.05/Men/1985, Permenaker 09/2016 (ketinggian), serta persyaratan kompetensi/sertifikasi spesifik (SILO alat berat, Surat Ijin Operator, sertifikat Rigger dari Depnaker/Ditjen Migas) (anchor 100).",
+    "tanggap_darurat": "Hanya kerangka bagian 5.6: daftar komponen prosedur (penyelamatan, organisasi, komunikasi, evakuasi, titik kumpul), latihan berkala, dan daftar jenis kejadian umum. Tidak ada prosedur rinci, kontak darurat, atau sarana P3K/APAR yang jelas (anchor 50)."
+  },
+  "text_quality": "baik",
+  "overall_note": "HSE Plan subkontraktor konstruksi baja proyek LRT yang bersifat kerangka umum: regulasi dan kompetensi kuat, tetapi tanpa HIRADC dan prosedur darurat yang rinci."
+}

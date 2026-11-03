@@ -1,0 +1,49 @@
+{
+  "file_name": "jsa_dev_020__jsa-install-orifice.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 50,
+    "kepatuhan_regulasi_standar": 25,
+    "tanggap_darurat": 25
+  },
+  "elements_found": [
+    "identitas pekerjaan",
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "penanggung jawab/pelaksana",
+    "tanda tangan/persetujuan"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "JelaskanPekerjaanyangAkanDilakukan :InstallOrifice&Verifikasi"},
+      {"page": 1, "quote": "DISIAPKANOLEH | DIPERIKSAOLEH"},
+      {"page": 2, "quote": "Sequence ofJobSteps | PotentialHazards | HazardsEffect | PreventiveMeasures | When"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 3, "quote": "Draingas yang adadi chamberatas"},
+      {"page": 3, "quote": "HandWheelvalve Tajam"},
+      {"page": 4, "quote": "Ujungorificetajam"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 3, "quote": "GunakanearPlug • Janganberadadiarahsemburan"},
+      {"page": 3, "quote": "PenggunakaanAPDsesuaidenganpotensi bahaya(MenggunakanHandGloves)"},
+      {"page": 3, "quote": "Mintabantuanrekankerjauntuk membukapenutupchamber"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/7 elemen ada: nama perusahaan, lokasi kerja (PJB Muara Karang & IP Priok), pekerjaan Install Orifice & Verifikasi, tanggal JSA diajukan 27 Juli 2022 (nomor JSA kosong); tabel langkah, bahaya, efek, tindakan pencegahan, PIC, waktu; APD disebut di kolom pencegahan (hand gloves, ear plug, helm, sepatu, rompi); blok Disiapkan/Diperiksa/Disetujui oleh dengan nama, jabatan, tanggal, field tanda tangan.",
+    "identifikasi_bahaya_risiko": "Bahaya spesifik per langkah teknis (hand wheel tajam, bising dan semburan gas, penutup chamber berat/terjepit, ujung orifice tajam) ditambah bahaya COVID-19. Tidak ada penilaian tingkat risiko dan risiko sisa. Bahaya utama pekerjaan gas (kebakaran/ledakan, gas beracun) tidak teridentifikasi. Anchor 50.",
+    "pengendalian_risiko_apd": "Kontrol untuk bahaya mekanis sebagian besar mengandalkan APD dan himbauan umum ('Focus pada pekerjaan', 'Gunakan hand gloves'), tanpa rekayasa, PTW, gas test, atau LOTO. Protokol COVID-19 spesifik dan ada PIC serta waktu. Langkah 6 (pasang tutup chamber) berisi kontrol makan/disinfektan yang tidak relevan. Anchor 50.",
+    "kepatuhan_regulasi_standar": "Tidak ada regulasi, standar, atau persyaratan kompetensi/sertifikasi. Hanya satu rujukan internal 'IK APD PMO' untuk sarung tangan. Anchor 25.",
+    "tanggap_darurat": "Hanya ada kolom 'Nomor Keadaan Darurat' per personil di daftar nama (lampiran), serta tidak ada prosedur, APAR, P3K, atau titik kumpul. Anchor 25."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "JSA install orifice berformat lengkap dengan tanda tangan bertingkat dan PIC, tetapi tanpa penilaian risiko, rujukan regulasi, dan tanggap darurat. Pengendalian dominan APD dan protokol COVID-19; ada isi tidak relevan di langkah 6. Halaman 6 PDF kosong, halaman 7-8 daftar personil dan vaksin (tidak dikutip)."
+}

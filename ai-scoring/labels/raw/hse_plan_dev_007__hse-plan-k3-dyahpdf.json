@@ -1,0 +1,66 @@
+{
+  "file_name": "hse_plan_dev_007__hse-plan-k3-dyahpdf.pdf",
+  "category": "hse_plan",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 50,
+    "identifikasi_bahaya_risiko": 0,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 75,
+    "tanggap_darurat": 75
+  },
+  "elements_found": [
+    "identitas proyek/kontraktor dan ruang lingkup",
+    "organisasi K3 beserta tugas dan tanggung jawab",
+    "program K3 (induction, toolbox meeting, inspeksi, pelatihan)",
+    "APD dan peralatan keselamatan",
+    "prosedur tanggap darurat",
+    "pelaporan/investigasi insiden atau pemantauan kinerja K3 (KPI)"
+  ],
+  "elements_missing": [
+    "kebijakan K3/HSE yang ditandatangani pimpinan",
+    "identifikasi bahaya dan penilaian risiko (HIRADC/IBPR/HIRA)"
+  ],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "NAMA PROYEK : RAMADA SAKALA SUITES"},
+      {"page": 4, "quote": "HSE Plan ini berlaku untuk semua lingkup pekerjaan dibawah TOTAL"},
+      {"page": 6, "quote": "4.3 HSE Manager / Officer"},
+      {"page": 8, "quote": "5.2 Induksi"},
+      {"page": 9, "quote": "6.1 APD (Alat Pelindung Diri)"},
+      {"page": 14, "quote": "TANGGAP DARURAT."},
+      {"page": 9, "quote": "Setiap Nearmiss akan dicatat dengan menggunakan form K3L–12"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 9, "quote": "BodyHarness | - | - | √ | √ | √"},
+      {"page": 10, "quote": "TutupShaft/Lift"},
+      {"page": 10, "quote": "operator harus dilengkapi dengan sertifikasi atau ijin mengoperasikan alat angkat dan angkut"},
+      {"page": 13, "quote": "MSDS harus tersedia untuk setiap jenis material B3"},
+      {"page": 13, "quote": "Proyek harus menyediakan spillage control dan digunakan bila terjadi tumpahan."},
+      {"page": 7, "quote": "inspeksi ijin bekerja K3L"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 10, "quote": "operator harus dilengkapi dengan sertifikasi atau ijin mengoperasikan alat angkat dan angkut"},
+      {"page": 14, "quote": "APAR yang sudah diregister dan di service setiap 6 bulan sekali oleh perusahaan yang berkompetensi"},
+      {"page": 12, "quote": "Semua Rigger Subkont& Mandor"},
+      {"page": 7, "quote": "melakukan evaluasi pemenuhan / kepatuhan terhadap perundangundangan / peraturan pemda setempat"}
+    ],
+    "tanggap_darurat": [
+      {"page": 14, "quote": "Lokasi muster point terletak di area terbuka yang berdekatan dengan pintu keluar proyek"},
+      {"page": 14, "quote": "setiap pekerja wajib memberitahukan tanda bahayakepada security"},
+      {"page": 15, "quote": "RSKasihIbuKedongananJimbaranKutaTelp0361703270"},
+      {"page": 11, "quote": "MenjadisatudengankantorK3Ldilengkapidengan tandu&kotakP3K"},
+      {"page": 11, "quote": "Evakuasi | Staff & Pekerja"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "6/8 elemen. Ada: identitas proyek Ramada Sakala Suites dan lingkup, struktur organisasi dan tugas (HSE Dept Head, PM, HSE Manager/Officer, Supervisor, Site Manager), program (induksi, HSE Talk, toolbox meeting, inspeksi, patrol, pelatihan), APD, tanggap darurat (bagian 9), dan pelaporan/investigasi serta target kinerja. Tidak ada di dalam dokumen: kebijakan K3L (hanya dirujuk 'lihat lampiran A'; lembar pengesahan adalah pengesahan HSE Plan, bukan kebijakan) dan HIRADC/identifikasi bahaya (bagian 5.1 hanya menyatakan akan dibuat dan 'lihat lampiran C'). Lampiran A sampai E tidak ikut dalam PDF 16 halaman.",
+    "identifikasi_bahaya_risiko": "Tidak ada identifikasi bahaya atau penilaian risiko yang tertulis. Bagian 5.1 hanya menyatakan bahaya terbesar harus diidentifikasi dan dituangkan dalam HIRADC terpisah (lampiran C, tidak disertakan). Bahaya hanya tersirat dari daftar APK dan APD. Sesuai anchor 0. Bila pembaca menganggap daftar APK per lokasi sebagai indikasi bahaya umum, bisa dibaca 25, tetapi tidak ada daftar bahaya yang eksplisit.",
+    "pengendalian_risiko_apd": "Pengendalian konkret dan berlapis walau tidak dipetakan per bahaya: matriks APD per kelompok pekerjaan (struktur, finishing, M/E; body harness, masker las, ear muff, sarung tangan las), matriks alat pengaman kerja per lokasi (railing, penutup lubang dan shaft, poly net, wing net, scaffolding akses, APAR), sertifikasi operator alat angkat, pengelolaan B3 (MSDS, rambu, spillage control), izin bekerja K3L, inspeksi dan pelatihan rigger/scaffolding/bekisting. Tidak ada kaitan eksplisit bahaya ke pengendalian, jadi 75, bukan 100.",
+    "kepatuhan_regulasi_standar": "Tidak ada rujukan peraturan perundangan atau standar bernomor (hanya Prosedur K3L P-22 dan Standar 2K internal, evaluasi kepatuhan terhadap perundangan secara umum, dan Laporan P2K3 ke Depnaker). Persyaratan kompetensi cukup spesifik: operator alat angkat (tower crane, mobile crane, passenger hoist) harus bersertifikat atau berijin, APAR teregistrasi dan diservis 6 bulanan oleh perusahaan kompeten, training rigger dan pemeriksaan khusus welder dan operator tower crane. Satu sisi spesifik, jadi 75.",
+    "tanggap_darurat": "Bagian 9 dan 6.4 memuat: simulasi dua kali setahun, pelaporan tanda bahaya ke security, titik kumpul (muster point), lokasi P3K dan APAR diinformasikan saat induksi, pos P3K dengan tandu dan kotak P3K, tenaga P3K dan pemadam terlatih, APAR teregistrasi, kontak darurat bernomor telepon (RS, pemadam, polisi, BPLHD), tim ERT di struktur organisasi, serta jadwal latihan APAR, evakuasi, dan P3K. Skenario hanya umum (kebakaran, ledakan, kecelakaan, pencemaran) dan langkah rinci diletakkan di lampiran D yang tidak disertakan. Sesuai anchor 75."
+  },
+  "text_quality": "baik",
+  "overall_note": "Badan HSE Plan lengkap untuk organisasi, program, APD/APK, dan tanggap darurat, tetapi kebijakan dan HIRADC hanya dirujuk ke lampiran yang tidak ada di PDF sehingga kelengkapan dan identifikasi bahaya rendah. Teks terekstrak baik; struktur organisasi ERT berupa gambar tidak terbaca."
+}

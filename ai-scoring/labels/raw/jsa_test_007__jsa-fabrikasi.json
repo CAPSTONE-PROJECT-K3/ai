@@ -1,0 +1,65 @@
+{
+  "file_name": "jsa_test_007__jsa-fabrikasi.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 75,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 25,
+    "tanggap_darurat": 25
+  },
+  "elements_found": [
+    "identitas pekerjaan",
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "penanggung jawab/pelaksana"
+  ],
+  "elements_missing": [
+    "tanda tangan/persetujuan"
+  ],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {
+        "page": 1,
+        "quote": "Pekerjaanyangdilakukan | :Fabrikasi | NoJSA | :"
+      },
+      {
+        "page": 1,
+        "quote": "PelaksanaPekerjaan | :PT PetrokopindoCiptaSelaras"
+      },
+      {
+        "page": 2,
+        "quote": "(Goggles FaceShield Respirator& , , LeatherGloves)"
+      }
+    ],
+    "identifikasi_bahaya_risiko": [
+      {
+        "page": 1,
+        "quote": "*Meledak/ledakan daritabunggas"
+      }
+    ],
+    "pengendalian_risiko_apd": [
+      {
+        "page": 1,
+        "quote": "*Pasangfal shbackarrester"
+      },
+      {
+        "page": 1,
+        "quote": "*Pasangproteksifri eblanket"
+      }
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "6/7 elemen: identitas (pekerjaan, lokasi, tanggal), langkah, bahaya, pengendalian, APD (di dalam kolom pengendalian), pelaksana ada. Tidak ada blok tanda tangan/persetujuan sama sekali (No JSA dan Tim JSA kosong). Skor 75.",
+    "identifikasi_bahaya_risiko": "Bahaya cukup spesifik per aktivitas (tabung gas meledak, batu gerinda pecah, paparan sinar las, asap, kebakaran) dan ada kolom dampak, tetapi tidak ada penilaian tingkat risiko/matriks maupun risiko sisa. Bahaya lifting/listrik/bising tidak muncul. Anchor 50 (tidak ada penilaian risiko).",
+    "pengendalian_risiko_apd": "Pengendalian spesifik dan dapat dilaksanakan (flash back arrester, cek regulator dengan air sabun, rak silinder, fire blanket, APAR dan air, cek cover gerinda, work permit) dengan campuran rekayasa/administratif/APD. APD spesifik untuk las/gerinda (goggles, face shield, respirator, leather gloves) tetapi 'APD yang sesuai' masih generik di langkah lain dan cleaning. Anchor 75.",
+    "kepatuhan_regulasi_standar": "Tidak ada rujukan regulasi/standar maupun persyaratan kompetensi. Hanya persyaratan work permit dan sosialisasi JSA (prosedur internal), disinggung sekilas. Anchor 25 (batas dengan 0).",
+    "tanggap_darurat": "Hanya fasilitas pemadam kebakaran untuk pekerjaan panas (APAR, air, fire blanket) tanpa prosedur darurat, kontak, evakuasi/titik kumpul, atau P3K. Anchor 25."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "JSA fabrikasi (cutting, gerinda, welding) dari tabel; bahaya dan pengendalian pekerjaan panas cukup spesifik tetapi tanpa penilaian risiko, tanpa rujukan regulasi, tanpa tanda tangan, dan tanggap darurat hanya APAR/fire blanket. Teks ekstraksi kehilangan spasi dan kolom tergabung; PDF halaman 1-3 dibuka untuk verifikasi."
+}

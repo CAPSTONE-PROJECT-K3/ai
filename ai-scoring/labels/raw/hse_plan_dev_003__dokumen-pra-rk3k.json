@@ -1,0 +1,65 @@
+{
+  "file_name": "hse_plan_dev_003__dokumen-pra-rk3k.pdf",
+  "category": "hse_plan",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 50,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 50,
+    "kepatuhan_regulasi_standar": 75,
+    "tanggap_darurat": 25
+  },
+  "elements_found": [
+    "identitas proyek/kontraktor dan ruang lingkup pekerjaan",
+    "kebijakan K3/HSE yang ditandatangani pimpinan",
+    "organisasi K3 beserta tugas dan tanggung jawab",
+    "identifikasi bahaya dan penilaian risiko (HIRADC/IBPR/HIRA)",
+    "program K3 (induction, toolbox meeting, inspeksi, pelatihan)",
+    "APD dan peralatan keselamatan"
+  ],
+  "elements_missing": [
+    "prosedur tanggap darurat",
+    "pelaporan/investigasi insiden atau pemantauan kinerja K3 (KPI)"
+  ],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 6, "quote": "VI. RUANG LINGKUP"},
+      {"page": 2, "quote": "Kami Selaku Direktur CV. INOCI dengan Ini kami memberikan Pernyataan atas nama perusahaan"},
+      {"page": 7, "quote": "2. Penanggung jawab dalam pelaksanaan K3 di proyek adalah Kasie QA (Quality Assurance),"},
+      {"page": 7, "quote": "3. Setiap personil/pegawai harus diberikan pelatihan mengenai K3 yang sesuai dengan lingkup"},
+      {"page": 7, "quote": "5. Setiap karyawan harus disediakan kebutuhan akan alat-alat pelindung diri, dilatih bagaimana"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 3, "quote": "Alatberattergulingdari trontong-->luka berat/meninggal"},
+      {"page": 3, "quote": "Terbenturalatberat --> lukaberat"},
+      {"page": 5, "quote": "Luka akibat percikan aspal panas > Luka Bakar"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 3, "quote": "Memastikanalatberatdi jalurtronton"},
+      {"page": 4, "quote": "Memasangjenisrambu dansemboyanK3 -L sesuaidenganSOP (StandardOperating Prosedure)"},
+      {"page": 5, "quote": "Menempatkan pemandu untuk mengatur kelancaranlalulintas"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 2, "quote": "Sesuai dengan Keputusan Menteri Tenaga Kerja Nomor : 05/Men/1996 Tentang Sistem Manajemen"},
+      {"page": 5, "quote": "1. UU No 1 Tahun 1970 tentang Keselamatan Kerja"},
+      {"page": 6, "quote": "3. Peraturan Menteri PU No. 09/PRT/M/2008 tentang Pedoman Sistem Manajemen"}
+    ],
+    "tanggap_darurat": [
+      {"page": 7, "quote": "7. ALat-alat penyelamat harus tersedia di areal atau tempat-tempat yang membutuhkan"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "Ada 6 dari 8 elemen: identitas CV Inoci dan ruang lingkup paket Jalan Lubuk Sikaping-Talu; pernyataan kebijakan K3 oleh Direktur (tanpa tanda tangan terlihat, tetap dihitung); organisasi hanya berupa penunjukan Kasie QA sebagai penanggung jawab K3 dan bagan yang disebut terlampir tetapi tidak ada (dihitung ada secara minimal); tabel identifikasi bahaya per pekerjaan; pelatihan K3, inspeksi berkala dan rapat pengarahan berkala dalam ketentuan umum (program sangat minim, dihitung ada); APD. Tidak ada prosedur tanggap darurat. Tidak ada pelaporan/investigasi insiden maupun KPI, hanya pernyataan umum bahwa kinerja dipantau dan tinjauan manajemen (tidak dihitung; bila dihitung skor menjadi 75). Skor 50 (6/8)."
+    ,
+    "identifikasi_bahaya_risiko": "Bahaya terkait jenis pekerjaan (mobilisasi alat berat, galian, timbunan, aspal, beton) dan sebagian spesifik (alat berat terguling dari trailer, percikan aspal panas, jalan licin). Namun banyak yang berulang ('tertimbun bahan material dari dump truck', 'terbentur alat berat') dan tidak ada penilaian tingkat risiko (hanya akibat 'luka berat'; kategori kecelakaan I-III didefinisikan tetapi tidak dipakai), tanpa risiko sisa. Skor 50."
+    ,
+    "pengendalian_risiko_apd": "Pengendalian mayoritas satu kalimat APD yang diulang (helm, masker, safety shoes, sarung tangan) ditambah rambu dan semboyan K3 'sesuai SOP'. Hanya sebagian kecil spesifik (alat berat diikat pada trailer, pemandu lalu lintas, rambu perbaikan jalan). Mengandalkan APD dan administratif generik, tanpa rekayasa atau izin kerja. Skor 50."
+    ,
+    "kepatuhan_regulasi_standar": "Rujukan regulasi spesifik dan relevan (Kepmenaker 05/MEN/1996, UU 1/1970, UU 18/1999 Jasa Konstruksi, Permen PU 09/PRT/M/2008). Persyaratan kompetensi hanya umum ('pelatihan K3 sesuai lingkup tugas', kendaraan diperiksa kelayakannya) tanpa SIO/sertifikasi spesifik. Skor 75."
+    ,
+    "tanggap_darurat": "Tidak ada prosedur, tim, kontak, jalur evakuasi, atau titik kumpul. Hanya disinggung sekilas: alat penyelamat harus tersedia, pelampung/life jacket untuk kerja di atas air, sarana komunikasi kelompok, dan penyimpanan bahan mudah terbakar. Skor 25."
+  },
+  "text_quality": "baik",
+  "overall_note": "Pra-RK3K jalan yang ringkas dan banyak generik: ada regulasi spesifik dan tabel bahaya per pekerjaan, tetapi tanpa penilaian risiko, tanpa prosedur darurat, dan tanpa pelaporan insiden/KPI. Kelengkapan borderline antara 50 dan 75 tergantung penghitungan elemen pemantauan kinerja."
+}

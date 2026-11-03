@@ -1,0 +1,61 @@
+{
+  "file_name": "hse_plan_test_005__hse-plan-53.pdf",
+  "category": "hse_plan",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 50,
+    "kepatuhan_regulasi_standar": 75,
+    "tanggap_darurat": 50
+  },
+  "elements_found": [
+    "identitas proyek/kontraktor dan ruang lingkup pekerjaan",
+    "kebijakan K3/HSE",
+    "organisasi K3 beserta tugas dan tanggung jawab",
+    "identifikasi bahaya dan penilaian risiko (HIRADC/IBPR/HIRA)",
+    "program K3 (induction, toolbox meeting, inspeksi, pelatihan)",
+    "APD dan peralatan keselamatan",
+    "prosedur tanggap darurat",
+    "pelaporan/investigasi insiden atau pemantauan kinerja K3"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "Rencana Keselamatan dan kesehatan Kerja, Lingkungan Hidup (Rencana HSE)"},
+      {"page": 6, "quote": "3.2 Tugas dan Tanggung Jawab"},
+      {"page": 10, "quote": "4.2 Induksi"},
+      {"page": 12, "quote": "a. Setiap kecelakaan kerja akan dicatat dan diinvestigasi. ( alur terlampir)"},
+      {"page": 57, "quote": "IDENTIFIKASI RISIKO / JSA (JOB SAFETY ANALYSIS) *)"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 57, "quote": "Terjatuh - Tertjepit - Kecelakaanlalulintas - Baranghilang -"},
+      {"page": 57, "quote": "TersengatListrik - Ergonomi - Terjatuh - Terjepit -"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 16, "quote": "Bentuk tindakan pengendalian risiko dilakukan baik pada tahap pekerjaan ini dengan"},
+      {"page": 16, "quote": "seperti : baju kerja, safety belt/ body harnest, sepatu dan lain-lain yang"},
+      {"page": 57, "quote": "Menggunakan peralatan yang aman"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 18, "quote": "Peraturan Menteri Tenaga Kerja No. 05/Men/1996 tentang Sistem Manajemen"},
+      {"page": 18, "quote": "Undang-undang No. 1 tahun 1970 tentang Keselamatan dan Kesehatan Kerja."},
+      {"page": 17, "quote": "Pemantauan dilakukan oleh personel yang kompeten, serta metode pemantauan/"}
+    ],
+    "tanggap_darurat": [
+      {"page": 17, "quote": "kebakaran, banjir, kebocoran gas berbahaya, tumpahan bahan kimia dalam jumlah"},
+      {"page": 17, "quote": "1. Call Darurat Internal : 118"},
+      {"page": 17, "quote": "dengan IGD PT. PERTAMEDIKA untuk melakukan pertolongan pertama pada"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "8/8 elemen HSE Plan ada: identitas Koperasi RSPP dan pekerjaan sewa 14 laptop/11 PC, kebijakan umum HSE, struktur organisasi dan tugas Ka. HSE, tabel identifikasi risiko/JSA di lampiran, induksi/toolbox/inspeksi/pelatihan, APD, tanggap darurat 6.5, serta pelaporan dan investigasi insiden. Sesuai anchor 100.",
+    "identifikasi_bahaya_risiko": "Ada tabel identifikasi risiko per aktivitas (pembelian, pengangkutan, penerimaan, distribusi, pemasangan, instal program) dengan bahaya yang cukup spesifik. Namun tidak ada skor/matriks tingkat risiko maupun risiko sisa; bagian 4.1 hanya merujuk 'matrik risk assesment' terlampir yang isinya hanya tabel tanpa penilaian. Sesuai anchor 50 (tidak ada penilaian tingkat risiko).",
+    "pengendalian_risiko_apd": "Pengendalian di tabel kebanyakan generik ('Menggunakan peralatan yang aman', 'Menggunakan Alat pelindung Diri yang sesuai pekerjaan'); ada beberapa yang spesifik (cek toko, kendaraan siap pakai) dan hierarki pengendalian disebut di 6.5, tetapi tidak diterapkan per bahaya. Daftar APD (safety belt/body harness) tidak relevan dengan pekerjaan IT. Tidak ada PTW/LOTO untuk bahaya listrik. Sesuai anchor 50.",
+    "kepatuhan_regulasi_standar": "Rujukan spesifik dan relevan: Permenaker 05/Men/1996 (SMK3), UU 1/1970, OHSAS 18001:2007. Persyaratan kompetensi/sertifikasi personel hanya umum ('personel yang kompeten', 'personel terlatih dan independen'), tanpa sertifikasi spesifik. Sesuai anchor 75.",
+    "tanggap_darurat": "Ada daftar skenario darurat (kebakaran, banjir, gas, tumpahan, gempa, dsb.), nomor kontak darurat (sebagian kosong), kerja sama IGD untuk P3K, dan pelatihan APAR/evakuasi di Program Kerja. Namun prosedur hanya merujuk pedoman PT Pertamedika tanpa langkah tertulis, tidak ada jalur evakuasi/titik kumpul, dan skenario generik tidak spesifik pekerjaan. Hanya beberapa elemen tanpa prosedur jelas, anchor 50."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "HSE Plan koperasi untuk pengadaan sewa laptop/PC, berstruktur SMK3 lengkap (8/8 elemen) tetapi isi cenderung template generik dan bercampur SOP pemeliharaan AC yang tidak relevan. Tabel risiko di hlm 57-58 terpotong/gabung kata di ekstraksi, tanpa penilaian tingkat risiko."
+}

@@ -1,0 +1,49 @@
+{
+  "file_name": "jsa_dev_019__jsa-install-grounding-rod.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 75,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 50,
+    "tanggap_darurat": 0
+  },
+  "elements_found": [
+    "identitas pekerjaan",
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "penanggung jawab atau pelaksana",
+    "tanda tangan/persetujuan"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "JSA No : MRTJ-MOC-DEPO-OCS-14"},
+      {"page": 1, "quote": "Approved by (HSEM)"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 1, "quote": "Tersengat listrik, terhantam alat"},
+      {"page": 1, "quote": "Residual Risk"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 1, "quote": "3. Pastikan memakai kacamata saat jak hammer"},
+      {"page": 1, "quote": "3. Lakukan tool box meeting sebelum melakukan"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 1, "quote": "Pastikan masing masing personal sesuai dengan"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/7 elemen ada: header JSA (tanggal, nomor JSA, deskripsi, lokasi), 7 langkah kerja, kolom hazard dan safety measures, checklist Standard/Special PPE, Originator Team dan Contractor, kolom Reviewed by (CM) dan Approved by (HSEM) serta Sign.",
+    "identifikasi_bahaya_risiko": "Ada bahaya per langkah dengan efek cedera, penilaian risiko terukur L x C = RF tanpa kontrol dan residual risk dengan kontrol, serta tabel skala (terlihat di PDF; angka L/C/RF tidak terbawa di teks ekstraksi). Bahaya jatuh/tersandung/terjepit diulang di banyak langkah, tetapi bahaya khas (tersengat listrik, getaran, kebisingan pada jack hammer) tercakup. Tidak mencapai 100 karena banyak entri berulang.",
+    "pengendalian_risiko_apd": "Kontrol per langkah cukup spesifik (surat izin kerja, safety induction, tool box meeting, posisi kabel jack hammer aman dari lalu lintas orang, kacamata dan ear plug, pengawasan HSE dan supervisor). Sebagian kontrol generik ('Berhati hati dan fokus'), kontrol khusus untuk bahaya listrik tidak spesifik (tanpa cek kabel/ELCB), APD sebagian generik.",
+    "kepatuhan_regulasi_standar": "Tidak ada rujukan regulasi atau standar bernomor. Hanya pernyataan umum tentang izin kerja, induksi, dan penempatan personel sesuai keahlian; bagian Standart Requirement kosong.",
+    "tanggap_darurat": "Tidak ada instruksi darurat, kontak darurat, titik kumpul, P3K atau APAR. Hanya ada aturan stop pekerjaan bila cuaca buruk, yang bukan prosedur tanggap darurat."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "JSA install grounding rod format tabel lengkap dengan matriks risiko L x C dan risiko sisa, tetapi teks ekstraksi memecah tabel dan kehilangan angka risiko (dilihat dari PDF halaman 1-2). Tidak ada rujukan regulasi dan tidak ada tanggap darurat."
+}

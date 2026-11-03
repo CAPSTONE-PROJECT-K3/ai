@@ -1,0 +1,54 @@
+{
+  "file_name": "jsa_test_022__jsa-truck-mixer.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 50,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 75,
+    "tanggap_darurat": 0
+  },
+  "elements_found": [
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "APD yang dibutuhkan"
+  ],
+  "elements_missing": [
+    "identitas pekerjaan",
+    "penanggung jawab atau pelaksana pekerjaan",
+    "tanda tangan/persetujuan"
+  ],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "LEMBAR URUTAN TUGAS JSA"},
+      {"page": 1, "quote": "BAHAYA (Apayangdapatkeliru?Bagaimanasayabisa mendapatcedera?)"},
+      {"page": 3, "quote": "Gunakan selalu Alat Pelindung Diri standard (helm . . safety sepatu safety sarung tangan baju lengan , , , panjang kacamatasafetymaskerdanrompireflektor)"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 2, "quote": "31 Truckmixerterperosokpadasaatmundur . . 32 Terkenajatuhanmaterialpadasaatpengisian"},
+      {"page": 3, "quote": "43 Terjepittalangmixerpadasaatmenurunkan . . Talang"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 2, "quote": "311 Pasang Ban wall pebatan untuk menjaga agar trcuk . . tidakmelewatihopperbachingplant 312 Spotter/pemberiarahanharusadapadasaatpengisian"},
+      {"page": 1, "quote": "taggingdiareayangmembutuhkanprosedurLOTO"},
+      {"page": 3, "quote": "Gunakan selalu Alat Pelindung Diri standard (helm . . safety sepatu safety sarung tangan baju lengan , , , panjang kacamatasafetymaskerdanrompireflektor)"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 1, "quote": "KartuKompetensiyangsesuaidenganpekerjaan , , SimperOperator/LisensiOperatorSIO/Lisensi Driver/SimperDriver)dansudahfullMCUdanFIT"},
+      {"page": 2, "quote": "PastikanoperatormemilikiSIOdanSIMPERyangmasih"},
+      {"page": 1, "quote": "tersebut telah mengikuti training BST (Basic Safety Training)danLOTO"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "4/7 elemen (dikonfirmasi dari PDF 4 halaman): urutan langkah (5 langkah), bahaya, cara pengendalian, dan APD standar pada langkah 4. Tidak ada blok identitas (nama pekerjaan/lokasi/tanggal/nomor dokumen), tidak ada penanggung jawab atau pelaksana, dan tidak ada kolom tanda tangan/persetujuan; dokumen hanya 'Lembar Urutan Tugas JSA'. Anchor 50 (4-5/7).",
+    "identifikasi_bahaya_risiko": "Bahaya spesifik untuk pekerjaan truck mixer di tiap langkah (truk terperosok saat mundur, kejatuhan material, terpeleset tangga mixer, tertabrak, iritasi mata/percikan cor, terjepit talang, beton mengeras di drum), tetapi tidak ada penilaian tingkat risiko dan tidak ada risiko sisa. Anchor 50.",
+    "pengendalian_risiko_apd": "Pengendalian spesifik untuk hampir semua bahaya dan berlapis: ban wall pembatas, spotter, hentikan saat cuaca buruk, klakson, talang dikunci dan ditutup, berpegangan 3 titik, jarak aman, rambu dan flagman, daily checklist, SIO/SIMPER, work permit/izin kerja, LOTO, toolbox meeting. APD hanya sebagai daftar standar satu kali pada langkah 4 dan di langkah 1; tidak dikaitkan per bahaya. Anchor 75.",
+    "kepatuhan_regulasi_standar": "Persyaratan kompetensi/sertifikasi spesifik: SIO/SIMPER operator, Lisensi Driver, Kartu Kompetensi, MCU, training BST dan LOTO, sticker CT/pass kendaraan. Tidak ada rujukan regulasi atau standar dengan nomor/nama (UU, Permenaker, ISO). Anchor 75.",
+    "tanggap_darurat": "Tidak ada aspek tanggap darurat sama sekali: tidak ada APAR, P3K, kontak darurat, titik kumpul, rescue, atau prosedur darurat. Koordinasi dengan Control Room dan menghentikan kerja saat cuaca buruk bukan prosedur darurat. Anchor 0."
+  },
+  "text_quality": "baik",
+  "overall_note": "JSA hanya berupa tabel langkah-bahaya-pengendalian untuk truck mixer dengan kontrol spesifik dan persyaratan kompetensi yang jelas, tetapi tanpa header identitas, tanpa penanggung jawab dan tanda tangan, tanpa penilaian risiko, dan tanpa tanggap darurat."
+}

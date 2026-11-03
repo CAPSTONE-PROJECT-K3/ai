@@ -1,0 +1,64 @@
+{
+  "file_name": "hse_plan_dev_013__pra-rk3k-17.pdf",
+  "category": "hse_plan",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 75,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 50,
+    "kepatuhan_regulasi_standar": 100,
+    "tanggap_darurat": 50
+  },
+  "elements_found": [
+    "Identitas proyek/kontraktor dan ruang lingkup pekerjaan",
+    "Kebijakan K3/HSE yang ditandatangani pimpinan",
+    "Organisasi K3 beserta tugas dan tanggung jawab",
+    "Identifikasi bahaya dan penilaian risiko (HIRADC/IBPR/HIRA)",
+    "Program K3 (induction, toolbox meeting, inspeksi, pelatihan)",
+    "APD dan peralatan keselamatan",
+    "Pelaporan/investigasi insiden atau pemantauan kinerja K3 (KPI)"
+  ],
+  "elements_missing": [
+    "Prosedur tanggap darurat"
+  ],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 6, "quote": "Pembangunan Pagar Gedung Putra Retno"},
+      {"page": 4, "quote": "PAKTA KOMITMEN KESELAMATAN KONSTRUKSI"},
+      {"page": 11, "quote": "Tugas,Tanggung Jawab dan Wewenang Tenaga Keselamatan Konstruksi:"},
+      {"page": 6, "quote": "NILAIRISIKO (FxA)"},
+      {"page": 10, "quote": "InduksiKeselamatanKonstruksi(SafetyInduction)"},
+      {"page": 19, "quote": "Alat Pelindung Diri yang diperlukan untuk melaksanakan pekerjaan:"},
+      {"page": 22, "quote": "Hal-hal yang harus dilaporkan dalam laporan evaluasi dan kinerja K3 adalah: Rekapitulasi"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 6, "quote": "- Terbentur, Tersandung Material - Terjatuh"},
+      {"page": 6, "quote": "3 (Rendah)"},
+      {"page": 20, "quote": "Tertimbunlongsorangaliantanah"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 6, "quote": "Memakai APD ( helm, sepatu safety, sarung tangan,masker, dan kacamata kerja ) , Mengikuti prosedur kerja yang benar, Membawa Peralatan P3K"},
+      {"page": 17, "quote": "Setiap Operator alat angkat harus memiliki SIO (SuratIzinOperasi) atau bersertifikat yang dikeluarkan oleh Badan yang berwenang"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 8, "quote": "UUNo 1/1970TentangKeselamatanKerja ."},
+      {"page": 8, "quote": "PeraturanPemerintahNomor50tahun2012tentangPenerapanSMK3"},
+      {"page": 17, "quote": "Setiap Operator alat angkat harus memiliki SIO (SuratIzinOperasi) atau bersertifikat yang dikeluarkan oleh Badan yang berwenang"}
+    ],
+    "tanggap_darurat": [
+      {"page": 11, "quote": "Mengkoordinir pelaksanaan penanganan kondisi darurat, evakuasi dan evaluasi kondisi darurat secara keseluruhan"},
+      {"page": 11, "quote": "Merawat fasilitas P3K di tempat kerja, meliputi :"},
+      {"page": 17, "quote": "Prediksi dan rencana penanganan kondisi keadaandarurat tempat kerja"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/8 elemen ada: identitas CV Danau Sipin Abadi, paket pagar gedung, Kota Jambi; Pakta Komitmen ditandatangani Direktur; tugas dan tanggung jawab tenaga keselamatan; tabel IBPR dengan nilai FxA; jadwal induksi, safety morning, toolbox, inspeksi, patroli, audit; daftar APD; rekapitulasi kecelakaan dan kinerja K3 (E.1). Prosedur tanggap darurat tidak ada: D.2 tercantum di daftar isi tetapi tidak ada isinya, hanya daftar tugas tim darurat/P3K/kebakaran dan butir 'rencana penanganan keadaan darurat' di D.1. 7/8 = 75.",
+    "identifikasi_bahaya_risiko": "Tabel IBPR memuat bahaya yang banyak generik dan berulang (terbentur, tersandung, terjatuh, tertimpa) dan semua baris diberi nilai identik (2 x 2 = 4, 'Rendah'), sehingga penilaian tidak membedakan. Risiko sisa 'n/a'. Lembar JSA hal. 20 memuat bahaya lebih spesifik (longsor galian, jatuh ke lubang galian, alat berat, listrik, uap cat) tetapi sebagian tampak salin dari pekerjaan lain (bubungan, sanitair). Anchor 50.",
+    "pengendalian_risiko_apd": "Pengendalian identik untuk semua bahaya: memakai APD, 'mengikuti prosedur kerja yang benar', membawa peralatan P3K ('-SDA-'). Program B.2 hanya memastikan kesiapan APD. Tidak ada pengendalian rekayasa/administratif spesifik, tidak ada PTW/izin kerja. Hanya mengandalkan APD generik, anchor 50.",
+    "kepatuhan_regulasi_standar": "Daftar regulasi spesifik bernomor (UU 1/1970, PP 50/2012, Kepmenaker 186/1999, Permenaker 01/Men/1980, 02/Men/1982 juru las, 05/Men/1985 pesawat angkat, 05/MEN/1996, ISO 14001, OHSAS 18001) dan persyaratan kompetensi spesifik (operator alat angkat ber-SIO atau bersertifikat, tenaga kerja kompeten bersertifikat). Anchor 100.",
+    "tanggap_darurat": "Tidak ada prosedur darurat tersendiri. Ada daftar peran dan tanggung jawab tim darurat, P3K (ruang, kotak, alat evakuasi), dan unit kebakaran serta koordinasi dengan pemadam kebakaran, dan butir D.1 tentang rencana penanganan darurat. Tidak ada skenario, kontak darurat, titik kumpul/jalur evakuasi, atau drill spesifik. Anchor 50."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "RKK SMKK template untuk pekerjaan pagar dengan IBPR formulaik (nilai risiko seragam) dan pengendalian generik berbasis APD. Daftar regulasi dan persyaratan SIO baik. Tanggap darurat hanya berupa daftar tugas tanpa prosedur (D.2 kosong). Tabel hal. 6 dan 20 terekstraksi tergabung, tetapi isi masih terbaca."
+}

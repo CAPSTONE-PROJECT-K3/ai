@@ -1,0 +1,64 @@
+{
+  "file_name": "jsa_dev_024__jsa-loading-unloading-pondasi.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 100,
+    "pengendalian_risiko_apd": 100,
+    "kepatuhan_regulasi_standar": 75,
+    "tanggap_darurat": 75
+  },
+  "elements_found": [
+    "identitas pekerjaan (nama pekerjaan, lokasi, tanggal atau nomor dokumen)",
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "penanggung jawab atau pelaksana pekerjaan",
+    "tanda tangan/persetujuan (disusun, diperiksa, disetujui)"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "Loading-Unloading Material (Precast pondasi BL -2)"},
+      {"page": 1, "quote": "DisiapkanOleh DireviewOleh DiverifikasiOleh DisetujuiOleh"},
+      {"page": 1, "quote": "APDWAJIB: √KacamataSafety MaskerDebu/Las Coverall HelmSafety SepatuSafety"},
+      {"page": 5, "quote": "SequenceofBasicJobSteps TahapanPekerjaan"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 6, "quote": "Posisi pekerja berada dalam bahayaradiusswing TMC"},
+      {"page": 6, "quote": "Terjadi kerusakan lifitng lug yang tdi ak diketahui sebelumnya karena tdi ak adapengecekanawal"},
+      {"page": 13, "quote": "Probability(PR) | x | Severity/consequence Keparahan | = | RiskRangking(RR)"},
+      {"page": 5, "quote": "ResidualRisk RiskAssessment"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 5, "quote": "IjinKerja/PTWdanJSA"},
+      {"page": 9, "quote": "Gunakanfullbody harnesssebelumnaikketni ggian"},
+      {"page": 9, "quote": "Pergunakanheavydutygloves"},
+      {"page": 10, "quote": "Pengangkatan tdi ak boleh dilakukansaatkecepataan10m/s atau20knot"},
+      {"page": 13, "quote": "Tingkatpengendalian HierarchyofControl"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 5, "quote": "SIM/SIOyangmasihvalid"},
+      {"page": 5, "quote": "bagi yang tdi akmemilikiSIO"},
+      {"page": 5, "quote": "Tersedia fal gman dan Rigger untukalatberat"}
+    ],
+    "tanggap_darurat": [
+      {"page": 12, "quote": "Emergency Rescue Plan"},
+      {"page": 12, "quote": "Hentikan pekerjaan dan amankan lokasi kerja"},
+      {"page": 12, "quote": "Hubungi EMERGENCY RJJ-MEDICAL CALL"},
+      {"page": 12, "quote": "Evakuasi oleh tim medis dibantu first aider untuk dibawa ke klinik"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/7 elemen ada: nama pekerjaan (Loading-Unloading Material Precast pondasi BL-2), proyek JTB, no registrasi JSA dan perusahaan CV Bangkit; langkah kerja berurutan; kolom bahaya/risiko/akibat; tindakan pengendalian; kotak APD wajib (di PDF tercentang kacamata, masker debu/las, coverall, helm, sepatu, sarung tangan); Person in Charge/Posisi Supervisor/Work Leader; kolom Disiapkan/Direview/Diverifikasi/Disetujui (tanda tangan kosong tetapi dihitung ada).",
+    "identifikasi_bahaya_risiko": "Bahaya spesifik per langkah pekerjaan angkat precast dengan mobile crane (outrigger amblas, radius swing, sling/lifting lug rusak, material jatuh, TMC terguling, cuaca/angin, komunikasi rigger). Ada matriks Probability x Severity = Risk Ranking dengan nilai per baris dan risiko residual (PR/SV/RR setelah mitigasi). Sebagian kecil isi langkah persiapan memakai teks generik (faktor fisika), tetapi tidak menurunkan cakupan bahaya utama pekerjaan angkat. Anchor 100.",
+    "pengendalian_risiko_apd": "Setiap bahaya punya pengendalian operasional yang spesifik (alas outrigger kayu/plat besi, outrigger full out, flagman dan hanya rigger memberi aba-aba, tagline, barikade area, batas angin 10 m/s, larangan angkat saat hujan, inspeksi harian TMC dan lifting gear, supervisor standby) dengan legenda hierarki pengendalian. APD spesifik (helm, heavy duty gloves, full body harness, earplug/earmuff) dan PTW/JSA/lifting plan disebut. Sebagian baris hanya menulis 'gunakan APD dengan baik dan benar' tetapi daftar APD wajib spesifik. Anchor 100.",
+    "kepatuhan_regulasi_standar": "Tidak ada rujukan regulasi/standar bernomor atau bernama (UU, Permenaker, ISO). Persyaratan kompetensi cukup spesifik: operator/driver wajib SIM/SIO yang valid, dilarang mengoperasikan tanpa SIO, rigger berkompeten, pelatihan kerja di ketinggian dan MSDS, status MCU. Salah satu spesifik, yang lain tidak ada. Anchor 75.",
+    "tanggap_darurat": "Ada halaman Emergency Rescue Plan dengan langkah awal (hentikan pekerjaan, hubungi tim emergency proyek, medical call, HSE per area), informasi yang harus dilaporkan, dan evakuasi oleh tim medis dibantu first aider ke klinik, lengkap dengan kontak dan peran. Tidak ada titik kumpul, APAR, atau skenario khusus pekerjaan angkat (mis. crane terguling/beban jatuh). Anchor 75."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "JSA angkat precast dengan mobile crane yang kuat: bahaya dan pengendalian spesifik per langkah, matriks risiko dengan risiko residual, dan Emergency Rescue Plan. Tidak ada rujukan regulasi bernama dan skenario darurat tidak khusus. Teks ekstraksi banyak kehilangan spasi/huruf tetapi dapat dipahami; PDF halaman 1 dicek untuk memastikan kotak APD dan kolom tanda tangan."
+}

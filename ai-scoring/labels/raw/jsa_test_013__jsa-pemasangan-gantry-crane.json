@@ -1,0 +1,120 @@
+{
+  "file_name": "jsa_test_013__jsa-pemasangan-gantry-crane.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 75,
+    "tanggap_darurat": 25
+  },
+  "elements_found": [
+    "identitas pekerjaan",
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "penanggung jawab atau pelaksana pekerjaan",
+    "tanda tangan/persetujuan"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {
+        "page": 1,
+        "quote": "SAFETY RISK ASSESSMENT / JOB SAFETY"
+      },
+      {
+        "page": 1,
+        "quote": "Pemasangan Gantry Crane"
+      },
+      {
+        "page": 1,
+        "quote": "Cladding Area"
+      },
+      {
+        "page": 1,
+        "quote": "Charge Hand"
+      },
+      {
+        "page": 2,
+        "quote": "Memakai body harness dan pemasangan akses dan platform kerja yang aman"
+      },
+      {
+        "page": 4,
+        "quote": "Tanda Tangan"
+      },
+      {
+        "page": 5,
+        "quote": "Cell Leader"
+      }
+    ],
+    "identifikasi_bahaya_risiko": [
+      {
+        "page": 2,
+        "quote": "Kegagalan Peralatan Lifting"
+      },
+      {
+        "page": 2,
+        "quote": "Kesalahan rigging dan signalmen"
+      },
+      {
+        "page": 3,
+        "quote": "Terpapardebu asaplasdanradiasi"
+      },
+      {
+        "page": 3,
+        "quote": "Kegagalanteknikpengangkatan"
+      }
+    ],
+    "pengendalian_risiko_apd": [
+      {
+        "page": 3,
+        "quote": "Tie back harus dipasang dan dilas untuk mencegahcolumnjatuh"
+      },
+      {
+        "page": 3,
+        "quote": "Pastikan LIFTING PLAN sudah disiapkan dan disetujui oleh pihak yang berkompeten dan sudah disosialisasikan kepada pihak yang terlibat pengangkatan"
+      },
+      {
+        "page": 2,
+        "quote": "Pastikan ELCB terpasang pada jalur listrik yang digunakan dalam pekerjaan ."
+      },
+      {
+        "page": 3,
+        "quote": "Penggerindaan | Pastikan pekerja memakai face shield dan masker serta pastikan rpm disc gerinda lebihbesardarirpmmesingerinda"
+      }
+    ],
+    "kepatuhan_regulasi_standar": [
+      {
+        "page": 2,
+        "quote": "Kesalahan rigging dan signalmen | Pastikan rigger dan signalman memiliki SIO uang masih berlaku dan berkompeten"
+      },
+      {
+        "page": 2,
+        "quote": "Pastikan boomlift dan lorry crane sudah diinspeks i dan bers ertif ki asi v alid"
+      },
+      {
+        "page": 2,
+        "quote": "Pastikan alat kerja berdaya listrik sudah diinspeksi oleh competent person (G&E Maintenance dept) dengan Tag yang masih valid/tidak kedaluwarsa"
+      }
+    ],
+    "tanggap_darurat": [
+      {
+        "page": 1,
+        "quote": "Kontak Emergency:"
+      }
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/7 elemen ada: judul SRA/JSA, pekerjaan, lokasi, tanggal (15-11-2018, terbaca di PDF), 7 langkah, bahaya, pengendalian dengan hierarki, kolom PPE, Charge Hand/Leader/EHS, serta tabel Nama Pekerja/Tanda Tangan dan blok Charge Hand/Cell Leader/EHS (kosong tetapi dihitung ada).",
+    "identifikasi_bahaya_risiko": "Bahaya sangat spesifik per langkah dan mencakup kategori utama (jatuh dari ketinggian, beban jatuh, terjepit, kegagalan lifting, listrik, asap las), tetapi tidak ada penilaian tingkat risiko (matriks/nilai) dan tidak ada risiko sisa. Sesuai anchor 50 meski judulnya 'Risk Assessment'.",
+    "pengendalian_risiko_apd": "Hampir semua bahaya punya pengendalian spesifik dan kolom pengendalian eksplisit memakai hierarki (eliminasi, substitusi, engineering, administratif) plus kolom PPE per kelompok langkah; ada lifting plan, ELCB, tie back, dua crane, rigger bersertifikat. Belum 100 karena sebagian APD generik ('Semua APD yang diwajibkan', 'APD dengan benar dan tepat'), bahaya kebakaran las dan hot work permit tidak ditangani, dan 'Bahaya tidak terduga' hanya koordinasi.",
+    "kepatuhan_regulasi_standar": "Persyaratan kompetensi/sertifikasi peralatan dan personel spesifik (rigger dan signalman ber-SIO, boomlift dan lorry crane bersertifikasi, alat lifting disertifikasi, inspeksi oleh competent person, tag valid), tetapi tidak ada rujukan regulasi atau standar bernomor/bernama. Anchor 75.",
+    "tanggap_darurat": "Hanya kotak Kontak Emergency (Leader, EHS, Security) di halaman 1. Tidak ada prosedur darurat, rescue plan ketinggian, APAR, P3K, atau titik kumpul. Anchor 25."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "SRA/JSA pemasangan gantry crane yang spesifik dengan kontrol hierarki dan kompetensi (SIO, sertifikasi alat), tetapi tanpa penilaian tingkat risiko, tanpa regulasi bernomor, dan tanggap darurat hanya kontak. Teks ekstraksi terpecah di beberapa sel; PDF halaman 1-5 dibuka untuk verifikasi."
+}

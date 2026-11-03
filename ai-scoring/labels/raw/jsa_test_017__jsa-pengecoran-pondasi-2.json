@@ -1,0 +1,49 @@
+{
+  "file_name": "jsa_test_017__jsa-pengecoran-pondasi-2.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 50,
+    "kepatuhan_regulasi_standar": 25,
+    "tanggap_darurat": 25
+  },
+  "elements_found": [
+    "identitas pekerjaan",
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "penanggung jawab atau pelaksana pekerjaan",
+    "tanda tangan/persetujuan"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "PEKERJAAN/JOB: PengecoranPondasiKontainer&Kabel Ladder | LOKASI/LOCATION: StokpileArea&Jetyt | TANGGAL/DATE: 09September2023"},
+      {"page": 1, "quote": "DibuatOleh/Preparedby: Nama/Name:Harfi anFauzi Jabatan/Occupati on:SupervisorSipil Paraf/Signature:"},
+      {"page": 1, "quote": "DisetujuiOleh/Approvedby: Nama/Name: Jabatan/Occupati on: Paraf/Signature:"},
+      {"page": 1, "quote": "1 SAFETYSHOES 2 SAFETYHELMET 3 SAFETYGLOVES"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 6, "quote": "8 1 Galian longsor . . 8 2 Menghindari kesalahan . pekerjaan 8 3 Lubang galian terbuka"},
+      {"page": 6, "quote": "7 1 Percikan geram . . 7 2 Putaran mata gerinda yang . sangat cepat 7 3 Tergores baja"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 6, "quote": "8 1 5 Pastikan lubang galian terbuka dipasang . . pengaman (safety barricade) atau plat besi jika perlukan ."},
+      {"page": 7, "quote": "8 1 7 Pastikan aliran listrik sudah OFF koordinasi . . , dengan yang pihak terkait dengan masalah elektrikal ."},
+      {"page": 6, "quote": "(helm sepatu safety , , kacamata safety dan sarung tangan)"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/7 elemen: pekerjaan, lokasi, tanggal 09 September 2023; 11 langkah kerja; potensi bahaya; tindakan pencegahan; daftar APD wajib (safety shoes, helmet, gloves, dust masker); Dibuat Oleh (Supervisor Sipil); kolom paraf dan Disetujui Oleh (kosong, dihitung ada).",
+    "identifikasi_bahaya_risiko": "Ada bahaya per langkah, sebagian spesifik (galian longsor, lubang galian terbuka, instalasi tanah putus, percikan geram/gerinda), tetapi sebagian generik atau tidak spesifik ('Menghindari kesalahan pekerjaan', 'Membahayakan lingkungan sekitar'). Langkah Pembetonan (inti pekerjaan) hanya 'Terluka karena terkena peralatan'. Tidak ada penilaian tingkat risiko maupun risiko sisa. Anchor 50.",
+    "pengendalian_risiko_apd": "Langkah galian punya pengendalian spesifik (safety barricade, test pit, listrik OFF, pompa air, alas terpal), manual handling dan toolbox meeting juga cukup spesifik. Namun sekitar separuh langkah (site clearing, mobilisasi, pembesian, bouwplank, pembetonan, housekeeping) hanya 'menggunakan alat pelindung diri', 'hati-hati', 'pengawasan'. APD spesifik hanya di beberapa langkah. Tidak ada PTW khusus selain 'JSA dan ijin kerja sudah ada dan disetujui'. Ragu 50 vs 75; dipilih 50.",
+    "kepatuhan_regulasi_standar": "Tidak ada regulasi, standar, ataupun persyaratan kompetensi/sertifikasi. Hanya menyinggung 'SOP masih valid' dan persetujuan JSA/ijin kerja oleh PT TCM tanpa rujukan spesifik. Anchor 25.",
+    "tanggap_darurat": "Hanya 'Pastikan P3K tersedia' dan kondisi hujan & petir sebagai kondisi yang perlu ijin khusus. Tidak ada kontak darurat, APAR, titik kumpul, atau prosedur. Anchor 25."
+  },
+  "text_quality": "baik",
+  "overall_note": "JSA formulir lengkap secara struktur (7/7), langkah-bahaya-pengendalian terisi untuk 11 langkah, tetapi tanpa penilaian risiko, kontrol banyak yang generik pada langkah pembetonan, tanpa rujukan regulasi dan tanpa prosedur darurat. Teks ekstraksi memiliki spasi tidak rapi tetapi dapat dibaca."
+}

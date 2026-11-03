@@ -1,0 +1,56 @@
+{
+  "file_name": "jsa_dev_023__jsa-land-clearing-area.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 75,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 50,
+    "tanggap_darurat": 25
+  },
+  "elements_found": [
+    "identitas pekerjaan",
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "penanggung jawab atau pelaksana",
+    "tanda tangan/persetujuan"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "DocNo:026/JSA/IKC/I -12"},
+      {"page": 1, "quote": "SignatureofSupervisor:"},
+      {"page": 5, "quote": "WORK LEADER AND WORK TEAM TO CONFIRM PJSM, JSA REVIEW HAS BEEN HELD, DISCUSSED AND UNDERSTOOD"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 3, "quote": "41 Pekerjaterkenaayunanswingalat"},
+      {"page": 3, "quote": "541Dumptruckterbalik"},
+      {"page": 3, "quote": "RiskLevel after Mitgi ate"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 3, "quote": "531 Penempatansignalmanuntukpengaturan"},
+      {"page": 3, "quote": "532 Buat Journey management dan Risk"},
+      {"page": 3, "quote": "324 Gunakansafetyrubberbootdandiikat"},
+      {"page": 1, "quote": "Pekerjaantdi akbolehdilakukansebelum"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 1, "quote": "seluruhaturanpekerjaandiareaonshore COPI"}
+    ],
+    "tanggap_darurat": [
+      {"page": 2, "quote": "Persiapkan first aid untuk pertolongan"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/7 elemen ada: Doc No, tanggal terbit, deskripsi pekerjaan, area; 6 langkah kerja; Potential Hazard dan Control Statement; PPE Required; Work Leader/Supervisor dan daftar Work Team Member; Prepared by, Reviewed By, Signature of Supervisor, dan kolom tanda tangan tim.",
+    "identifikasi_bahaya_risiko": "Bahaya spesifik per langkah (bekerja tanpa PTW, terkena ayunan swing excavator, patahan pohon sawit, tertabrak dump truck, dump truck terbalik, gigitan lintah, tergencet hammer). Ada tingkat risiko H/M/L sebelum mitigasi dan setelah mitigasi (risiko sisa). Tidak diberi 100 karena ada bahaya utama yang terlewat (bahaya cabut tunggul/pohon tumbang, bising, medan licin, alat potong parang) dan bahaya langkah persiapan generik.",
+    "pengendalian_risiko_apd": "Mayoritas bahaya punya kontrol spesifik dan dapat dilaksanakan (PTW, PJSM, signal man dengan radio, jarak aman dari swing, journey management dan risk assessment rute, permukaan dump truck stabil, tidak overload, sepatu karet diikat untuk lintah). Hierarki dipakai tetapi tidak konsisten: bahaya tertimpa patahan pohon hanya dikendalikan dengan APD, dan APD spesifik per bahaya jarang dirinci.",
+    "kepatuhan_regulasi_standar": "Tidak ada rujukan regulasi atau standar bernomor. Hanya rujukan umum ke 'aturan pekerjaan di area onshore COPI', PTW/PJSM, dan 'sesuai KIUR'; tidak ada persyaratan kompetensi/sertifikasi personel atau alat yang spesifik.",
+    "tanggap_darurat": "Hanya sebutan sekilas: kotak P3K di daftar alat dan 'persiapkan first aid'. Tidak ada prosedur darurat, kontak, titik kumpul, atau skenario."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "JSA land clearing alat berat dengan penilaian risiko H/M/L sebelum dan sesudah mitigasi serta kontrol cukup spesifik, namun tanpa rujukan regulasi spesifik dan hampir tanpa tanggap darurat. Teks ekstraksi kehilangan spasi dan ada salah ketik, isi masih dapat dibaca."
+}

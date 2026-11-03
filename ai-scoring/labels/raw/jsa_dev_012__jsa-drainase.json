@@ -1,0 +1,50 @@
+{
+  "file_name": "jsa_dev_012__jsa-drainase.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 50,
+    "kepatuhan_regulasi_standar": 25,
+    "tanggap_darurat": 25
+  },
+  "elements_found": [
+    "identitas pekerjaan",
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "penanggung jawab atau pelaksana pekerjaan",
+    "tanda tangan/persetujuan"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "JOB: (Pekerjaan) | REVITALISASIPLATDRAINASEAREATT | INSTRUMENT"},
+      {"page": 1, "quote": "LOCATION: (Lokasi) | PLTUPJBUBJOMTANJUNGAWAR AWAR – | CVDELLIMAJAYA"},
+      {"page": 1, "quote": "ALATPELINDUNG YANGDIPERLUKANUNTUK MELAKSANAKANPEKERJAAN/PROTECTIVE EQUIPMENTREQUIREDTOPERFORMTHISJOB"},
+      {"page": 1, "quote": "RESPONSIBLE PERSONAL (PENANGGUNG JAWAB)"},
+      {"page": 6, "quote": "PELAKSANA PEKERJAAN"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 1, "quote": "Terkilir(sedang) - Patahtulang(tinggi) -"},
+      {"page": 5, "quote": "Debubatubara - Panasmatahariyang - berlebihan Asapbatubara -"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 1, "quote": "MemperhatikanKecepatanMobil - antara20 -40km/jam"},
+      {"page": 2, "quote": "-MengadakanrambuK3 -Memberikansafetylinediareakerja agarbisamemberikantanda"},
+      {"page": 5, "quote": "GunakanAPDsesuaiStandartdan - Kegunaan(sarung tanganmaskerkacamatasepatu , , , safety)"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/7 elemen: job (revitalisasi plat drainase area TT), lokasi PLTU Tanjung Awar-Awar, tanggal 12 September 2019; 7 langkah dasar; potensi bahaya dan tingkat risiko; rekomendasi prosedur kerja; daftar alat pelindung yang diperlukan (dengan tanda centang); kolom penanggung jawab dengan nama dan pengawas; blok Pelaksana Pekerjaan (Rusmidi, Direktur CV Dellima Jaya) dengan tanggal dan kota.",
+    "identifikasi_bahaya_risiko": "Ada kolom tingkat risiko kualitatif (sedang/tinggi) dan dampak (cidera ringan/berat/fatality), tetapi hanya untuk sebagian baris, tanpa risiko sisa. Bahaya spesifik hanya pada langkah mobilisasi, pengecekan alat, dan pembersihan area (debu/asap batubara). Langkah 3-6 (pembongkaran tutup lama, kerangka betoneser, pengecoran, pemasangan grating) memakai butir yang sama 'pekerjaan potensi manual handling' (kram, kelelahan, dehidrasi) yang salin tempel dan tidak mencakup bahaya utama seperti tertimpa tutup beton, terperosok ke drainase, kontak semen/cor. Anchor 50.",
+    "pengendalian_risiko_apd": "Kontrol langkah 3-6 merupakan blok salin tempel (koordinasi dengan pengawas, safety briefing, rambu K3, safety line, safety man standby, P3K, air isotonik, 'APD yang disyaratkan', 'hati-hati dan berdoa') yang tidak terhubung dengan bahaya spesifik. Hanya mobilisasi (kecepatan 20-40 km/jam) dan pembersihan area (sarung tangan, masker, kacamata, sepatu safety) yang cukup spesifik. APD umumnya generik. Tidak ada izin kerja. Anchor 50.",
+    "kepatuhan_regulasi_standar": "Tidak ada regulasi, standar, ataupun persyaratan kompetensi/sertifikasi. Hanya 'mentaati semua prosedur yang ada' dan 'APD sesuai standar dan kegunaan' tanpa konteks. Anchor 25.",
+    "tanggap_darurat": "Hanya 'menyediakan kotak P3K di area kerja' dan 'safety man selalu standby di area kerja'. Tidak ada APAR, kontak darurat, titik kumpul, atau prosedur. Anchor 25."
+  },
+  "text_quality": "baik",
+  "overall_note": "JSA lengkap secara format (7/7) tetapi isi bahaya dan pengendalian pada 4 dari 7 langkah berupa salin tempel generik tentang manual handling; ada tingkat risiko kualitatif parsial, tanpa rujukan regulasi dan tanggap darurat minim."
+}

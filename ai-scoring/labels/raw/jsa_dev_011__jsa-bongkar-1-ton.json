@@ -1,0 +1,46 @@
+{
+  "file_name": "jsa_dev_011__jsa-bongkar-1-ton.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 50,
+    "kepatuhan_regulasi_standar": 0,
+    "tanggap_darurat": 25
+  },
+  "elements_found": [
+    "identitas pekerjaan",
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "penanggung jawab atau pelaksana pekerjaan",
+    "tanda tangan/persetujuan"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "JenisPekerjaan/Operasi :BongkarInstrumentBoiler1Ton"},
+      {"page": 1, "quote": "PimpinanKontraktor: | Spv / Kor . Lap . : | PemilikProyek: | Catatan:"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 1, "quote": "Terpeleset terjatuh tersetrum , ,"},
+      {"page": 1, "quote": "Terjepit tergores terpeleset tergores terjatuh, , , ,"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 1, "quote": "Boilerdalamkondisioff dilakukanprusedurLOTO ,"},
+      {"page": 1, "quote": "Gunakansafetyshose helmet sarungtangan dangunakan bodyhard nessp adasa, a tkerja, d iketi ng gian"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/7 elemen ada: jenis pekerjaan, perusahaan, proyek, lokasi (JSA No dan tanggal verifikasi kosong); tahapan kerja per JSA (4 JSA: bongkar instrument boiler, bongkar chimney, loading boiler, forklift); bahaya; tindakan pengurangan bahaya; daftar APD (helm, safety shoes, sarung tangan, kacamata, body harness, masker, APAR, LOTO, safety sign); PIC/Pelaksana dan Pengawas; kolom Pimpinan Kontraktor, Spv/Kor Lap, Pemilik Proyek (kosong tetapi tersedia). Halaman 5-7 hanya templat kosong.",
+    "identifikasi_bahaya_risiko": "Bahaya diidentifikasi per tahapan (terjepit, tergores, terpeleset, tersetrum, tersengat panas, tertimpa) tetapi pendek, berulang dan cenderung generik, serta tidak ada penilaian tingkat risiko maupun risiko sisa. Anchor 50.",
+    "pengendalian_risiko_apd": "Sebagian besar pengendalian hanya 'Gunakan safety shoes, helmet, sarung tangan'. Ada beberapa kontrol spesifik (prosedur LOTO, blind flange, body harness di ketinggian, jaga jarak saat pengangkatan, support box cerobong) tetapi mayoritas bertumpu pada APD. Anchor 50.",
+    "kepatuhan_regulasi_standar": "Tidak ada rujukan regulasi/standar dan tidak ada persyaratan kompetensi/sertifikasi personel maupun peralatan (operator forklift, rigger, dsb. tidak disebut).",
+    "tanggap_darurat": "Hanya APAR dan safety sign muncul sebagai butir dalam daftar APD/peralatan; tidak ada prosedur, kontak, atau titik kumpul. Anchor 25."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "Kumpulan JSA pembongkaran dan pemuatan boiler yang formatnya lengkap tetapi isinya ringkas: bahaya generik tanpa penilaian risiko, pengendalian bertumpu pada APD, tanpa regulasi, dan tanpa tanggap darurat. Header perusahaan terekstrak berantakan namun isi tabel terbaca."
+}

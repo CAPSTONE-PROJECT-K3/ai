@@ -1,0 +1,52 @@
+{
+  "file_name": "jsa_dev_018__jsa-instalasi-overhead-crane-station-dumai-dan-station-duri.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 75,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 50,
+    "tanggap_darurat": 25
+  },
+  "elements_found": [
+    "identitas pekerjaan",
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "penanggung jawab atau pelaksana pekerjaan",
+    "tanda tangan/persetujuan"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "Jobactivity | : | InstalasiOverheadCrane StationDumaidan StationDuri"},
+      {"page": 1, "quote": "PreparedBy | Reviewby | Approvedby"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 5, "quote": "- Tersetrum"},
+      {"page": 5, "quote": "- Asap, gas, uap"},
+      {"page": 1, "quote": "Risk Assessment* | Recommendationaction TindakanPengendalian | ResultRisk*)"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 1, "quote": "Pekerjaan tidak boleh - dilakukan sebelum mendapatpersetujuan"},
+      {"page": 3, "quote": "(Safety helmet, coverall,"},
+      {"page": 5, "quote": "- Pastikan APAR tersedia"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 1, "quote": "Persiapan dokumen (JSA PJSM PTW , , , LiftingPlan)"},
+      {"page": 5, "quote": "tersertifikasi dalam"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/7 elemen ada: Job activity Instalasi Overhead Crane Station Dumai dan Station Duri, proyek EPC penggantian pipa minyak, nomor dokumen PMRK-EPC-00-HSE-JSA (tanggal kosong); 14 langkah; bahaya, risiko, akibat; tindakan pengendalian termasuk daftar APD; Person in charge/SPV; kolom Prepared by, Review by, Approved by (CM, Client Reps).",
+    "identifikasi_bahaya_risiko": "Ada penilaian PR x SV = RR sebelum dan sesudah kontrol (risiko sisa), serta bahaya utama kerja ketinggian, angkat (peralatan lifting tidak sesuai beban, material jatuh) dan las (tersetrum, asap, kekurangan oksigen). Namun banyak bahaya berulang di setiap langkah ('peralatan tidak layak', 'dilakukan orang tidak kompeten') dan skor PR/SV hampir seragam 3/3 M lalu 2/1 L. Anchor 75.",
+    "pengendalian_risiko_apd": "Pengendalian cukup spesifik untuk las dan angkat (pre-use inspection, grounding mesin las, APAR, crane sesuai beban, pekerja mahir/tersertifikasi, rambu) dan APD spesifik per aktivitas (double body harness, apron, sarung tangan las), persiapan JSA/PJSM/PTW/lifting plan. Banyak kontrol repetitif generik ('pastikan peralatan dalam kondisi baik') dan hierarki tidak konsisten. Anchor 75.",
+    "kepatuhan_regulasi_standar": "Tidak ada rujukan regulasi/standar bernomor atau bernama. Hanya persyaratan umum: PTW/SIKA/lifting plan sebagai dokumen, pekerja kompeten dan tersertifikasi dalam bidangnya, SOP yang berlaku, tanpa rincian sertifikat (operator, rigger, SIA). Anchor 50.",
+    "tanggap_darurat": "Hanya satu butir 'Pastikan APAR tersedia' pada pekerjaan las; tidak ada rescue plan kerja ketinggian, kontak darurat, atau titik kumpul. Lampiran form aspek lingkungan hanya templat kosong. Anchor 25."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "JSA instalasi overhead crane dengan penilaian risiko sebelum dan sesudah kontrol dan APD spesifik, tetapi bahaya dan kontrol cenderung repetitif, tanpa rujukan regulasi dan hampir tanpa tanggap darurat. Teks halaman 3-8 terpecah per baris dan dicek ke PDF halaman 3-6; isi sesuai."
+}

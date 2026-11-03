@@ -1,0 +1,71 @@
+{
+  "file_name": "hse_plan_dev_009__hse-plan-pt-amka-persero.pdf",
+  "category": "hse_plan",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 25,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 100,
+    "tanggap_darurat": 75
+  },
+  "elements_found": [
+    "identitas proyek/kontraktor dan ruang lingkup pekerjaan",
+    "kebijakan K3/HSE yang ditandatangani pimpinan",
+    "organisasi K3 beserta tugas dan tanggung jawab",
+    "identifikasi bahaya dan penilaian risiko (HIRADC/IBPR/HIRA)",
+    "program K3 (induction, toolbox meeting, inspeksi, pelatihan)",
+    "APD dan peralatan keselamatan",
+    "prosedur tanggap darurat",
+    "pelaporan/investigasi insiden atau pemantauan kinerja K3 (KPI)"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "Nama Proyek: Perluasan Terminal Kargo Internasional Bandar Udara Juanda"},
+      {"page": 7, "quote": "Dewan Direksi PT.Amarta Karya (Persero) telah berkomitmen untuk memastikan bahwa Sistem Manajemen K3L Proyek dapat berjalan"},
+      {"page": 41, "quote": "Lampiran C – Peran dan Tanggung-jawab"},
+      {"page": 28, "quote": "IBPR menilai risiko dalam hal probabilitas dan konsekuensi untuk mengurangi risiko ke tingkat yang dapat diterima"},
+      {"page": 21, "quote": "Pre-Start Briefing dilakukan oleh Supervisor (SP) tiap hari"},
+      {"page": 26, "quote": "Pelindung kepala (helm) dan rompi reflektif"},
+      {"page": 29, "quote": "Latihan akan berlangsung sebagai minimum setiap bulan"},
+      {"page": 33, "quote": "Indikator Kinerja Utama (KPI) akan diukur secara statistik untuk mengukur kinerja proyek."},
+      {"page": 35, "quote": "Ketika terjadi sebuah insiden / kecelakaan berikut prosedur yang harus diikuti"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 28, "quote": "IBPR proyek mengidentifikasi potensi bahaya dan risiko yang akan datang untuk kegiatan yang dilakukan"},
+      {"page": 8, "quote": "Perlindungan terjatuh ketika bekerja di atas ketinggian"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 27, "quote": "Pengendalian Engineering - Isolasi dan pengaman metode kerja"},
+      {"page": 8, "quote": "Perlindungan terjatuh ketika bekerja di atas ketinggian (> 1,8 m Full body Harnest harus digunakan)"},
+      {"page": 8, "quote": "Permit to work is a Must"},
+      {"page": 26, "quote": "Pelindung tangan sebaiknya digunakan ketika tangan terluka tersayat/lecet, terbakar"},
+      {"page": 23, "quote": "Menggunakan acetylene tanpa menggunakan flash back arrestors"},
+      {"page": 22, "quote": "Pekerjaan galian tanpa penopang / penahan tanah yang sesuai dengan penilaian Risiko"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 1, "quote": "Peraturan Pemerintah No 50 . Tahun 2012"},
+      {"page": 1, "quote": "Undang-Undang No 1 Tahun1970"},
+      {"page": 4, "quote": "ISO 45001:2018 dan ISO 14001:2015"},
+      {"page": 52, "quote": "SertifikasiRigger setidaknyaolehpihak ketigaeksternal disetujuioleh Pemerintah"},
+      {"page": 56, "quote": "Semua HSE Kord./Officer harus memiliki kualifikasi dan harus memiliki minimal 5 tahun"}
+    ],
+    "tanggap_darurat": [
+      {"page": 29, "quote": "Semua rencana darurat akan mencakup lokasi tempat berkumpul, lokasi titik aman, daftar kontak personil darurat dll."},
+      {"page": 29, "quote": "Latihan akan berlangsung sebagai minimum setiap bulan"},
+      {"page": 29, "quote": "Tim Tanggap Darurat akan dilatih secara internal dan eksternal yang diperlukan."},
+      {"page": 30, "quote": "Peralatan darurat berikut yang selalu akan disediakan pada Proyek;"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "8/8 elemen ada: identitas proyek Perluasan Terminal Kargo Juanda, owner, kontraktor, nilai kontrak dan ruang lingkup (Bab 1); kebijakan perusahaan dan 10 kebijakan HSE proyek (1.7, tidak bertanda tangan tetapi tetap dihitung ada); Lampiran C peran dan tanggung jawab (bagan organisasi Lampiran A/B kosong); bagian Manajemen Risiko dan IBPR (2.1, 3.6.9; register risiko tidak dilampirkan); program induksi, toolbox, pre-start briefing, inspeksi, pelatihan; APD; tanggap darurat (3.7-3.8); KPI dan pelaporan/investigasi insiden (4.2-4.3). Anchor 100.",
+    "identifikasi_bahaya_risiko": "Dokumen hanya menjelaskan metode IBPR (probabilitas dan konsekuensi, langkah kerja dasar) dan merujuk 'Daftar Risiko' tetapi register IBPR proyek tidak dilampirkan. Tidak ada bahaya per langkah/aktivitas dan tidak ada penilaian risiko, matriks, atau risiko sisa. Bahaya hanya muncul tersirat sebagai daftar umum dalam aturan dan daftar pelanggaran (ketinggian, dekat air, alat berat, scaffolding, galian, ruang terbatas, pengelasan, B3). Anchor 25: daftar bahaya umum tanpa kaitan dengan langkah kerja dan tanpa penilaian risiko.",
+    "pengendalian_risiko_apd": "Hierarki pengendalian dijabarkan (eliminasi, substitusi, engineering, administratif, APD) dan banyak kontrol spesifik: izin kerja wajib, full body harness di atas 1,8 m, life jacket dekat air, jarak aman alat berat, scaffolding berlabel/diinspeksi, flashback arrestor asetilen, penopang galian, pemantauan ruang terbatas, MSDS, batas kecepatan 15 km/jam, APD per bahaya (mata, kaki, tangan). Kekurangan: kontrol tidak dipetakan ke tiap bahaya aktivitas karena register IBPR tidak ada, dan sebagian APD masih generik ('APD lain akan disediakan bila dibutuhkan'). Anchor 75.",
+    "kepatuhan_regulasi_standar": "Tabel referensi memuat UU 1/1970, PP 50/2012, UU 13/2003, UU 32/2009, Permenaker PER.05/MEN/1996, PER.04/MEN/1987, ISO 45001:2018 dan ISO 14001:2015. Kompetensi spesifik: rigger dan scaffolder bersertifikat pihak ketiga yang disetujui pemerintah, operator alat berat bersertifikat/registrasi, kualifikasi dan pengalaman minimum HSE Officer (5 tahun) dan Inspektor, rasio petugas P3K. Anchor 100 (sebagian rujukan usang atau salah nomor, mis. UU 18/1999 dan Permen PU 2014 tanpa nomor, tetapi tetap spesifik dan relevan).",
+    "tanggap_darurat": "Bab 3.7 dan 3.8: rencana darurat dengan tim tanggap darurat (insiden controller, team leader, anggota) yang dilatih, latihan darurat minimal bulanan, rencana logistik darurat (klinik/ruang P3K, titik kumpul, titik aman), daftar peralatan darurat (P3K, tandu, APAR, selimut api, peluit, spill kit, radio, telepon), pelatihan tanggap darurat dalam 14 hari mobilisasi, rapat kondisi darurat, dan peran dalam Lampiran C. Kekurangan: prosedur langkah demi langkah dan skenario darurat spesifik proyek tidak diuraikan (merujuk prosedur PT Pelindo III), daftar kontak dan lokasi titik kumpul belum diisi. Anchor 75."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "HSE Plan korporat yang lengkap secara struktur (8/8) dengan rujukan regulasi dan persyaratan kompetensi spesifik serta kerangka tanggap darurat yang cukup baik, tetapi register IBPR proyek tidak dilampirkan sehingga identifikasi bahaya dan penilaian risiko sangat lemah dan kontrol tidak terhubung ke aktivitas. Teks ekstraksi sebagian rusak: tabel kehilangan spasi antar kata, bagan organisasi Lampiran A/B dan hal. 58 kosong; ada sisa templat proyek lain (Dermaga Teluk Lamong, PT Pelindo III)."
+}

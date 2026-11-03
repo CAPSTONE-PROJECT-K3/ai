@@ -1,0 +1,143 @@
+{
+  "meta": {
+    "run_name": "2026-11-03_test_v1",
+    "split": "test",
+    "prompt_version": "v1",
+    "provider": "openrouter",
+    "model": "openai/gpt-6-luna",
+    "max_context_tokens": 24000,
+    "price_input_per_mtok": 0.1,
+    "price_output_per_mtok": 0.5
+  },
+  "label_source": [
+    "claude-sonnet-subagent"
+  ],
+  "documents": 34,
+  "scored": 34,
+  "failed": [],
+  "paired_with_labels": 34,
+  "per_criterion": {
+    "kelengkapan_dokumen": {
+      "name": "Kelengkapan Dokumen",
+      "mae": 19.118,
+      "qwk": 0.363,
+      "exact_agreement": 0.3235,
+      "within_25": 0.9118,
+      "bias": -16.18,
+      "mean_ai": 72.06,
+      "mean_label": 88.24
+    },
+    "identifikasi_bahaya_risiko": {
+      "name": "Identifikasi Bahaya & Penilaian Risiko",
+      "mae": 0.735,
+      "qwk": 0.9317,
+      "exact_agreement": 0.9706,
+      "within_25": 1.0,
+      "bias": 0.74,
+      "mean_ai": 52.21,
+      "mean_label": 51.47
+    },
+    "pengendalian_risiko_apd": {
+      "name": "Pengendalian Risiko & APD",
+      "mae": 3.676,
+      "qwk": 0.755,
+      "exact_agreement": 0.8529,
+      "within_25": 1.0,
+      "bias": -2.21,
+      "mean_ai": 63.97,
+      "mean_label": 66.18
+    },
+    "kepatuhan_regulasi_standar": {
+      "name": "Kepatuhan Regulasi & Standar",
+      "mae": 4.412,
+      "qwk": 0.9153,
+      "exact_agreement": 0.8235,
+      "within_25": 1.0,
+      "bias": -1.47,
+      "mean_ai": 60.29,
+      "mean_label": 61.76
+    },
+    "tanggap_darurat": {
+      "name": "Kesiapsiagaan Tanggap Darurat",
+      "mae": 5.147,
+      "qwk": 0.8818,
+      "exact_agreement": 0.7941,
+      "within_25": 1.0,
+      "bias": -0.74,
+      "mean_ai": 33.09,
+      "mean_label": 33.82
+    }
+  },
+  "weighted_score": {
+    "mae": 5.919,
+    "bias": -3.93,
+    "mean_ai": 57.46,
+    "mean_label": 61.4
+  },
+  "recommendation_level": {
+    "agreement": 0.7059,
+    "cohen_kappa": 0.0556,
+    "cohen_kappa_interpretation": "sangat lemah",
+    "qwk": 0.1667,
+    "confusion_rows_label_cols_ai": {
+      "REJECTED": {
+        "REJECTED": 1,
+        "CONDITIONAL": 1,
+        "QUALIFIED": 0
+      },
+      "CONDITIONAL": {
+        "REJECTED": 6,
+        "CONDITIONAL": 23,
+        "QUALIFIED": 1
+      },
+      "QUALIFIED": {
+        "REJECTED": 0,
+        "CONDITIONAL": 2,
+        "QUALIFIED": 0
+      }
+    }
+  },
+  "by_category": {
+    "jsa": {
+      "documents": 22,
+      "mae_weighted": 6.307,
+      "bias_weighted": -5.97,
+      "level_agreement": 0.6364
+    },
+    "hse_plan": {
+      "documents": 12,
+      "mae_weighted": 5.208,
+      "bias_weighted": -0.21,
+      "level_agreement": 0.8333
+    }
+  },
+  "reliability": {
+    "json_valid_first_attempt": 1.0,
+    "success_rate": 1.0,
+    "mean_attempts": 1,
+    "mean_evidence_verified_ratio": 0.9862,
+    "dropped_evidence_total": 5,
+    "mean_confidence": 0.8657
+  },
+  "latency": {
+    "inference_duration_sec": {
+      "mean": 27.91,
+      "p50": 27.732,
+      "p95": 35.258,
+      "max": 39.55
+    },
+    "llm_latency_sec": {
+      "p50": 27.706,
+      "p95": 35.253
+    },
+    "tokens": {
+      "prompt_mean": 7582.47,
+      "completion_mean": 2603.68,
+      "prompt_total": 257804,
+      "completion_total": 88525
+    },
+    "estimated_cost_usd": 0.07,
+    "truncated_documents": 2,
+    "mean_coverage_truncated": 0.5592
+  }
+}

@@ -1,0 +1,494 @@
+{
+  "paired": 62,
+  "direction": {
+    "kelengkapan_dokumen": {
+      "name": "Kelengkapan Dokumen",
+      "over": 3,
+      "under": 37,
+      "exact": 22,
+      "bias": -15.73,
+      "bias_jsa": -21.88,
+      "bias_hse_plan": -4.55
+    },
+    "identifikasi_bahaya_risiko": {
+      "name": "Identifikasi Bahaya & Penilaian Risiko",
+      "over": 11,
+      "under": 7,
+      "exact": 44,
+      "bias": 1.61,
+      "bias_jsa": -3.12,
+      "bias_hse_plan": 10.23
+    },
+    "pengendalian_risiko_apd": {
+      "name": "Pengendalian Risiko & APD",
+      "over": 2,
+      "under": 10,
+      "exact": 50,
+      "bias": -3.23,
+      "bias_jsa": -3.12,
+      "bias_hse_plan": -3.41
+    },
+    "kepatuhan_regulasi_standar": {
+      "name": "Kepatuhan Regulasi & Standar",
+      "over": 7,
+      "under": 12,
+      "exact": 43,
+      "bias": -2.82,
+      "bias_jsa": -8.12,
+      "bias_hse_plan": 6.82
+    },
+    "tanggap_darurat": {
+      "name": "Kesiapsiagaan Tanggap Darurat",
+      "over": 6,
+      "under": 3,
+      "exact": 53,
+      "bias": 1.21,
+      "bias_jsa": 2.5,
+      "bias_hse_plan": -1.14
+    }
+  },
+  "segments": {
+    "teks_bersih": {
+      "documents": 12,
+      "mae_weighted": 6.35,
+      "bias_weighted": -0.52
+    },
+    "halaman_tanpa_teks_atau_rusak": {
+      "documents": 50,
+      "mae_weighted": 6.33,
+      "bias_weighted": -4.58
+    },
+    "konteks_dipangkas": {
+      "documents": 5,
+      "mae_weighted": 4.0,
+      "bias_weighted": -2.5
+    },
+    "konteks_utuh": {
+      "documents": 57,
+      "mae_weighted": 6.54,
+      "bias_weighted": -3.9
+    }
+  },
+  "validation_errors": {
+    "bukti_tidak_ditemukan": 2
+  },
+  "worst": {
+    "kelengkapan_dokumen": [
+      {
+        "file_name": "jsa_dev_009__jsa-2-4.pdf",
+        "category": "jsa",
+        "ai": 50,
+        "label": 100,
+        "diff": -50,
+        "ai_justification": "Sebagian besar elemen inti JSA tersedia, tetapi identitas pekerjaan tidak mencantumkan lokasi/tanggal/nomor dokumen, penanggung jawab belum diidentifikasi, dan kolom persetujuan tidak terisi. Sesuai anchor, sekitar 5 dari 7 elemen terpenuhi.",
+        "ai_missing": [
+          "Lokasi serta tanggal atau nomor dokumen JSA",
+          "Nama penanggung jawab atau pelaksana pekerjaan yang ditetapkan",
+          "Tanda tangan/persetujuan aktual dari penyusun, pemeriksa, dan penyetuju"
+        ],
+        "label_note": "7/7 elemen ada: header JSA (nama pekerjaan bongkar muat dari container/loose cargo, kontraktor PT Mourante Karya Utama; kolom tanggal, nomor, halaman kosong), 5 kelompok langkah kerja, kolom potensi bahaya & kerugian, kolom pengendalian, daftar PPE standar, kontraktor/ketua tim analis sebagai pelaksana, dan kolom Ketua Tim Analis/Diperiksa/Disahkan (kosong, tetap dihitung ada). Identitas dan penanggung jawab tergolong tipis (lokasi, tanggal, nama personel kosong) tetapi bidangnya tersedia. Anchor 100."
+      },
+      {
+        "file_name": "jsa_dev_018__jsa-instalasi-overhead-crane-station-dumai-dan-station-duri.pdf",
+        "category": "jsa",
+        "ai": 50,
+        "label": 100,
+        "diff": -50,
+        "ai_justification": "Sebagian besar elemen JSA terlihat: identitas pekerjaan, langkah, bahaya, pengendalian, dan APD. Nama penanggung jawab serta persetujuan aktual tidak terisi; sesuai anchor, sekitar 5 dari 7 elemen tersedia.",
+        "ai_missing": [
+          "Nama penanggung jawab atau pelaksana pekerjaan yang terisi",
+          "Tanda tangan/persetujuan aktual dari penyusun, pemeriksa, dan penyetuju"
+        ],
+        "label_note": "7/7 elemen ada: Job activity Instalasi Overhead Crane Station Dumai dan Station Duri, proyek EPC penggantian pipa minyak, nomor dokumen PMRK-EPC-00-HSE-JSA (tanggal kosong); 14 langkah; bahaya, risiko, akibat; tindakan pengendalian termasuk daftar APD; Person in charge/SPV; kolom Prepared by, Review by, Approved by (CM, Client Reps)."
+      },
+      {
+        "file_name": "jsa_dev_027__jsa-pemancangan-hspd.pdf",
+        "category": "jsa",
+        "ai": 50,
+        "label": 100,
+        "diff": -50,
+        "ai_justification": "Sebagian besar elemen JSA tersedia, tetapi identitas lokasi serta tanggal/nomor dokumen tidak terisi dan kolom persetujuan tidak menunjukkan nama atau tanda tangan; sekitar 5/7 elemen terpenuhi.",
+        "ai_missing": [
+          "Lokasi pekerjaan tidak terisi.",
+          "Tanggal atau nomor dokumen tidak terisi.",
+          "Nama/tanda tangan pihak yang menyusun, memeriksa, dan menyetujui tidak tercantum."
+        ],
+        "label_note": "7/7 elemen ada: nama pekerjaan (Pemancangan pile HSPD) dan proyek (field nomor/tanggal/lokasi tersedia tetapi kosong), 13 langkah, kolom bahaya dan konsekuensi, rekomendasi keselamatan, daftar APD, Person In Charge (Robby F, Project Manager), serta blok Dibuat oleh/Diperiksa/Disetujui oleh dengan kolom Tanda Tangan."
+      },
+      {
+        "file_name": "jsa_dev_028__jsa-pemancangan-hspd-3.pdf",
+        "category": "jsa",
+        "ai": 50,
+        "label": 100,
+        "diff": -50,
+        "ai_justification": "Elemen utama JSA tersedia, termasuk langkah kerja, bahaya, pengendalian, dan APD. Namun, identitas pekerjaan tidak lengkap terisi, penanggung jawab tidak ditetapkan secara jelas, dan persetujuan/tanda tangan belum terisi; sesuai anchor kurang dua sampai tiga elemen.",
+        "ai_missing": [
+          "Tanggal dan area kerja tidak terisi",
+          "Penanggung jawab pekerjaan yang ditetapkan secara jelas",
+          "Tanda tangan/persetujuan aktual dari penyusun, pemeriksa, atau penyetuju"
+        ],
+        "label_note": "7/7 elemen. Nama pekerjaan ada (kolom tanggal/proyek/area kosong), langkah-bahaya-risiko-pengendalian dalam tabel, APD khusus (sarung tangan las, apron las, kedok las), kolom 'Dibuat Oleh', persetujuan Pemimpin/HSE dan tanda tangan pelaksana tersedia tetapi kosong (dihitung ada). Halaman 4-8 adalah templat PJHA berbahasa Inggris yang kosong."
+      },
+      {
+        "file_name": "jsa_dev_035__jsa-penggalian.pdf",
+        "category": "jsa",
+        "ai": 50,
+        "label": 100,
+        "diff": -50,
+        "ai_justification": "Elemen inti JSA tersedia, tetapi identitas tidak lengkap, penanggung jawab tidak diisi, dan kolom persetujuan hanya berupa format tanpa tanda tangan. Sekitar 4–5 dari 7 elemen terpenuhi.",
+        "ai_missing": [
+          "Lokasi, tanggal, atau nomor dokumen yang terisi",
+          "Nama penanggung jawab/pelaksana dan verifikator safeguard",
+          "Tanda tangan dan tanggal persetujuan yang telah diisi"
+        ],
+        "label_note": "7/7 elemen ada (template JSA gaya operator migas): deskripsi tugas Penggalian, organisasi PT UGMBMS (lokasi, tanggal, nomor PPHA/PTW masih kosong); langkah 1-3; bahaya; safeguard/mitigasi; APD yang diperlukan; kolom pekerja penanggung jawab pelaksanaan dan verifikasi safeguard, Company/Contractor Rep, Person Managing Control of Work, pernyataan anggota tim; kolom tanda tangan (kosong tetapi tersedia). Halaman 5 hanya tabel kosong."
+      },
+      {
+        "file_name": "hse_plan_dev_006__hse-plan-8.pdf",
+        "category": "hse_plan",
+        "ai": 75,
+        "label": 50,
+        "diff": 25,
+        "ai_justification": "Sebagian besar elemen HSE Plan tercantum: identitas dan lingkup, organisasi serta tanggung jawab, program K3, APD/peralatan, tanggap darurat, dan pelaporan. HIRA disebutkan tetapi rincian/dokumen pendukung tidak terlihat; kebijakan K3L yang ditandatangani pimpinan juga tidak disertakan sebagai isi dokumen.",
+        "ai_missing": [
+          "Teks kebijakan K3L yang ditandatangani pimpinan",
+          "Dokumen atau rincian HIRADC/HIRA yang dirujuk"
+        ],
+        "label_note": "6/8. Ada lembar pengesahan dan data proyek fitting out kantor PEPC, struktur organisasi HSE beserta tugas dan tanggung jawab, program (induksi, toolbox, HSE talk, inspeksi, kegiatan K3L, simulasi), APD dan APK, bagian tanggap darurat, serta pelaporan kecelakaan dan near miss dengan form NCR. Kebijakan K3L dan HIRADC hanya dirujuk sebagai lampiran A dan C yang tidak ada di dokumen (PDF hanya 10 halaman), sehingga dihitung belum ada. Skor 50."
+      }
+    ],
+    "identifikasi_bahaya_risiko": [
+      {
+        "file_name": "hse_plan_dev_002__3e-rkk-rencana-keselamatan-kerja.pdf",
+        "category": "hse_plan",
+        "ai": 75,
+        "label": 50,
+        "diff": 25,
+        "ai_justification": "Bahaya diuraikan untuk banyak aktivitas dan disertai penilaian kemungkinan/keparahan serta tingkat risiko. Namun, risiko sisa tidak dicantumkan dan beberapa identifikasi masih berulang atau generik.",
+        "ai_missing": [
+          "Penilaian risiko sisa setelah pengendalian",
+          "Identifikasi bahaya yang lebih spesifik untuk beberapa aktivitas"
+        ],
+        "label_note": "Ada penilaian risiko terukur (kekerapan x keparahan, matriks E/H/M/L) di Tabel 1, tetapi bahaya sangat berulang ('Pekerja terkena alat-alat/benda tajam' hampir di semua baris) dan butir pekerjaan memuat item tidak relevan untuk gudang (cofferdam, pintu pengurasan, tebang pohon sawit, saluran). Tabel kedua lebih spesifik per pekerjaan (galian longsor, tersengat listrik, terjatuh dari ketinggian) tetapi tanpa tingkat risiko. Tidak ada risiko sisa. Banyak yang generik/berulang, jadi 50."
+      },
+      {
+        "file_name": "hse_plan_dev_006__hse-plan-8.pdf",
+        "category": "hse_plan",
+        "ai": 25,
+        "label": 0,
+        "diff": 25,
+        "ai_justification": "Dokumen hanya menyatakan bahwa potensi bahaya perlu diidentifikasi dan HIRA dibuat terpisah. Tidak terlihat identifikasi bahaya spesifik per langkah kerja maupun penilaian risiko terukur dan risiko sisa.",
+        "ai_missing": [
+          "Bahaya spesifik untuk langkah atau aktivitas pekerjaan",
+          "Matriks atau tingkat risiko kemungkinan x keparahan",
+          "Penilaian risiko sisa"
+        ],
+        "label_note": "Tidak ada satu pun bahaya pekerjaan yang diuraikan. Bagian 5.1 hanya menyatakan bahaya terbesar akan diidentifikasi (lihat lampiran C) dan HIRA didokumentasikan terpisah; lampiran tidak ada. Anchor 0 (tidak ada bukti identifikasi bahaya di dokumen)."
+      },
+      {
+        "file_name": "hse_plan_dev_007__hse-plan-k3-dyahpdf.pdf",
+        "category": "hse_plan",
+        "ai": 25,
+        "label": 0,
+        "diff": 25,
+        "ai_justification": "Dokumen hanya menyatakan bahwa potensi bahaya akan diidentifikasi dan rincian HIRADC dibuat terpisah. Tidak ditemukan bahaya spesifik per langkah kerja maupun penilaian tingkat risiko atau risiko sisa; ini paling sesuai dengan anchor identifikasi umum tanpa penilaian risiko.",
+        "ai_missing": [
+          "Daftar bahaya spesifik yang terkait dengan langkah atau aktivitas pekerjaan.",
+          "Penilaian risiko terukur, misalnya matriks kemungkinan dan keparahan atau tingkat risiko.",
+          "Penilaian risiko sisa."
+        ],
+        "label_note": "Tidak ada identifikasi bahaya atau penilaian risiko yang tertulis. Bagian 5.1 hanya menyatakan bahaya terbesar harus diidentifikasi dan dituangkan dalam HIRADC terpisah (lampiran C, tidak disertakan). Bahaya hanya tersirat dari daftar APK dan APD. Sesuai anchor 0. Bila pembaca menganggap daftar APK per lokasi sebagai indikasi bahaya umum, bisa dibaca 25, tetapi tidak ada daftar bahaya yang eksplisit."
+      },
+      {
+        "file_name": "hse_plan_dev_009__hse-plan-pt-amka-persero.pdf",
+        "category": "hse_plan",
+        "ai": 50,
+        "label": 25,
+        "diff": 25,
+        "ai_justification": "Dokumen menjelaskan proses dan persyaratan IBPR/JSA serta menyebut penilaian probabilitas dan konsekuensi. Namun, cuplikan tidak menunjukkan contoh identifikasi bahaya per langkah kerja, matriks atau nilai risiko, maupun risiko sisa; penilaian aktual tidak dapat diverifikasi.",
+        "ai_missing": [
+          "Identifikasi bahaya aktual yang spesifik untuk setiap langkah atau aktivitas",
+          "Matriks atau nilai/tingkat risiko untuk bahaya yang dinilai",
+          "Penilaian risiko sisa"
+        ],
+        "label_note": "Dokumen hanya menjelaskan metode IBPR (probabilitas dan konsekuensi, langkah kerja dasar) dan merujuk 'Daftar Risiko' tetapi register IBPR proyek tidak dilampirkan. Tidak ada bahaya per langkah/aktivitas dan tidak ada penilaian risiko, matriks, atau risiko sisa. Bahaya hanya muncul tersirat sebagai daftar umum dalam aturan dan daftar pelanggaran (ketinggian, dekat air, alat berat, scaffolding, galian, ruang terbatas, pengelasan, B3). Anchor 25: daftar bahaya umum tanpa kaitan dengan langkah kerja dan tanpa penilaian risiko."
+      },
+      {
+        "file_name": "hse_plan_dev_011__hse-plan-rencana-k3ll-pt-dian-bahari-sejati.pdf",
+        "category": "hse_plan",
+        "ai": 50,
+        "label": 25,
+        "diff": 25,
+        "ai_justification": "Dokumen menjelaskan proses identifikasi bahaya dan penilaian risiko, tetapi tidak menyajikan hasil penilaian spesifik untuk setiap langkah kerja dengan tingkat risiko terukur dan risiko sisa. Sesuai anchor, identifikasi masih berupa kerangka umum tanpa hasil penilaian risiko yang terlihat.",
+        "ai_missing": [
+          "Bahaya dan penilaian risiko spesifik untuk tiap langkah/aktivitas",
+          "Matriks atau nilai tingkat risiko kemungkinan x keparahan",
+          "Penilaian risiko sisa"
+        ],
+        "label_note": "Bab Analisis Bahaya hanya menjelaskan prosedur (partisipasi kru, risk levelling, hierarki pengendalian) tanpa satu pun daftar bahaya, penilaian risiko, atau matriks di badan dokumen (isi ada di Lampiran 10.x yang tidak tersedia). Hanya ada pernyataan umum bahwa setiap pekerjaan penuh bahaya dan daftar jenis pekerjaan ber-PTW. Skor 25."
+      },
+      {
+        "file_name": "hse_plan_dev_015__rencana-keselamatan-kerja-rkk-4.pdf",
+        "category": "hse_plan",
+        "ai": 50,
+        "label": 75,
+        "diff": -25,
+        "ai_justification": "Bahaya dan parameter likelihood serta severity dijelaskan, tetapi identifikasi yang terlihat tidak dirinci per langkah kerja dan tidak memuat hasil penilaian risiko terukur maupun risiko sisa.",
+        "ai_missing": [
+          "Identifikasi bahaya spesifik untuk setiap langkah atau aktivitas pekerjaan.",
+          "Hasil penilaian risiko aktual berupa nilai atau tingkat risiko.",
+          "Penilaian risiko sisa."
+        ],
+        "label_note": "Berdasarkan PDF (hal. 5-8): Tabel B.1 memuat 12 aktivitas (pengukuran, mobilisasi, bowplank, galian, geomembran, pengecoran, pembesian, bekisting, lapis pondasi, pipa, listrik) dengan bahaya per aktivitas, dampak, kekerapan x keparahan = tingkat risiko, dan skala prioritas. Sebagian besar spesifik (longsor galian, papan acuan pengecoran tidak kuat, tertimpa besi), namun beberapa generik ('Penggunaan peralatan kerja' untuk instalasi listrik tanpa sengatan listrik, bahaya ketinggian bekisting tidak disebut) dan tidak ada risiko sisa. Anchor 75. Catatan: teks ekstraksi tidak memuat tabel ini (halaman gambar), jadi pipeline berbasis teks hanya melihat narasi proses IBPR dan tiga contoh, yang setara sekitar 50."
+      }
+    ],
+    "pengendalian_risiko_apd": [
+      {
+        "file_name": "hse_plan_dev_007__hse-plan-k3-dyahpdf.pdf",
+        "category": "hse_plan",
+        "ai": 50,
+        "label": 75,
+        "diff": -25,
+        "ai_justification": "Terdapat pengendalian berupa daftar APD, APK, pemeriksaan alat, dan persyaratan izin kerja. Namun, pengendalian tersebut tidak dipetakan secara konsisten ke bahaya spesifik per aktivitas, sehingga belum menunjukkan penerapan hierarki pengendalian untuk tiap bahaya.",
+        "ai_missing": [
+          "Pemetaan pengendalian spesifik terhadap setiap bahaya dan langkah kerja.",
+          "Penerapan hierarki pengendalian yang ditunjukkan secara konsisten, termasuk pengendalian rekayasa dan administratif.",
+          "Penentuan APD spesifik berdasarkan bahaya pada tiap aktivitas."
+        ],
+        "label_note": "Pengendalian konkret dan berlapis walau tidak dipetakan per bahaya: matriks APD per kelompok pekerjaan (struktur, finishing, M/E; body harness, masker las, ear muff, sarung tangan las), matriks alat pengaman kerja per lokasi (railing, penutup lubang dan shaft, poly net, wing net, scaffolding akses, APAR), sertifikasi operator alat angkat, pengelolaan B3 (MSDS, rambu, spillage control), izin bekerja K3L, inspeksi dan pelatihan rigger/scaffolding/bekisting. Tidak ada kaitan eksplisit bahaya ke pengendalian, jadi 75, bukan 100."
+      },
+      {
+        "file_name": "hse_plan_dev_008__hse-plan-pekerjaan-pagar-pengaman-belakang-banua-patra-pertamina-ru-v-balikpapan.pdf",
+        "category": "hse_plan",
+        "ai": 50,
+        "label": 75,
+        "diff": -25,
+        "ai_justification": "Pengendalian tersedia, termasuk beberapa tindakan spesifik seperti pemeriksaan genset, gas test, dan APAR. Namun sebagian besar kontrol berupa imbauan umum; hierarki pengendalian tidak diterapkan secara konsisten dan APD tidak selalu dipasangkan secara spesifik dengan bahaya.",
+        "ai_missing": [
+          "Pengendalian teknis/rekayasa dan eliminasi atau substitusi yang ditetapkan per bahaya",
+          "Penerapan hierarki pengendalian yang konsisten",
+          "Penetapan APD spesifik yang konsisten untuk tiap bahaya"
+        ],
+        "label_note": "Kolom pencegahan memberi tindakan per bahaya: izin kerja disetujui HSSE RU V, JSA di toolbox meeting, fit to work/MCU, pemeriksaan alat oleh HSSE, gas test sebelum pengelasan, APAR di area cutting/las/genset, pengecekan kabel listrik dan optik bawah tanah sebelum menggali, jarak aman, didampingi safetyman, istirahat untuk kelelahan dan paparan panas, pemilahan limbah. APD dicantumkan per tahap (coverall, masker debu, sarung tangan las, safety shoes, helmet, kacamata las). Kekurangan: banyak kalimat 'yakinkan pekerja agar fokus/berhati-hati', dominan administratif, hampir tidak ada pengendalian rekayasa (barikade, grounding), dan APD pada tahap berbeda hampir sama. Anchor 75."
+      },
+      {
+        "file_name": "hse_plan_dev_009__hse-plan-pt-amka-persero.pdf",
+        "category": "hse_plan",
+        "ai": 50,
+        "label": 75,
+        "diff": -25,
+        "ai_justification": "Terdapat hierarki pengendalian, ketentuan APD untuk beberapa bahaya, dan kewajiban izin kerja. Namun, cuplikan tidak memperlihatkan pengendalian yang dipetakan secara konsisten ke setiap bahaya dan langkah pekerjaan; beberapa ketentuan masih berupa standar umum.",
+        "ai_missing": [
+          "Pengendalian spesifik yang dipetakan untuk setiap bahaya dalam tiap langkah kerja",
+          "Prosedur khusus seperti LOTO atau gas test bila relevan dengan aktivitas"
+        ],
+        "label_note": "Hierarki pengendalian dijabarkan (eliminasi, substitusi, engineering, administratif, APD) dan banyak kontrol spesifik: izin kerja wajib, full body harness di atas 1,8 m, life jacket dekat air, jarak aman alat berat, scaffolding berlabel/diinspeksi, flashback arrestor asetilen, penopang galian, pemantauan ruang terbatas, MSDS, batas kecepatan 15 km/jam, APD per bahaya (mata, kaki, tangan). Kekurangan: kontrol tidak dipetakan ke tiap bahaya aktivitas karena register IBPR tidak ada, dan sebagian APD masih generik ('APD lain akan disediakan bila dibutuhkan'). Anchor 75."
+      },
+      {
+        "file_name": "hse_plan_dev_014__rencana-k3-7.pdf",
+        "category": "hse_plan",
+        "ai": 75,
+        "label": 50,
+        "diff": 25,
+        "ai_justification": "Sebagian besar bahaya yang ditampilkan memiliki tindakan pengendalian yang cukup spesifik, termasuk administratif, pengamanan lokasi, dan APD. Namun hierarki pengendalian tidak diterapkan secara konsisten, APD kadang hanya disebut umum, dan persyaratan izin kerja khusus tidak dijelaskan.",
+        "ai_missing": [
+          "Penerapan hierarki pengendalian secara konsisten pada tiap bahaya",
+          "APD spesifik untuk seluruh bahaya yang relevan",
+          "Persyaratan izin kerja/prosedur khusus bila relevan"
+        ],
+        "label_note": "Ada pengendalian per bahaya pada tabel (pelampung, tali pengaman, rambu, pagar pengaman, lampu) namun APD sebagian besar generik ('APD lengkap'), beberapa bahaya (tertimbun, terperosok, tertimpa, tertabrak truck mixer) tanpa kontrol yang terbaca, dan izin kerja khusus hanya disebut sebagai daftar generik. Anchor 50."
+      },
+      {
+        "file_name": "hse_plan_dev_015__rencana-keselamatan-kerja-rkk-4.pdf",
+        "category": "hse_plan",
+        "ai": 50,
+        "label": 75,
+        "diff": -25,
+        "ai_justification": "Terdapat beberapa pengendalian yang spesifik dan hierarki pengendalian dijabarkan, tetapi pengendalian tidak dipetakan secara konsisten untuk setiap bahaya dan sebagian masih berfokus pada APD.",
+        "ai_missing": [
+          "Pengendalian spesifik dan dapat dilaksanakan untuk setiap bahaya atau langkah kerja.",
+          "Persyaratan izin kerja/prosedur khusus seperti PTW atau LOTO bila relevan."
+        ],
+        "label_note": "Berdasarkan PDF: kolom pengendalian Tabel B.1 per aktivitas, mencakup rekayasa/administratif (pagar pengaman, rambu, petugas pengatur lalu lintas, pelindung gigi/rantai mixer, tangga di samping galian) dan APD (helm, sepatu bot, sarung tangan, kacamata, masker, safety rope), serta hirarki pengendalian dijelaskan di hal. 9. Pengendalian spesifik pada galian, pengecoran, pembesian, bekisting, tetapi generik berulang ('Bekerja dengan prosedur yang benar', 'tenaga profesional') pada bowplank, geomembran, pipa, listrik; tidak ada PTW/LOTO untuk listrik. Anchor 75."
+      },
+      {
+        "file_name": "jsa_dev_001__027jsa-hydrotest-rev.pdf",
+        "category": "jsa",
+        "ai": 75,
+        "label": 100,
+        "diff": -25,
+        "ai_justification": "Sebagian besar pengendalian dapat dilaksanakan dan mencakup tindakan administratif, pengamanan area, serta APD spesifik. Pengendalian tidak konsisten untuk semua bahaya dan hierarki pengendalian tidak diterapkan secara jelas pada tiap bahaya.",
+        "ai_missing": [
+          "Penerapan hierarki pengendalian yang konsisten dan jelas untuk setiap bahaya",
+          "Pengendalian spesifik untuk beberapa bahaya yang belum teruraikan dengan memadai"
+        ],
+        "label_note": "Pengendalian spesifik per bahaya dan multi tingkat: gas test, fire blanket dan APAR, LOTO valve, palu tembaga non-spark, tools diikat di ketinggian, platform dengan handrail, training kerja ketinggian dan full body harness, 3 point contact, standby saat pengisian air dengan pressure gauge, barikade dan radius aman saat pressurize, earmuff saat venting, debriefing manual handling, material diturunkan dengan tali. Beberapa baris hanya 'pengawasan yang memadai' tetapi mayoritas spesifik. Anchor 100."
+      }
+    ],
+    "kepatuhan_regulasi_standar": [
+      {
+        "file_name": "jsa_dev_008__jsa-034-pemasangan-scaffolding-9.pdf",
+        "category": "jsa",
+        "ai": 0,
+        "label": 50,
+        "diff": -50,
+        "ai_justification": "Tidak ditemukan rujukan regulasi atau standar spesifik maupun persyaratan kompetensi atau sertifikasi personel/peralatan.",
+        "ai_missing": [
+          "Rujukan regulasi atau standar K3 yang spesifik",
+          "Persyaratan kompetensi atau sertifikasi personel/peralatan"
+        ],
+        "label_note": "Tidak ada rujukan regulasi atau standar. Hanya persyaratan ijin bekerja di ketinggian dan inspeksi serta tagging (KIP) body harness; tidak ada persyaratan kompetensi personel spesifik. Dinilai 50 (persyaratan administratif umum tanpa rujukan spesifik)."
+      },
+      {
+        "file_name": "jsa_dev_023__jsa-land-clearing-area.pdf",
+        "category": "jsa",
+        "ai": 0,
+        "label": 50,
+        "diff": -50,
+        "ai_justification": "Tidak ditemukan rujukan regulasi atau standar yang spesifik maupun persyaratan kompetensi atau sertifikasi personel dan peralatan.",
+        "ai_missing": [
+          "Rujukan regulasi atau standar yang relevan",
+          "Persyaratan kompetensi atau sertifikasi personel/peralatan"
+        ],
+        "label_note": "Tidak ada rujukan regulasi atau standar bernomor. Hanya rujukan umum ke 'aturan pekerjaan di area onshore COPI', PTW/PJSM, dan 'sesuai KIUR'; tidak ada persyaratan kompetensi/sertifikasi personel atau alat yang spesifik."
+      },
+      {
+        "file_name": "hse_plan_dev_002__3e-rkk-rencana-keselamatan-kerja.pdf",
+        "category": "hse_plan",
+        "ai": 100,
+        "label": 75,
+        "diff": 25,
+        "ai_justification": "Dokumen merujuk regulasi secara spesifik, termasuk PP No. 50 Tahun 2012, dan mensyaratkan tenaga kerja bersertifikat serta operator memiliki Surat Izin Operasi.",
+        "ai_missing": [],
+        "label_note": "Rujukan regulasi spesifik dan relevan (UU 2/2017, UU 13/2003, PP 50/2012, Permenaker PER.05/MEN/1996, Permen PU 05/PRT/M/2014). Kompetensi hanya sebagian spesifik (SIO operator alat berat, SIM driver, 'tenaga kerja kompeten bersertifikat'); bagian Kompetensi (C.2) kosong dan tidak ada persyaratan Ahli K3. Karena ragu antara 75 dan 100, dipilih 75."
+      },
+      {
+        "file_name": "hse_plan_dev_005__draft-hsse-plan-rev-2-2019-rahma-mandiri.pdf",
+        "category": "hse_plan",
+        "ai": 75,
+        "label": 50,
+        "diff": 25,
+        "ai_justification": "Ada rujukan spesifik pada ISO 45001:2018 dalam daftar pelatihan dan kompetensi Ahli K3 Umum/Operator HSE Migas. Namun, tidak terlihat daftar regulasi yang menjadi acuan kepatuhan atau persyaratan sertifikasi yang ditetapkan secara spesifik untuk pekerjaan/peralatan.",
+        "ai_missing": [
+          "Rujukan kepatuhan yang jelas pada regulasi/standar seperti UU 1/1970, PP 50/2012, atau standar klien",
+          "Persyaratan sertifikasi/kompetensi personel dan peralatan yang ditetapkan secara spesifik"
+        ],
+        "label_note": "Tidak ada rujukan regulasi bernomor. Hanya kompetensi petugas HSSE (Ahli K3 Umum, sertifikasi Pusdiklat Migas) dan sebutan ISO 45001 sebagai judul pelatihan; kompetensi pekerja lain generik; tidak ada SIO/riksa uji alat (50)."
+      },
+      {
+        "file_name": "hse_plan_dev_008__hse-plan-pekerjaan-pagar-pengaman-belakang-banua-patra-pertamina-ru-v-balikpapan.pdf",
+        "category": "hse_plan",
+        "ai": 75,
+        "label": 50,
+        "diff": 25,
+        "ai_justification": "Persyaratan kompetensi disebut spesifik melalui pelatihan/sertifikat AK3 Umum. Namun, rujukan regulasi atau standar K3 dengan nomor/nama spesifik tidak ditemukan.",
+        "ai_missing": [
+          "Rujukan spesifik seperti UU 1/1970, PP 50/2012, Permenaker, ISO 45001, atau standar klien",
+          "Persyaratan sertifikasi/riksa uji peralatan secara spesifik"
+        ],
+        "label_note": "Tidak ada rujukan regulasi bernomor atau bernama (UU, PP, Permenaker) selain pernyataan umum 'mematuhi segala peraturan dan perundangan' dan acuan umum 'peraturan perundangan Tata Cara Pengemasan Limbah B3'. Ada acuan ke standar klien (standar PT Pertamina RU V, SIKA, MCU/DCU, form KK2 ke Depnaker 2x24 jam) dan sertifikat Ahli K3 Umum petugas HSE di CV, tetapi tidak sebagai persyaratan kompetensi/regulasi yang eksplisit; tabel kompetensi pekerja kosong. Anchor 50 (batas dengan 75, dipilih yang lebih rendah)."
+      },
+      {
+        "file_name": "hse_plan_dev_010__hse-plan-pt-bgm.pdf",
+        "category": "hse_plan",
+        "ai": 100,
+        "label": 75,
+        "diff": 25,
+        "ai_justification": "Dokumen menyebut standar secara spesifik dan mensyaratkan sertifikat kompetensi yang masih berlaku bagi personel terkait. Persyaratan kelayakan peralatan juga dinyatakan, meskipun jenis sertifikat peralatan tidak dirinci.",
+        "ai_missing": [
+          "Jenis sertifikasi atau riksa uji peralatan tertentu tidak disebut secara spesifik."
+        ],
+        "label_note": "Standar disebut spesifik (OHSAS 18001:2007, AS/NZS 4360:2004, ANSI/ISEA Z89.1, ASTM F2413, EN ISO 20345, EN 166). Tidak ada UU 1/1970, PP 50/2012, atau Permenaker. Persyaratan kompetensi dan sertifikasi bersifat umum ('sertifikat kompetensi yang masih berlaku', SIM sesuai unit, defensive driving), dan Lampiran 4 kosong. Maka satu sisi spesifik dan sisi lain umum: 75."
+      }
+    ],
+    "tanggap_darurat": [
+      {
+        "file_name": "hse_plan_dev_011__hse-plan-rencana-k3ll-pt-dian-bahari-sejati.pdf",
+        "category": "hse_plan",
+        "ai": 75,
+        "label": 50,
+        "diff": 25,
+        "ai_justification": "Prosedur mencakup skenario darurat yang relevan bagi kapal, latihan terjadwal, peninjauan setelah latihan, serta rujukan kontak dan rumah sakit. Namun, rincian sarana dan pengaturan di lokasi seperti titik kumpul, jalur evakuasi, APAR, dan P3K tidak dijelaskan secara memadai.",
+        "ai_missing": [
+          "Jalur evakuasi dan titik kumpul yang ditentukan",
+          "Rincian ketersediaan atau penempatan APAR dan P3K untuk tanggap darurat"
+        ],
+        "label_note": "Ada daftar skenario yang relevan dengan operasi kapal (kebakaran, meninggalkan kapal, orang jatuh ke laut, evakuasi medis, SAR, pencemaran), jadwal latihan yang disetujui DPA/CSO dengan review Nakhoda, peran HSE Officer untuk organisasi darurat dan tim pemadam, serta peralatan medis dan rumah sakit rujukan. Namun langkah prosedur, nomor kontak, evakuasi/titik kumpul tidak diuraikan (hanya rujukan lampiran). Ragu antara 50 dan 75, dipilih 50."
+      },
+      {
+        "file_name": "hse_plan_dev_019__rencana-keselematan-kerja-rkk.pdf",
+        "category": "hse_plan",
+        "ai": 50,
+        "label": 75,
+        "diff": -25,
+        "ai_justification": "Terdapat prosedur penanganan kecelakaan dan kebakaran, P3K, APAR, serta penyebutan fungsi kedaruratan. Namun, sarana dan pengaturan penting lainnya belum tampak, sehingga belum memenuhi anchor prosedur dengan sebagian besar sarana kesiapsiagaan.",
+        "ai_missing": [
+          "Kontak darurat",
+          "Jalur evakuasi dan titik kumpul",
+          "Latihan atau drill tanggap darurat",
+          "Skenario darurat spesifik pekerjaan dan peran tim yang terperinci"
+        ],
+        "label_note": "Ada flow chart safety plan (kecelakaan ringan/berat/meninggal), langkah penanganan kecelakaan dan kebakaran, tabel penanganan P3K per jenis cedera (perdarahan, keracunan, luka bakar, gigitan ular, sengatan lebah, panas), unit P3K/Emergency/Kebakaran di bagan organisasi, isi kotak P3K, APAR, life jacket, alat komunikasi. Tidak ada kontak darurat bernomor (hanya contoh rambu 119), jalur evakuasi/titik kumpul, atau drill; skenario cukup generik. Anchor 75."
+      },
+      {
+        "file_name": "hse_plan_dev_022__rk3k-57.pdf",
+        "category": "hse_plan",
+        "ai": 50,
+        "label": 75,
+        "diff": -25,
+        "ai_justification": "Ada penanggung jawab kedaruratan, tugas koordinasi, rencana tanggap darurat, diagram alir bahaya kebakaran, serta program pelatihan tanggap darurat dan P3K. Namun, sarana dan instruksi operasional darurat yang terlihat belum mencakup sebagian besar rincian yang diharapkan.",
+        "ai_missing": [
+          "Kontak darurat",
+          "Jalur evakuasi dan titik kumpul",
+          "APAR atau sarana pemadam yang disebut secara spesifik",
+          "Skenario dan instruksi rescue yang spesifik terhadap pekerjaan"
+        ],
+        "label_note": "Ada tim Emergency/Kedaruratan, P3K, dan Kebakaran dengan tugas dan tanggung jawab, rasio kotak P3K 1 per 25 pekerja, jadwal pelatihan Tanggap Darurat, serta dua diagram alir keadaan darurat (kebakaran dan kecelakaan) pada hal. 10 yang berupa gambar dan tidak ada di teks ekstraksi (alarm, pemadaman dengan APAR, rumah sakit/klinik, pelaporan formulir). Kekurangan: skenario generik (belum spesifik jalan/aspal/lalu lintas), kontak darurat dan nama RS masih titik-titik kosong, jalur evakuasi/titik kumpul tidak ada. Anchor 75. Catatan: tanpa diagram hal. 10 hanya bagian peran dan sarana yang terbaca di teks."
+      },
+      {
+        "file_name": "jsa_dev_014__jsa-fabrikasi-support.pdf",
+        "category": "jsa",
+        "ai": 50,
+        "label": 25,
+        "diff": 25,
+        "ai_justification": "Ada beberapa instruksi terkait kejadian tertentu, seperti penyediaan APAR untuk pengelasan dan penanganan iritasi mata. Namun, tidak ada prosedur tanggap darurat, peran, kontak, jalur evakuasi, titik kumpul, atau latihan.",
+        "ai_missing": [
+          "Prosedur dan peran tanggap darurat",
+          "Kontak darurat, jalur evakuasi, dan titik kumpul",
+          "Rencana penyelamatan atau drill",
+          "Instruksi darurat khusus untuk risiko tabung gas dan kebakaran"
+        ],
+        "label_note": "Hanya APAR dan karung goni saat pengelasan/pengecatan, serta instruksi pertolongan pertama mata perih dan menghirup udara segar. Tidak ada kontak darurat, titik kumpul, P3K, atau prosedur darurat. Anchor 25."
+      },
+      {
+        "file_name": "jsa_dev_021__jsa-install-pipe-rack.pdf",
+        "category": "jsa",
+        "ai": 50,
+        "label": 25,
+        "diff": 25,
+        "ai_justification": "Ada sarana pencegahan kebakaran seperti APAR, fire hose, dan fire blanket, tetapi tidak ditemukan prosedur tanggap darurat atau pengaturan peran dan evakuasi.",
+        "ai_missing": [
+          "Prosedur tanggap darurat dan skenario darurat spesifik pekerjaan",
+          "Kontak darurat, jalur evakuasi, dan titik kumpul",
+          "Tim/peran penanggung jawab darurat dan latihan (drill)",
+          "Instruksi rescue plan atau respons darurat lain yang relevan"
+        ],
+        "label_note": "Hanya perlengkapan pemadam untuk kerja panas (fire blanket, fire hose terhubung hydrant, APAR berfungsi) dan area radiografi dikosongkan. Tidak ada kontak darurat, titik kumpul, rescue plan, atau prosedur darurat. Anchor 25."
+      },
+      {
+        "file_name": "jsa_dev_022__jsa-install-shelter.pdf",
+        "category": "jsa",
+        "ai": 50,
+        "label": 25,
+        "diff": 25,
+        "ai_justification": "Ada penyebutan sarana pertolongan pertama dan APAR, tetapi prosedur tanggap darurat, kontak darurat, jalur atau titik kumpul, peran tim, dan instruksi rescue terkait pekerjaan tidak ditemukan.",
+        "ai_missing": [
+          "Prosedur tanggap darurat dan skenario sesuai pekerjaan",
+          "Kontak darurat, jalur evakuasi, dan titik kumpul",
+          "Peran atau penanggung jawab tanggap darurat serta rencana rescue atau drill"
+        ],
+        "label_note": "Hanya disinggung sekilas: 'Standby Peralatan First Aid di area kerja', 'Sediakan First Aid Kit dan paramedic', dan kotak FIRE EXTINGUISHER dicentang. Tidak ada rescue plan kerja ketinggian, kontak darurat, atau titik kumpul. Anchor 25."
+      }
+    ]
+  }
+}

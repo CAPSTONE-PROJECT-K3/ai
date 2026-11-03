@@ -1,0 +1,54 @@
+{
+  "file_name": "jsa_dev_007__jsa-011-pemasangan-sirtu.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 50,
+    "tanggap_darurat": 25
+  },
+  "elements_found": [
+    "identitas pekerjaan",
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "penanggung jawab/pelaksana",
+    "tanda tangan/persetujuan"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "HSE/JSA/016/XIII/2019"},
+      {"page": 1, "quote": "AlatPelindungDiri yangdiperlukan: Helm Safety Rompi Sepatu Safety Sarung Tangan"},
+      {"page": 7, "quote": "Persetujuan JSA oleh Konsultan Supervisi"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 3, "quote": "Dumptruckterperosokatauterjatuh"},
+      {"page": 4, "quote": "Pekerja tertabrakbucketexcavatorketki a swing"},
+      {"page": 3, "quote": "Orang terkena manuver alat berat"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 3, "quote": "Area kerja dibatasi safety line ketki a alatberatbekerja"},
+      {"page": 4, "quote": "Semua pekerja menjada posisi aman danjauhdariradiusswingexcavator"},
+      {"page": 2, "quote": "Lakukan pemeriksaan alat sebelum"},
+      {"page": 1, "quote": "IKPengoperasianDumpTruck"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 3, "quote": "sopir dump truck adalah orang yang kompeten dan mempunyai dokumen pendukung"},
+      {"page": 1, "quote": "IKPengoperasianExcavator"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/7 elemen ada: JSA No, tanggal, lokasi STA, proyek, deskripsi tugas; langkah 1-4 dengan sub-langkah; kolom bahaya; safeguard/mitigasi; daftar APD; kolom pekerja yang bertanggung jawab melaksanakan dan memverifikasi safeguard; blok tanda tangan penyusun, pemeriksa (PSMK3L), persetujuan konsultan, dan diketahui HKJT (kosong tetapi tersedia).",
+    "identifikasi_bahaya_risiko": "Bahaya per langkah cukup spesifik (dump truck terperosok, pekerja tertabrak dump truck, manuver alat berat, bucket excavator swing, terkena cangkul/sekop) ditambah daftar potensi bahaya umum. Tidak ada penilaian tingkat risiko, tidak ada risiko sisa, kolom 'langkah kritis' tidak terisi. Anchor 50.",
+    "pengendalian_risiko_apd": "Pengendalian spesifik per langkah (pre-trip inspection, safety line, pemanduan manuver dump truck, jarak aman radius swing excavator, lahan stabil) dengan penanggung jawab pelaksana dan verifikator. Daftar permit/prosedur (IK) disebut. APD hanya daftar umum dan 'APD yang sesuai dengan pekerjaan' generik, sehingga anchor 75.",
+    "kepatuhan_regulasi_standar": "Tidak ada regulasi atau standar nasional. Hanya prosedur internal (IK Penggunaan Alat Kerja, IK Pengoperasian Dump Truck/Excavator) dan pernyataan umum 'orang yang kompeten dan mempunyai dokumen pendukung yang masih berlaku' tanpa sertifikasi spesifik (SIO). Anchor 50.",
+    "tanggap_darurat": "Hanya ada field kontak darurat (Company Rep HKI HSE Reps, nomor telepon; field Emergency Responder kosong). Tidak ada prosedur, titik kumpul, APAR, atau skenario. Anchor 25."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "JSA penghamparan sirtu berformat lengkap dengan kolom penanggung jawab dan tanda tangan bertingkat. Bahaya dan kontrol cukup spesifik tetapi tanpa penilaian risiko, tanpa rujukan regulasi, dan tanggap darurat minim. Teks ekstraksi memiliki spasi hilang dan pecahan huruf tetapi terbaca."
+}

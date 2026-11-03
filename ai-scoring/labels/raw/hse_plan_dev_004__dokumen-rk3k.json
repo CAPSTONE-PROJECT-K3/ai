@@ -1,0 +1,69 @@
+{
+  "file_name": "hse_plan_dev_004__dokumen-rk3k.pdf",
+  "category": "hse_plan",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 50,
+    "kepatuhan_regulasi_standar": 100,
+    "tanggap_darurat": 75
+  },
+  "elements_found": [
+    "identitas proyek/kontraktor dan ruang lingkup",
+    "kebijakan K3/HSE yang ditandatangani pimpinan",
+    "organisasi K3 beserta tugas dan tanggung jawab",
+    "identifikasi bahaya dan penilaian risiko (HIRADC/IBPR/HIRA)",
+    "program K3 (induction, toolbox meeting, inspeksi, pelatihan)",
+    "APD dan peralatan keselamatan",
+    "prosedur tanggap darurat",
+    "pelaporan/investigasi insiden atau pemantauan kinerja K3 (KPI)"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 4, "quote": "PAKTA KOMITMEN KESELAMATAN KONSTRUKSI"},
+      {"page": 3, "quote": "H. FREDI KUNJAN RIMBA"},
+      {"page": 7, "quote": "Tugas, Tanggung Jawab dan Wewenang Tenaga Keselamatan Konstruksi"},
+      {"page": 26, "quote": "B.1.Identifikasi bahaya, Penilaian risiko, Pengendalian dan Peluang"},
+      {"page": 24, "quote": "Tabel Jadwal Inspeksi dan Audit"},
+      {"page": 20, "quote": "9. Alat Pelindung Diri"},
+      {"page": 22, "quote": "D.2. Kesiapan dan Tanggapan Terhadap Kondisi Darurat"},
+      {"page": 23, "quote": "3. Penyelidikan Kejadian Kondisi Darurat"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 26, "quote": "Pekerjaan Struktur | - Jatuh"},
+      {"page": 26, "quote": "Pekerjaan Tanah | - Jatuh - Longsor"},
+      {"page": 26, "quote": "KEMUNGKINAN (F) | KEPARAHAN (A)"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 21, "quote": "Gunakan - perancah / scafolding yang kokoh"},
+      {"page": 26, "quote": "Pembuatan Pagar Pembatas Kerja"},
+      {"page": 26, "quote": "Safaty Talk setiap hari sebelum kerja"},
+      {"page": 20, "quote": "Alat pelindung diri (APD) diberikan kepada pekerja sesuai dengan jenis pekerjaan."}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 5, "quote": "Peraturan Pemerintah Nomor 50 tahun 2012 tentang Penerapan SMK3;"},
+      {"page": 6, "quote": "Pesawat Angkat dan Angkut"},
+      {"page": 6, "quote": "Kualifikasi Juru Las"},
+      {"page": 20, "quote": "Setiap Operator alat angkat harus memiliki SIO (Surat Izin Operasi) atau bersertifikat yang di keluarkan oleh Badan yang berwenang."},
+      {"page": 4, "quote": "Menggunakan tenaga kerja kompeten bersertifikat;"}
+    ],
+    "tanggap_darurat": [
+      {"page": 22, "quote": "Penyediaan tim tanggap darurat yang memadai, kompeten, dengan pembagian peran dan tanggung jawab yang jelas"},
+      {"page": 22, "quote": "Penyediaan ruang pusat kendali darurat yang dilengkapi dengan peta, papan tulis, jam, daftar nama dan nomor kontak anggota tim"},
+      {"page": 22, "quote": "Penyediaan petugas P3K yang kompeten;"},
+      {"page": 8, "quote": "Mengkoordinir pelaksanaan penanganan kondisi darurat, evakuasi dan evaluasi kondisi darurat secara keseluruhan."}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "8/8 elemen ada: identitas CV. Mentari dan paket Plaza Jokowi beserta lingkup pekerjaan (B.2), pernyataan pimpinan dan Pakta Komitmen yang ditandatangani Direktur Utama, uraian tugas Penanggung Jawab K3/Emergency/P3K/Kebakaran, tabel IBPR (B.1), program dan jadwal inspeksi/audit/komunikasi (sebagian bertanda NP = belum dalam program, tetapi elemennya ada), ketentuan APD, D.2 kesiapan darurat, serta penyelidikan insiden dan pemantauan kinerja (E.1).",
+    "identifikasi_bahaya_risiko": "Tabel IBPR hanya memuat dua pekerjaan (Pekerjaan Struktur: Jatuh; Pekerjaan Tanah: Jatuh dan Longsor), padahal lingkup proyek mencakup hardscape, kolam air mancur, plaza, softscape, dan instalasi listrik. Bahaya sangat generik dan tidak ada bahaya utama lain (tertimpa material, listrik, alat berat). Ada kolom kemungkinan, keparahan, nilai, tingkat risiko, dan penilaian sisa risiko, tetapi kolom sisa risiko kosong ('-'). Bahaya 'banyak yang generik' sehingga 50, bukan 75.",
+    "pengendalian_risiko_apd": "Pengendalian hampir identik untuk Jatuh dan Longsor (scaffolding yang kokoh untuk longsor tidak relevan), berisi kalimat generik ('Gunakan peralatan safety diantaranya sepatu helm masker...', 'Ikuti instruksi kerja', pelatihan, prosedur COVID-19). Hierarki dibuat sebagai kerangka (eliminasi/substitusi/rekayasa diisi '-'), hanya administratif dan daftar APD generik. Tidak ada harness, PTW, atau pengendalian spesifik longsor. Sesuai anchor 50.",
+    "kepatuhan_regulasi_standar": "Daftar rujukan lengkap dan bernomor (PP 50/2012, UU 1/1970, UU 18/1999, Permen PU 09/PRT/M/2008, SNI, banyak Permenaker termasuk pesawat angkat, juru las, APAR, operator keran angkat, serta OHSAS 18001). Persyaratan kompetensi spesifik: operator alat angkat wajib SIO, tenaga kerja bersertifikat, Ahli K3, kualifikasi juru las. Beberapa rujukan sudah usang tetapi tetap spesifik dan relevan, jadi 100.",
+    "tanggap_darurat": "Ada rencana tanggap darurat (tim dengan peran jelas, sarana dan prasarana, ruang pusat kendali dengan daftar kontak, akses bantuan luar, P3K dengan petugas dan peralatan, pelatihan dan simulasi berkala, pemulihan, penyelidikan) serta tugas tim Emergency, P3K, dan Kebakaran. Isinya adaptasi template SMKK yang umum: tidak ada nomor kontak nyata, jalur evakuasi dan titik kumpul, atau skenario darurat khusus pekerjaan. Sesuai anchor 75."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "RK3K berstruktur SMKK lengkap dengan daftar regulasi dan kompetensi yang kuat serta rencana darurat yang cukup rinci, tetapi tabel IBPR dan pengendaliannya sangat tipis dan generik (dua pekerjaan, bahaya umum). Beberapa halaman (lampiran, SOP kompetensi karyawan) tidak terekstrak, dan tabel IBPR agak berantakan akibat ekstraksi."
+}

@@ -1,0 +1,104 @@
+{
+  "file_name": "jsa_dev_030__jsa-pemasangan-instalasi-ipal-.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 50,
+    "tanggap_darurat": 25
+  },
+  "elements_found": [
+    "identitas pekerjaan",
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "penanggung jawab atau pelaksana pekerjaan",
+    "tanda tangan/persetujuan"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {
+        "page": 1,
+        "quote": "Pemasangan Instalasi Mesin IPAL Offtake Dumai"
+      },
+      {
+        "page": 1,
+        "quote": "NOMOR KONTRAK/ : 010300 .S/OP .01 .01/ROM -SOR1/2021"
+      },
+      {
+        "page": 1,
+        "quote": "PENANGGUNG : Imron"
+      },
+      {
+        "page": 1,
+        "quote": "DISIAPKANOLEH/ | DISETUJUIOLEH/"
+      },
+      {
+        "page": 2,
+        "quote": "c Menggunakansarungtangansaatpekerjaan ."
+      }
+    ],
+    "identifikasi_bahaya_risiko": [
+      {
+        "page": 4,
+        "quote": "CideraTubuh(NM Luka , Ringan Sedang) , PaparanSinar - Matahari Pingsan kelelahan - ,"
+      },
+      {
+        "page": 4,
+        "quote": "CideraTangan(NM FA , , LukaRingan) Tergores terluka - , Terjepit - TersengatArus - Listrik"
+      },
+      {
+        "page": 5,
+        "quote": "ShortSircuit -"
+      }
+    ],
+    "pengendalian_risiko_apd": [
+      {
+        "page": 4,
+        "quote": "d Pastki anMCBdalamkeadaanoffdanberitandaLOTOdan . Berisafetyline"
+      },
+      {
+        "page": 2,
+        "quote": "Pastki analatangkutyangdigunakantelahterinspeksidengan . baik memilikiriksaujialat ,"
+      },
+      {
+        "page": 2,
+        "quote": "c Menggunakansarungtangansaatpekerjaan ."
+      }
+    ],
+    "kepatuhan_regulasi_standar": [
+      {
+        "page": 3,
+        "quote": "PatuhiperaturanProtokolKesehatansesuaiPO/IKPGN"
+      },
+      {
+        "page": 2,
+        "quote": "memilikiriksaujialat"
+      },
+      {
+        "page": 3,
+        "quote": "Pastki anpemasangankabeldilakukanolehyang . berkompeten"
+      }
+    ],
+    "tanggap_darurat": [
+      {
+        "page": 4,
+        "quote": "SediakanAPARdanP3Kjikaterjadishortcircuityangdapat . mengakibatkankebakaran"
+      }
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/7 elemen: nama pekerjaan, perusahaan, lokasi Dumai, nomor kontrak dan tanggal kontrak (kolom nomor JSA/tanggal JSA kosong); 8 langkah kerja; bahaya potensial; tindakan pencegahan; APD tersebar di tindakan pencegahan (sarung tangan, safety shoes, sarung tangan listrik, coverall); Person in Charge Imron dan kolom 'Pelaksanaan oleh'; blok Disiapkan oleh/Disetujui oleh dengan kolom tanda tangan (kosong, dihitung ada).",
+    "identifikasi_bahaya_risiko": "Bahaya spesifik per langkah (kendaraan menabrak/tergelincir, cedera tangan/otot/kaki, tersengat listrik, short circuit, paparan matahari, Covid-19) dan ada klasifikasi akibat (NM/FA/Luka Ringan/Luka Sedang). Namun tidak ada penilaian tingkat risiko (kemungkinan x keparahan) maupun risiko sisa, banyak butir berulang (cedera otot, kaki, tangan di setiap langkah), dan bahaya penggalian (longsor, utilitas bawah tanah) tidak teridentifikasi. Anchor 50.",
+    "pengendalian_risiko_apd": "Pengendalian spesifik untuk sebagian besar bahaya dan berlapis: alat angkut terinspeksi dan beriksa uji, kapasitas hydraulic jack sesuai berat, MCB off dengan LOTO + safety line, kabel terisolasi dan dipasang oleh yang berkompeten, fit to work, air mineral, APD per bahaya (safety shoes, sarung tangan listrik, coverall lengan panjang). Beberapa kontrol tetap generik (ergonomi, 'sesuai prosedur'), tidak ada izin kerja penggalian. Anchor 75.",
+    "kepatuhan_regulasi_standar": "Tidak ada rujukan regulasi nasional/standar spesifik. Hanya rujukan prosedur klien/internal (PO/IK PGN, PO Instalasi IPAL dan Commissioning), persyaratan 'riksa uji alat' dan personel 'berkompeten' tanpa nomor/nama sertifikasi. Anchor 50.",
+    "tanggap_darurat": "Hanya APAR dan P3K di kendaraan, APAR dan P3K jika terjadi short circuit, dan P3K pada housekeeping. Tidak ada prosedur darurat, kontak darurat, titik kumpul, atau rescue plan. Anchor 25."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "JSA formulir PGN yang lengkap (7/7) dengan bahaya spesifik per langkah dan pengendalian cukup baik termasuk LOTO, tetapi tanpa penilaian tingkat risiko, tanpa rujukan regulasi spesifik, dan tanggap darurat minim. Teks ekstraksi kehilangan spasi dan huruf 'ti/fi' ('Pastki an') tetapi isi dapat dipahami."
+}

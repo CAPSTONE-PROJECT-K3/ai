@@ -1,0 +1,61 @@
+{
+  "file_name": "jsa_dev_022__jsa-install-shelter.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 75,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 75,
+    "tanggap_darurat": 25
+  },
+  "elements_found": [
+    "identitas pekerjaan (nama pekerjaan, lokasi, tanggal atau nomor dokumen)",
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "penanggung jawab atau pelaksana pekerjaan",
+    "tanda tangan/persetujuan (disusun, diperiksa, disetujui)"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "No. JSA : PEPAS5-TJN-JSA-HSE-01-009"},
+      {"page": 3, "quote": "MOBILISASIDANDEMOBILISASI Mengedaraikendaraan"},
+      {"page": 1, "quote": "RESPONSIBLEPERSONAL (PENANGGUNGJAWAB)"},
+      {"page": 12, "quote": "WORK PERMIT REQUIRED"},
+      {"page": 24, "quote": "ATASAN PENGAWAS PEKERJAAN"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 7, "quote": "Materialterjatuhdarilevelyangberbeda"},
+      {"page": 6, "quote": "Bagiankendaraan/alatberatoverhead menge naipekerja"},
+      {"page": 18, "quote": "PemasanganRodBracing | ScaffoldingRoboh Terjatuhdaripekerjaandiketinggian"},
+      {"page": 1, "quote": "RISKLEVEL (TINGKATRISIKO)"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 14, "quote": "Barikade area pengangkatan dan sterilisasi radius swing area"},
+      {"page": 14, "quote": "Ikuti Prosedur dan Lifitng Plan yang telah disetujui"},
+      {"page": 17, "quote": "Menggunakan APD Lengkap (safety helmet, safety"},
+      {"page": 15, "quote": "Penggunaan Tag Line untuk membantu mengarahkan"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 13, "quote": "PastikanadaSKPPmasihberlaku"},
+      {"page": 12, "quote": "Pastikanriggerberkompetendanmemilikisertifki atyang sesuai"},
+      {"page": 6, "quote": "Terdapat SKKP"}
+    ],
+    "tanggap_darurat": [
+      {"page": 7, "quote": "Sediakan First Aid Kit dan paramedic"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/7 elemen ada. Nomor JSA, tanggal, pekerjaan, lokasi; langkah kerja; bahaya, tingkat risiko, dan prosedur aman per langkah; daftar APD bercentang; kolom penanggung jawab; blok tanda tangan pelaksana/pengawas/atasan pengawas (tersedia, isi tidak terlihat tetapi tetap dihitung ada).",
+    "identifikasi_bahaya_risiko": "Bahaya spesifik untuk sebagian besar langkah (kerja di atas ketinggian, lifting dengan TMC, scaffolding roboh, tertimpa material, cuaca buruk) dan ada tingkat risiko Sedang/Tinggi per bahaya. Risiko sisa tidak ada, dan beberapa bahaya ergonomi/sisi tajam berulang di banyak langkah. Anchor 75.",
+    "pengendalian_risiko_apd": "Hampir semua bahaya punya pengendalian: barikade radius swing, lifting plan, tag line, stopper/ganjalan, sparks arrester, gas detector, operator/rigger kompeten, ditambah APD spesifik (helmet, glasses, coverall, gloves, full body harness) dan kotak Work Permit. Tetapi banyak butir generik ('Lakukan pengawasan', 'APD lengkap'), LOTO tidak dicentang, dan PTW tidak dijabarkan. Anchor 75.",
+    "kepatuhan_regulasi_standar": "Tidak ada rujukan regulasi/standar bernomor atau bernama. Namun ada persyaratan kompetensi/sertifikasi cukup spesifik: SKPP/SKKP berlaku, SIM sesuai jenis kendaraan, rigger dan operator bersertifikat, SWL sesuai beban. Salah satu sisi spesifik, sisi lain tidak ada. Anchor 75.",
+    "tanggap_darurat": "Hanya disinggung sekilas: 'Standby Peralatan First Aid di area kerja', 'Sediakan First Aid Kit dan paramedic', dan kotak FIRE EXTINGUISHER dicentang. Tidak ada rescue plan kerja ketinggian, kontak darurat, atau titik kumpul. Anchor 25."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "JSA tabel lima kolom yang lengkap dan cukup spesifik untuk pemasangan shelter dengan crane TMC dan scaffolding. Teks kolom prosedur banyak huruf tercampur akibat ekstraksi tetapi maknanya masih terbaca; tanggap darurat dan rujukan regulasi lemah."
+}

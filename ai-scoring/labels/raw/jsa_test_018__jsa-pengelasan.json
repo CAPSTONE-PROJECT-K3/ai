@@ -1,0 +1,59 @@
+{
+  "file_name": "jsa_test_018__jsa-pengelasan.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 75,
+    "identifikasi_bahaya_risiko": 75,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 50,
+    "tanggap_darurat": 50
+  },
+  "elements_found": [
+    "identitas pekerjaan",
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "tanda tangan/persetujuan"
+  ],
+  "elements_missing": [
+    "penanggung jawab atau pelaksana pekerjaan"
+  ],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "Lokasi | WorkshopJA | Aktifitas | PengelasanRuangTerbuka"},
+      {"page": 1, "quote": "Dibuat | UntungHermawan | Diperiksa | Sign"},
+      {"page": 1, "quote": "Disetujui | Sign"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 1, "quote": "1TertusukMaterialpada . tangan . 2Debumaterialterhirup . pekerja"},
+      {"page": 2, "quote": "2 asappembakaranterhirup . pekerja3terkenasinar . ultraviolardaninframerah"},
+      {"page": 2, "quote": "Berat(4) Berat(4) Bencana(5) Sedang(3) | Tinggi Tinggi Tinggi sedang"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 1, "quote": "Selalumenggunakansafetyshoesdan sarung2tangantingkatkanpengontrolan olehsafetypatrol"},
+      {"page": 6, "quote": "Pemasangangroundingyangbaikdanbenar"},
+      {"page": 6, "quote": "Penyediaanalatpemadamapiringan(APAR)"},
+      {"page": 7, "quote": "Gunakan flashback arrestor."}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 6, "quote": "Operatorcraneharumemilikisertfi ki at/SIOyang masihberlaku"}
+    ],
+    "tanggap_darurat": [
+      {"page": 6, "quote": "Menyediakan P3K serta obat -obatan"},
+      {"page": 6, "quote": "Menyediakaneyewashportable"},
+      {"page": 6, "quote": "Penyediaanalatpemadamapiringan(APAR)"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "6/7 elemen JSA: nama pekerjaan dan lokasi ada (tanpa tanggal/nomor dokumen), langkah, bahaya, pengendalian, APD, dan kolom Dibuat/Diperiksa/Disetujui (Sign, kosong tetap dihitung ada). Penanggung jawab/pelaksana pekerjaan tidak tertulis (hanya nama pembuat JSA). Sesuai anchor 75.",
+    "identifikasi_bahaya_risiko": "Tabel utama memuat bahaya dan dampak spesifik per langkah (tahap sebelum pengelasan, pengelasan, penghalusan) dengan matriks kemungkinan x keparahan menjadi Rendah/Sedang/Tinggi serta legenda peringkat. Bahaya utama hot work (api/kebakaran, UV, asap, sengatan listrik) tercakup. Tidak ada risiko sisa, dan beberapa bahaya berulang/generik (tangan terjepit/tergores). Anchor 75.",
+    "pengendalian_risiko_apd": "Tabel utama sebagian besar mengandalkan APD spesifik (sarung tangan, safety shoes, pelindung muka, masker) plus imbauan generik ('tingkatkan kewaspadaan', 'pengontrolan oleh safety patrol'). Bagian JSA kedua menambah kontrol rekayasa/administratif spesifik (grounding, barrier, flashback arrestor, APAR, penyimpanan tabung gas, toolbox meeting, inspeksi alat). Tidak ada izin kerja panas (hot work permit). Hierarki dipakai tidak konsisten: anchor 75.",
+    "kepatuhan_regulasi_standar": "Tidak ada rujukan regulasi/standar bernomor atau bernama. Hanya satu persyaratan kompetensi spesifik (operator crane ber-SIO) untuk langkah fit-up, selebihnya umum (welder fit, MSDS, limbah B3). Tidak ada sertifikasi welder. Ragu antara 50 dan 75, dipilih yang lebih rendah: 50.",
+    "tanggap_darurat": "Hanya beberapa sarana tanpa prosedur darurat: P3K/obat-obatan, eyewash portable, APAR. Tidak ada prosedur, kontak darurat, rescue plan, atau titik kumpul. Anchor 50."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "JSA pengelasan berbentuk tabel dengan matriks risiko dan bagian JSA kedua berisi kontrol teknis; tidak ada rujukan regulasi, penanggung jawab pekerjaan, maupun prosedur darurat. Teks ekstraksi kehilangan spasi dan urutan kolom, tetapi masih dapat dipahami (diverifikasi pada PDF halaman 1-2)."
+}

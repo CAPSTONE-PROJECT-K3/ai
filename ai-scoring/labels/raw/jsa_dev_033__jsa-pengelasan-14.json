@@ -1,0 +1,58 @@
+{
+  "file_name": "jsa_dev_033__jsa-pengelasan-14.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 75,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 75,
+    "tanggap_darurat": 25
+  },
+  "elements_found": [
+    "Identitas pekerjaan (nama pekerjaan, lokasi, tanggal atau nomor dokumen)",
+    "Urutan langkah kerja",
+    "Potensi bahaya per langkah",
+    "Pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "Penanggung jawab atau pelaksana pekerjaan",
+    "Tanda tangan/persetujuan (disusun, diperiksa, disetujui)"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "Halaman Samping Kantor Pertamina RU VII Kasim"},
+      {"page": 1, "quote": "Tanggal penerbitan :01 April 2022 | Pelaksana :PT Anugrah Asmat"},
+      {"page": 1, "quote": "Person In Charge (Nama)"},
+      {"page": 1, "quote": "Tanda Tangan"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 2, "quote": "Pekerja Tersetrum - Kebakaran -"},
+      {"page": 2, "quote": "Peralatan yang - tidak di tagging/ di inspect"},
+      {"page": 1, "quote": "Hazards | Impact | S | L | R | D | P | V | L/I | G"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 2, "quote": "Siapkan APAR di lokasi Kerja"},
+      {"page": 2, "quote": "Pastikan Mesin Las telah di tagging oleh - HSSE Pertamina"},
+      {"page": 2, "quote": "Pekerja Menggunakan APD tambahan - Masker Las"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 1, "quote": "TKO No. B7-048/E17040/2019-S9"},
+      {"page": 2, "quote": "Pekerja adalah orang yang terampil dan pengalaman"},
+      {"page": 3, "quote": "SIKAPANAS"}
+    ],
+    "tanggap_darurat": [
+      {"page": 2, "quote": "Siapkan APAR di lokasi Kerja"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/7 elemen ada: identitas (lokasi, uraian, tanggal penerbitan), langkah kerja per tahap, bahaya, pengendalian, APD per tahap, pelaksana/PIC vendor, kolom tanda tangan Ahli Teknik/GSI/SI (kosong tetapi tetap dihitung ada). Anchor 100.",
+    "identifikasi_bahaya_risiko": "Bahaya dan dampak ditulis per langkah, ada penilaian risiko terukur (S, L, R dengan angka). Bahaya utama pengelasan (listrik/tersetrum, bunga api/kebakaran) tercakup. Tetapi tidak ada risiko sisa, beberapa bahaya utama las terlewat (asap/fume las, radiasi sinar las, luka bakar), dan beberapa bahaya di langkah administratif agak generik. Anchor 75.",
+    "pengendalian_risiko_apd": "Pengendalian spesifik: tagging mesin las, APAR, area bebas bahan mudah terbakar, cek kabel, masker las, sarung tangan khusus las, full body harness untuk ketinggian, plus daftar APD per tahap, permit to work/SIKA. Sebagian masih generik ('APD Mandatory', 'APD lengkap'), tidak ada gas test/LOTO. Anchor 75.",
+    "kepatuhan_regulasi_standar": "Rujukan standar klien spesifik: TKO Pertamina No. B7-048/E17040/2019-S9, referensi SIKA (panas, listrik, dingin, galian, ruang terbatas), tagging oleh HSSE Pertamina. Kompetensi hanya generik ('terampil dan pengalaman'), tanpa sertifikasi juru las. Anchor 75.",
+    "tanggap_darurat": "Hanya APAR yang disiapkan di lokasi kerja; tidak ada prosedur darurat, kontak, titik kumpul, atau rescue plan. Anchor 25."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "JSA pengelasan format Pertamina dengan matriks RAM (S/L/R) dan kolom tanda tangan lengkap; bahaya dan pengendalian cukup spesifik, namun tanpa risiko sisa dan hampir tanpa aspek tanggap darurat. Teks ekstraksi sedikit tergabung antar kolom tetapi masih dapat dipahami."
+}

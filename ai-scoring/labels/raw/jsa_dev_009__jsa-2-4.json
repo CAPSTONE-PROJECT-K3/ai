@@ -1,0 +1,63 @@
+{
+  "file_name": "jsa_dev_009__jsa-2-4.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 75,
+    "tanggap_darurat": 25
+  },
+  "elements_found": [
+    "Identitas pekerjaan (nama pekerjaan, lokasi, tanggal atau nomor dokumen)",
+    "Urutan langkah kerja",
+    "Potensi bahaya per langkah",
+    "Pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "Penanggung jawab atau pelaksana pekerjaan",
+    "Tanda tangan/persetujuan (disusun, diperiksa, disetujui)"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "PEKERJAAN: Kegiatanbongkarmuatmaterialdari containeratauloosecargo"},
+      {"page": 1, "quote": "CONTRACTOR: | PT MOURANTEKARYAUTAMA"},
+      {"page": 1, "quote": "URUTANLANGKAHKERJA | POTENSIBAHAYA&KERUGIAN | PENGENDALIAN"},
+      {"page": 1, "quote": "PPE Standar yang harus digunakan dalam semua langkah kerja dalam proyek ini adalah : Helmet , Kacamata Safety , SepatuSafety Kaustangan Dustmasker&RompiSafety"},
+      {"page": 1, "quote": "KETUATEAMANALIS Tgl: | DIPERIKSA Tgl: | DISAHKAN Tgl:"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 1, "quote": "Terjatuhpadasaatmenaiki"},
+      {"page": 2, "quote": "Badan/punggungcidera . akibatprosedur . pengankatanyangsalah diterapkan"},
+      {"page": 3, "quote": "Cederaakibatterkena . limbahB3"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 1, "quote": "Yakinkan pengemudi telah . menggunakan atau menerapkan metode titik tumpuh (Three point Contact)"},
+      {"page": 2, "quote": "Pastikankontainermempunyai . . ventilasiudarayanglancaruntuk"},
+      {"page": 2, "quote": "GunakanAPD;dustmaskerpadasaat"},
+      {"page": 3, "quote": "PastikanOperatorforklift . . /alat/Equitmentalatbantumekanik harusmempunyaiSIMPERyangvalid"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 1, "quote": "Pengemudi harus benar-benar cakap terlatih untuk mengendarai atau mengoperasikan kendaraan dan mempunyaiSIMPER"},
+      {"page": 1, "quote": "Cheklist kendaraan sesuai dengan formCSMS"},
+      {"page": 10, "quote": "Dinas ESDM propinsi Sulawesi Selatan"}
+    ],
+    "tanggap_darurat": [
+      {"page": 9, "quote": "ERP (Emergency Respon)"},
+      {"page": 10, "quote": "Pelatihan Fire Extinguiser"},
+      {"page": 5, "quote": "Laporan awal dilakukan oleh safety officer area atau supervisor area"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/7 elemen ada: header JSA (nama pekerjaan bongkar muat dari container/loose cargo, kontraktor PT Mourante Karya Utama; kolom tanggal, nomor, halaman kosong), 5 kelompok langkah kerja, kolom potensi bahaya & kerugian, kolom pengendalian, daftar PPE standar, kontraktor/ketua tim analis sebagai pelaksana, dan kolom Ketua Tim Analis/Diperiksa/Disahkan (kosong, tetap dihitung ada). Identitas dan penanggung jawab tergolong tipis (lokasi, tanggal, nama personel kosong) tetapi bidangnya tersedia. Anchor 100.",
+    "identifikasi_bahaya_risiko": "Bahaya terkait langkah dan relevan (tangan terjepit, jatuh dari kendaraan, tersandung, kejatuhan benda, debu, cedera punggung, limbah B3), tetapi langkah 3 sampai 5 mengulang daftar bahaya yang hampir identik, dan bahaya utama seperti tertabrak forklift/kendaraan dan tertimpa muatan tidak dicantumkan eksplisit. Tidak ada penilaian tingkat risiko dan tidak ada risiko sisa. Anchor 50.",
+    "pengendalian_risiko_apd": "Hampir setiap bahaya punya pengendalian: titik tumpu tiga titik, SIMPER pengemudi, checklist kendaraan CSMS, ventilasi kontainer, teknik angkat dengan empat butir rinci, alat bantu mekanik/forklift dengan operator ber-SIMPER, wadah B3 tidak bocor, plus APD yang disebut per bahaya (sarung tangan, sepatu safety, helmet, kacamata, dust mask). Hierarki dipakai tetapi tidak konsisten, sebagian pengendalian generik ('berhati-hati', 'melangkah dengan hati-hati'), tidak ada PTW yang relevan disebut. Anchor 75.",
+    "kepatuhan_regulasi_standar": "Tidak ada rujukan UU/Permenaker/ISO. Persyaratan kompetensi spesifik: pengemudi dan operator forklift ber-SIMPER, pelatihan POP/K3 dari Dinas ESDM Prov. Sulsel, working at height, first aid. Standar klien disebut (form CSMS, sistem waste management PT Vale, GIP/JCC/SOI). Satu sisi spesifik, regulasi bernomor tidak ada. Anchor 75."
+    ,
+    "tanggap_darurat": "Pada JSA hanya instruksi 'laporkan segera ke supervisor' dan lapor tumpahan/zat kimia. Pada lampiran ada pelatihan ERP bulanan, rencana pelatihan first aid dan fire extinguisher, serta prosedur pelaporan kejadian (12 jam awal, 24 jam rinci). Tidak ada prosedur darurat operasional, kontak darurat, titik kumpul, APAR/P3K di lokasi, atau skenario spesifik bongkar muat. Hanya disebut sekilas (pelatihan dan pelaporan). Anchor 25."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "JSA bongkar muat container dengan struktur lengkap (langkah, bahaya, pengendalian, PPE, kolom persetujuan) dengan pengendalian yang cukup spesifik, tetapi tanpa penilaian tingkat risiko, tanpa regulasi bernomor, dan hampir tanpa instruksi darurat. Halaman 5 sampai 10 memuat lampiran HSE plan (pelaporan insiden, orientasi, safety meeting, pelatihan) yang dipakai sebagai bukti tambahan. Teks ekstraksi memiliki spasi yang menyatu."
+}

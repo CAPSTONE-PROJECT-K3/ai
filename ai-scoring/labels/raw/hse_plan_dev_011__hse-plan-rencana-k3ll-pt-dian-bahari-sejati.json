@@ -1,0 +1,62 @@
+{
+  "file_name": "hse_plan_dev_011__hse-plan-rencana-k3ll-pt-dian-bahari-sejati.pdf",
+  "category": "hse_plan",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 25,
+    "pengendalian_risiko_apd": 50,
+    "kepatuhan_regulasi_standar": 100,
+    "tanggap_darurat": 50
+  },
+  "elements_found": [
+    "identitas proyek/kontraktor dan ruang lingkup pekerjaan",
+    "kebijakan K3/HSE yang ditandatangani pimpinan",
+    "organisasi K3 beserta tugas dan tanggung jawab",
+    "identifikasi bahaya dan penilaian risiko (HIRADC/IBPR/HIRA)",
+    "program K3 (induction, toolbox meeting, inspeksi, pelatihan)",
+    "APD dan peralatan keselamatan",
+    "prosedur tanggap darurat",
+    "pelaporan/investigasi insiden atau pemantauan kinerja K3 (KPI)"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 6, "quote": "RUANG LINGKUP PEKERJAAN"},
+      {"page": 9, "quote": "KEBIJAKAN PERUSAHAAN"},
+      {"page": 10, "quote": "KEY PERFORMANCE INDIKATOR"},
+      {"page": 12, "quote": "PPE standard yang digunakan antara lain :"},
+      {"page": 17, "quote": "PELAPORAN DAN PENYELIDIKAN KECELAKAAN / NEAR MISS"},
+      {"page": 18, "quote": "MANAJEMEN TANGGAP DARURAT"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 15, "quote": "Setiap pekerjaan yang dilakukan dikapal dan diarea offshore adalah penuh dengan bahaya"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 12, "quote": "Ear Muff / Ear Plug"},
+      {"page": 15, "quote": "Surat Ijin Kerja Isolasi ( Lock-Out Tag-Out )"},
+      {"page": 15, "quote": "Menetapkan langkah-langkah kontrol untuk eliminasi atau mitigasi resiko."}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 9, "quote": "Undang-undang No1 Tahun 1970"},
+      {"page": 16, "quote": "Komunikasi dan pertemuan HSE dibuat sesuai dengan ketentuan ISM Code"},
+      {"page": 14, "quote": "ditetapkan oleh STCW, dengan sesuai Prosedur yang berlaku."},
+      {"page": 10, "quote": "Risk Assessment, Job safety Analysis dan Lock Out Tag Out (LOTO)"}
+    ],
+    "tanggap_darurat": [
+      {"page": 18, "quote": "Orang Jatuh ke Laut (MOB)"},
+      {"page": 18, "quote": "Crew kapal melakukan kegiatan latihan keselamatan maupun keamanan kapal sesuai"},
+      {"page": 18, "quote": "Lampiran 25.1 Flow chart kontak tanggap darurat & List RS rujukan"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "Delapan elemen ada sebagai bab: identitas kontrak dan ruang lingkup (crew boat Kalimantan), komitmen pimpinan dan kebijakan perusahaan (sembilan kebijakan), organisasi dan tugas HSE Officer/Nakhoda/PTW Controller, bab Analisis Bahaya (metode penilaian risiko), program HSE (meeting mingguan, toolbox, induksi, inspeksi, training), APD, tanggap darurat, serta KPI dan pelaporan/investigasi insiden. Banyak isi berupa lampiran yang tidak ikut, tetapi keberadaan elemen dihitung ada. Skor 100 (8/8).",
+    "identifikasi_bahaya_risiko": "Bab Analisis Bahaya hanya menjelaskan prosedur (partisipasi kru, risk levelling, hierarki pengendalian) tanpa satu pun daftar bahaya, penilaian risiko, atau matriks di badan dokumen (isi ada di Lampiran 10.x yang tidak tersedia). Hanya ada pernyataan umum bahwa setiap pekerjaan penuh bahaya dan daftar jenis pekerjaan ber-PTW. Skor 25.",
+    "pengendalian_risiko_apd": "Ada daftar APD standar yang generik, hierarki pengendalian disebut sebagai urutan, kerangka PTW (kerja listrik, ruang terbatas, kerja panas, penggalian, LOTO) dan stop work authority. Tidak ada pengendalian yang dikaitkan dengan bahaya atau pekerjaan tertentu (matriks APD ada di lampiran yang tidak tersedia). Sebagian besar generik, skor 50.",
+    "kepatuhan_regulasi_standar": "Rujukan spesifik dan relevan: UU No. 1 Tahun 1970, IMO, ISM Code, SOLAS, MARPOL, ISPS Code, OHSAS 18001:2007, ISO 9001/14001:2015, ISGOTT/OCIMF, MSRE-3, STCW. Kompetensi spesifik: Ijazah Laut sesuai STCW, mandatory training (PTW, RA, JSA, LOTO), training matrix, auditor terlatih ISO/ISM. Skor 100.",
+    "tanggap_darurat": "Ada daftar skenario yang relevan dengan operasi kapal (kebakaran, meninggalkan kapal, orang jatuh ke laut, evakuasi medis, SAR, pencemaran), jadwal latihan yang disetujui DPA/CSO dengan review Nakhoda, peran HSE Officer untuk organisasi darurat dan tim pemadam, serta peralatan medis dan rumah sakit rujukan. Namun langkah prosedur, nomor kontak, evakuasi/titik kumpul tidak diuraikan (hanya rujukan lampiran). Ragu antara 50 dan 75, dipilih 50."
+  },
+  "text_quality": "baik",
+  "overall_note": "HSE Plan kapal yang lengkap secara struktur dan sangat kuat pada rujukan standar maritim, tetapi badan dokumen tidak memuat HIRA aktual maupun kontrol spesifik karena isinya dipindahkan ke lampiran yang tidak ikut. Tanggap darurat hanya berupa daftar skenario dan rujukan lampiran."
+}

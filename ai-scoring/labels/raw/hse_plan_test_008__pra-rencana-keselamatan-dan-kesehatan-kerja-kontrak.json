@@ -1,0 +1,62 @@
+{
+  "file_name": "hse_plan_test_008__pra-rencana-keselamatan-dan-kesehatan-kerja-kontrak.pdf",
+  "category": "hse_plan",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 75,
+    "identifikasi_bahaya_risiko": 75,
+    "pengendalian_risiko_apd": 50,
+    "kepatuhan_regulasi_standar": 75,
+    "tanggap_darurat": 50
+  },
+  "elements_found": [
+    "identitas proyek/kontraktor dan ruang lingkup pekerjaan",
+    "kebijakan K3/HSE",
+    "organisasi K3 beserta tugas dan tanggung jawab",
+    "identifikasi bahaya dan penilaian risiko",
+    "program K3",
+    "APD dan peralatan keselamatan",
+    "pelaporan/investigasi insiden atau pemantauan kinerja K3"
+  ],
+  "elements_missing": [
+    "prosedur tanggap darurat"
+  ],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "PEMELIHARAAN BERKALA JEMBATAN MENTAKO, CS"},
+      {"page": 3, "quote": "KEBIJAKAN K3"},
+      {"page": 14, "quote": "STRUKTUR ORGANISASI K3 PENYEDIA JASA"},
+      {"page": 13, "quote": "Tidak ada kecelakaan kerja yang berdampak korban jiwa (Zero Fatal Accident)"},
+      {"page": 17, "quote": "SafetyMeetni g"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 4, "quote": "TertimbunLongsor"},
+      {"page": 9, "quote": "Api | Kebakaran | 4 | E | H | Pengendalian Prosedur dan - InstruksiKerja - Penyediaan APAR"},
+      {"page": 11, "quote": "Peluang | Akibat | TINGKAT RESIKO | PELUANG | AKIBAT"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 4, "quote": "Pengendalian secara administrasi , prosedur & instruksi kerja"},
+      {"page": 4, "quote": "PenggunaanAPD(Masker)"},
+      {"page": 11, "quote": "Memahami dan mentaati - prosedurmanajemenresiko danizinkerja"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 12, "quote": "Keputusan Menteri Tenaga Kerja No PE -05/MEN/1996"},
+      {"page": 12, "quote": "Undang-undang No 1 tahun 1970 tentang Keselamatan Kerja"}
+    ],
+    "tanggap_darurat": [
+      {"page": 15, "quote": "Koordinator Tanggap Darurat"},
+      {"page": 13, "quote": "Penyediaan APAR di setiap lokasi (operational, gudang/logistik, dan kantor)"},
+      {"page": 19, "quote": "Rambu Tanggap Darurat"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/8 elemen. Identitas/paket/lokasi ada, kebijakan K3 ada (tanpa tanda tangan, tetap dihitung), bagan organisasi K3 + penanggung jawab per pekerjaan, HIRA, program K3 (safety talk, inspeksi, meeting, audit, training), APD/APAR, sasaran K3 dan pelaporan kecelakaan di safety meeting. Prosedur tanggap darurat hanya berupa bagan struktur tim darurat tanpa langkah prosedur, sehingga dihitung belum ada. Skor 75.",
+    "identifikasi_bahaya_risiko": "Matriks HIRA per jenis pekerjaan (galian, timbunan, stone crusher, aspal, AMP, dll.) dengan peralatan, tenaga kerja, bahaya, akibat, peluang x akibat = tingkat risiko. Banyak baris memakai bahaya berulang (debu, bising, iritasi mata) dan tidak ada risiko sisa. Bahaya spesifik ada (longsor, percikan aspal panas, kebakaran, kecelakaan lalu lintas). Anchor 75 (tanpa risiko sisa).",
+    "pengendalian_risiko_apd": "Pengendalian sebagian besar berupa APD (masker, kacamata, earplug, sarung tangan, sepatu) dan kalimat generik 'pengendalian secara administrasi, prosedur & instruksi kerja'. Ada beberapa yang lebih spesifik (penyediaan APAR, pengaturan lalu lintas, izin kerja untuk aspal) tetapi tidak ada pengendalian rekayasa (misal shoring galian, penyiraman debu). Anchor 50.",
+    "kepatuhan_regulasi_standar": "Tabel pemenuhan perundangan menyebut regulasi spesifik dengan nomor (Kepmenaker PER-05/MEN/1996, Permen PU 09/PER/M/2008 dan 09/PRT/M/2008, UU 1/1970, UU 18/1999). Persyaratan kompetensi/sertifikasi personel atau alat tidak ada (hanya 'karyawan kompeten' umum dan training dasar K3). Anchor 75.",
+    "tanggap_darurat": "Hanya beberapa elemen: struktur organisasi tanggap darurat (PPKAD, ERP-Coordinator, tim evakuasi, first aid team, petugas medis), sasaran penyediaan APAR, training P3K dan pemadaman api, rambu tanggap darurat. Tidak ada prosedur, kontak darurat, titik kumpul, drill, atau skenario. Anchor 50."
+  },
+  "text_quality": "baik",
+  "overall_note": "Pra-RK3K kontrak jalan/jembatan Kab. Landak dengan HIRA tabel dan daftar regulasi spesifik, tetapi pengendalian bertumpu pada APD dan tanggap darurat hanya berupa struktur tim. Halaman 2 kosong di PDF, bukan teks hilang."
+}

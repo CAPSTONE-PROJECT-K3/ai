@@ -1,0 +1,108 @@
+{
+  "file_name": "jsa_dev_032__jsa-pemasangan-tiang-beton-listrik.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 75,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 75,
+    "tanggap_darurat": 50
+  },
+  "elements_found": [
+    "identitas pekerjaan",
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "penanggung jawab atau pelaksana pekerjaan",
+    "tanda tangan/persetujuan"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {
+        "page": 1,
+        "quote": "JudulPekerjaan :PekerjaanPemas angan TiangBetonListrik"
+      },
+      {
+        "page": 1,
+        "quote": "Lokasi Kerja : ROW PIPA 20” PTG - ROW ENI"
+      },
+      {
+        "page": 1,
+        "quote": "Tanggal : 20 Mei2023"
+      },
+      {
+        "page": 1,
+        "quote": "PERALATANPELINDUNGDANSISTEMYANGDIGUNAKANUNTUKMELAKUKANPEKERJAANINI"
+      },
+      {
+        "page": 4,
+        "quote": "DipersiapkanOleh PelaksanaPekerjaan | DiperiksaOleh: KontraktorUtama | DisetujuiOleh: KontraktorUtama | DiketahuiOleh: PTPertaminaGas"
+      }
+    ],
+    "identifikasi_bahaya_risiko": [
+      {
+        "page": 2,
+        "quote": "Kendaraan terbalik - Alat berat terbalik - - Kelebihan muatan | 2"
+      },
+      {
+        "page": 3,
+        "quote": "•AlatHiabCrane/TMC terperosok | 3"
+      },
+      {
+        "page": 1,
+        "quote": "PotensiBahaya&Risiko | Tingkat Risiko"
+      }
+    ],
+    "pengendalian_risiko_apd": [
+      {
+        "page": 3,
+        "quote": "Berikanbantalanbalokpadaoutrigger . 2 Pastikanradiusboomtidakterlalupanjang"
+      },
+      {
+        "page": 3,
+        "quote": "Gunakantaglineuntukmengaturposisipipa . 2 PastikanwebingslingpadaCOGpipa . 3 Gunakanriggeryangbersertifikat"
+      },
+      {
+        "page": 1,
+        "quote": "Pastikan sudah menadapat izin kerja untuk . melakukankegiatandaripihakterkait"
+      }
+    ],
+    "kepatuhan_regulasi_standar": [
+      {
+        "page": 3,
+        "quote": "Silobersertifikatvalid"
+      },
+      {
+        "page": 3,
+        "quote": "Gunakanriggeryangbersertifikat"
+      },
+      {
+        "page": 2,
+        "quote": "Driverdalamkondidifitdanbersertifikat"
+      }
+    ],
+    "tanggap_darurat": [
+      {
+        "page": 1,
+        "quote": "Pastikan prosedur keadaan darurat tersedia . (EmergencyResponsePlan)"
+      },
+      {
+        "page": 2,
+        "quote": "paramedic"
+      }
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/7 elemen: judul pekerjaan, lokasi ROW pipa, tanggal 20 Mei 2023 (No SIKA kosong); 11 langkah kerja (A) + housekeeping (B); peralatan; potensi bahaya & risiko; mitigasi; daftar peralatan pelindung dan sistem; kolom Penanggung Jawab (SPV, paramedic); Disiapkan/Diperiksa/Disetujui/Diketahui oleh dengan nama (Roro, Radina, Fandi, PT Pertamina Gas).",
+    "identifikasi_bahaya_risiko": "Ada kolom Tingkat Risiko bernilai 1-3 per baris (tanpa legenda matriks) dan bahaya spesifik untuk sebagian besar langkah (kendaraan/alat berat terbalik, crane terperosok, pipa berayun mengenai pekerja, gas dari pipa, tanah licin saat hujan). Beberapa baris generik ('Penggunaan alat dan/atau tools', 'Pekerja tidak fit to work', isu ergonomi) dan bahaya penggalian dekat pipa gas/tertimpa tiang tidak diuraikan. Risiko sisa tidak ada. Anchor 75.",
+    "pengendalian_risiko_apd": "Kontrol spesifik dan berlapis untuk lifting (outrigger dengan bantalan, radius boom, tagline, sling pada COG, rigger bersertifikat, pre-lift, jauhi line of fire, signboard), mobilisasi (flagman dengan APD, pre-use inspection), cuaca hujan (hentikan alat berat, jas hujan), izin kerja/SIKA, induction, TBM, MCU. APD disebut spesifik (helmet, sepatu, sarung tangan, kacamata) tetapi sebagian generik ('APD yang sesuai'); kontrol bahaya gas dari pipa lemah (tidak ada gas detector) dan penggalian hanya ergonomi. Anchor 75.",
+    "kepatuhan_regulasi_standar": "Persyaratan kompetensi/sertifikasi spesifik: operator ber-SILO valid, rigger bersertifikat, driver bersertifikat, competent person, MCU, persetujuan dokumen oleh Pertagas dan SIKA. Tidak ada rujukan regulasi dengan nomor/nama (UU, Permenaker, dll.). Anchor 75.",
+    "tanggap_darurat": "Hanya 'prosedur keadaan darurat tersedia (Emergency Response Plan)' tanpa isi, paramedic sebagai penanggung jawab, safety devices (stretcher, P3K) dan peralatan komunikasi radio. Tidak ada kontak darurat, titik kumpul, atau skenario spesifik (mis. tertimpa tiang atau kebocoran gas). Anchor 50."
+  },
+  "text_quality": "baik",
+  "overall_note": "JSA tabel Pertagas dengan struktur lengkap, kolom tingkat risiko 1-3, kontrol lifting yang spesifik dan sertifikasi personel/operator; kelemahan di bahaya penggalian dekat pipa gas, tanpa risiko sisa dan tanpa rujukan regulasi, serta tanggap darurat hanya berupa penyebutan ERP dan perlengkapan."
+}

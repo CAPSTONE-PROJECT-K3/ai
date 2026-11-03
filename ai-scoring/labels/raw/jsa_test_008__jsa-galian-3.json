@@ -1,0 +1,124 @@
+{
+  "file_name": "jsa_test_008__jsa-galian-3.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 75,
+    "tanggap_darurat": 25
+  },
+  "elements_found": [
+    "identitas pekerjaan",
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "penanggung jawab atau pelaksana pekerjaan",
+    "tanda tangan/persetujuan"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {
+        "page": 1,
+        "quote": "IJIN KERJADAN JSA"
+      },
+      {
+        "page": 1,
+        "quote": "PEKERJAAN :PekerjaanScallingdanMucking"
+      },
+      {
+        "page": 1,
+        "quote": "LOKASI :TrowongannWalini"
+      },
+      {
+        "page": 2,
+        "quote": "Helm (safety Helmet)"
+      },
+      {
+        "page": 2,
+        "quote": "1 | OperatorExcavator | 2 | SKA | Aktif"
+      },
+      {
+        "page": 3,
+        "quote": "Mengetahui , Diketahui , Diverifikasi Diperiksa Yang Mengajukan"
+      }
+    ],
+    "identifikasi_bahaya_risiko": [
+      {
+        "page": 1,
+        "quote": "Alatberatmenabrakpekerja"
+      },
+      {
+        "page": 2,
+        "quote": "Terjadinyalonsordanruntuhnyastr"
+      },
+      {
+        "page": 2,
+        "quote": "KekuranganOksigensaatdidalamte"
+      }
+    ],
+    "pengendalian_risiko_apd": [
+      {
+        "page": 1,
+        "quote": "Lakukan Toolbox Meeting -"
+      },
+      {
+        "page": 1,
+        "quote": "Memasang safety sign board -"
+      },
+      {
+        "page": 2,
+        "quote": "Melakukan Tes tanah dan batuan terhadap ar"
+      },
+      {
+        "page": 2,
+        "quote": "Menyediakan tabung oksigen cadangan -"
+      },
+      {
+        "page": 2,
+        "quote": "Exavator(memilikiSIO)"
+      }
+    ],
+    "kepatuhan_regulasi_standar": [
+      {
+        "page": 2,
+        "quote": "Exavator(memilikiSIO)"
+      },
+      {
+        "page": 2,
+        "quote": "layakpakai(memilikisertifikatkelayakan Ala | t)"
+      },
+      {
+        "page": 2,
+        "quote": "1 | OperatorExcavator | 2 | SKA | Aktif"
+      },
+      {
+        "page": 2,
+        "quote": "SOP Pekerjaan Pengeboran Trowongan -"
+      }
+    ],
+    "tanggap_darurat": [
+      {
+        "page": 2,
+        "quote": "Menyediakan tabung oksigen cadangan -"
+      },
+      {
+        "page": 2,
+        "quote": "Pemadam Api Ringan Kap.......Kg"
+      }
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/7 elemen ada. Form Ijin Kerja dan JSA: pekerjaan Scalling dan Mucking, lokasi terowongan Walini, tanggal berlaku ada di PDF (15-22 Des 2021; nomor dokumen kosong), 5 langkah, bahaya, pengendalian, checklist APD (PDF menunjukkan tanda cek), checklist sumber daya, dan blok tanda tangan Mengetahui/Diketahui/Diverifikasi/Diperiksa/Yang Mengajukan (kosong tetapi tetap dihitung ada).",
+    "identifikasi_bahaya_risiko": "Bahaya spesifik per langkah (alat berat menabrak pekerja, dump truck terbalik, longsor/runtuhan batuan, kekurangan oksigen), tetapi hanya 1-2 bahaya per langkah dan tidak ada penilaian tingkat risiko maupun risiko sisa. Sesuai anchor 50.",
+    "pengendalian_risiko_apd": "Sebagian besar bahaya punya pengendalian spesifik (flagman, inspeksi alat, SIO operator, sertifikat kelayakan alat, tes tanah dan batuan, mapping, tabung oksigen cadangan) dan ada checklist APD, tetapi APD tidak dikaitkan ke bahaya per langkah dan ventilasi/gas test serta penyangga terowongan tidak disebut. Anchor 75.",
+    "kepatuhan_regulasi_standar": "Persyaratan kompetensi/sertifikasi spesifik (SIO operator, SIA/SILO alat, SKA tenaga kerja, sertifikat kelayakan alat) dan SOP Pekerjaan Pengeboran Terowongan, tetapi tidak ada rujukan regulasi bernomor atau bernama. Anchor 75.",
+    "tanggap_darurat": "Hanya perlengkapan: tabung oksigen cadangan, APAR dan tabung pernapasan di checklist (tanda cek hanya terlihat di PDF), rambu K3. Tidak ada prosedur darurat, kontak, titik kumpul, atau rescue plan. Anchor 25 (kondisi 50 tidak terpenuhi seluruhnya)."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "Form ijin kerja dan JSA terowongan yang lengkap strukturnya dengan kompetensi/sertifikasi spesifik, tetapi tanpa penilaian risiko dan tanpa prosedur tanggap darurat. Teks ekstraksi kehilangan spasi dan tanda cek sehingga PDF halaman 1-3 dibuka untuk verifikasi."
+}

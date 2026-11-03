@@ -1,0 +1,70 @@
+{
+  "file_name": "hse_plan_test_010__rk3k-10.pdf",
+  "category": "hse_plan",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 75,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 50,
+    "kepatuhan_regulasi_standar": 100,
+    "tanggap_darurat": 50
+  },
+  "elements_found": [
+    "identitas proyek/kontraktor dan ruang lingkup",
+    "kebijakan K3/HSE yang ditandatangani pimpinan",
+    "organisasi K3 beserta tugas dan tanggung jawab",
+    "identifikasi bahaya dan penilaian risiko (HIRADC/IBPR/HIRA)",
+    "program K3 (induction, toolbox meeting, inspeksi, pelatihan)",
+    "APD dan peralatan keselamatan",
+    "pelaporan/investigasi insiden atau pemantauan kinerja K3 (KPI)"
+  ],
+  "elements_missing": [
+    "prosedur tanggap darurat"
+  ],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "Supervisi Pengadaan dan Pemasangan Pompa Drainase Kartika Plaza"},
+      {"page": 1, "quote": "Menyatakan bahwa kami menerapkan Sistem Manajemen Keselamatan dan Kesehatan Kerja (K3) dalam melaksanakan kegiatan konstruksi"},
+      {"page": 6, "quote": "4. TUGAS, TANGGUNGJAWAB dan WEWENANG"},
+      {"page": 27, "quote": "Struktur Organisasi Unit K3 meliputi"},
+      {"page": 29, "quote": "Identifikasi Jenis Bahaya dan Resiko"},
+      {"page": 26, "quote": "7. SASARAN K3 DAN PROGRAM K3"},
+      {"page": 23, "quote": "3) Perlengkapan Diri (APD)"},
+      {"page": 23, "quote": "Pelaporan dan Penanganan Kecelakaan"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 18, "quote": "Jatuh : Menggunakan sabuk pengaman"},
+      {"page": 30, "quote": "Survey Mekanika Tanah | Jenis Bahaya :"},
+      {"page": 30, "quote": "Resiko : Luka Berat/meninggal"},
+      {"page": 30, "quote": "tersetrum -"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 18, "quote": "Pemasangan jaring pengaman"},
+      {"page": 30, "quote": "membuat landasan rig yang kuat"},
+      {"page": 31, "quote": "Pekerja wajib menggunakan helm"},
+      {"page": 12, "quote": "Mewajibkan Kontraktor mengisi Surat Ijin Kerja dan melakukan evaluasi serta menyetujuinya sebelum pekerjaan dilaksanakan"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 26, "quote": "UU No 1 Tahun 1970 tentang Keselamatan Kerja"},
+      {"page": 26, "quote": "Peraturan Menteri PU No 09/PRT/M/2008 tentang Pedoman Sistem Manajemen"},
+      {"page": 4, "quote": "dibuktikan dengan sertifikat dari yang berwenang"},
+      {"page": 4, "quote": "berpengalaman sedikitnya 2 (dua) tahun"}
+    ],
+    "tanggap_darurat": [
+      {"page": 18, "quote": "Untuk melayani apabila terjadi kecelakaan kecil disediakan kotak/almari P3K mengadakan kerja-sama dengan Puskesmas terdekat"},
+      {"page": 18, "quote": "Apabila Puskesmas tidak mampu akan dirujuk ke Rumah Sakit terdekat"},
+      {"page": 24, "quote": "Tandu Orang"},
+      {"page": 24, "quote": "Alat pemadam kebakaran"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/8 elemen. Ada: identitas PT Kencana Adhi Karma dan proyek Pompa Drainase Kartika Plaza beserta lingkup, surat pernyataan penerapan SMK3 yang ditandatangani direktris, tugas dan tanggung jawab serta struktur Unit K3, tabel identifikasi bahaya dan risiko, sasaran dan program (pelatihan, safety patrol, safety meeting), daftar APD, pelaporan dan penanganan kecelakaan. Tidak ada: prosedur tanggap darurat. 'Tanggap Darurat' hanya muncul sebagai butir daftar siklus dan topik pelatihan, tanpa isi prosedur, tim, kontak, atau evakuasi.",
+    "identifikasi_bahaya_risiko": "Ada tabel bahaya per jenis pekerjaan (orientasi lapangan, survey topografi, survey mekanika tanah, survey ME dan plumbing, pengawasan konstruksi) dengan bahaya yang cukup relevan (tertimpa rig, tersetrum, kebakaran, terjatuh). Namun banyak yang generik (terjatuh, terluka, kehujanan), dan penilaian risiko hanya label dampak ('Resiko: Luka Berat') tanpa tingkat risiko, matriks, atau risiko sisa. Definisi tingkat risiko ada di daftar istilah tetapi tidak diterapkan ke bahaya. Sesuai anchor 50.",
+    "pengendalian_risiko_apd": "Pengendalian ada dan sebagian konkret (sabuk dan jaring pengaman, pagar pengaman, landasan rig yang kuat, memastikan alat bor baik, pemandu), tetapi sebagian besar bertumpu pada APD dan kalimat generik ('alat keselamatan lainnya sesuai SOP', 'wajib menggunakan helm'). Surat Ijin Kerja disebut sebagai kewajiban umum, tanpa PTW khusus per bahaya. Sesuai anchor 50.",
+    "kepatuhan_regulasi_standar": "Rujukan spesifik dan relevan: UU 1/1970, UU 18/1999, Permen PU 09/PRT/M/2008. Persyaratan kompetensi spesifik: Ahli K3 Konstruksi bersertifikat dari pihak berwenang untuk proyek risiko tinggi, Petugas K3 Konstruksi terlatih dengan pengalaman minimal 2 tahun, keterangan laik pakai alat berat dari Depnaker, P2K3 untuk 100 pekerja atau lebih. Keduanya spesifik, jadi 100.",
+    "tanggap_darurat": "Hanya beberapa elemen: kotak P3K, kerja sama Puskesmas dengan rujukan ke Rumah Sakit, tandu, alat pemadam kebakaran, ruang klinik, handy talky, dan wewenang konsultan menghentikan pekerjaan saat darurat. Tidak ada prosedur darurat, kontak darurat, jalur evakuasi atau titik kumpul, latihan, maupun skenario khusus pekerjaan. Sesuai anchor 50."
+  },
+  "text_quality": "baik",
+  "overall_note": "Pra-RK3K berbasis pedoman umum PU: bagian tugas dan regulasi kuat, tetapi bahaya dan pengendalian terbatas pada tabel singkat, tanpa tingkat risiko, dan tanpa prosedur tanggap darurat. Teks terekstrak utuh 31 halaman; hanya gambar struktur organisasi (halaman 28) yang tidak terbaca dan tabel halaman 29 sampai 31 agak berantakan."
+}

@@ -1,0 +1,67 @@
+{
+  "file_name": "hse_plan_test_002__a-kebijakan-k3-rencana-keselamatan-dan-kesehatan-kerja-konstruksi-rk3k.pdf",
+  "category": "hse_plan",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 25,
+    "pengendalian_risiko_apd": 50,
+    "kepatuhan_regulasi_standar": 75,
+    "tanggap_darurat": 75
+  },
+  "elements_found": [
+    "identitas proyek/kontraktor dan ruang lingkup pekerjaan",
+    "kebijakan K3/HSE yang ditandatangani pimpinan",
+    "organisasi K3 beserta tugas dan tanggung jawab",
+    "identifikasi bahaya dan penilaian risiko (HIRADC/IBPR/HIRA)",
+    "program K3 (induction, toolbox meeting, inspeksi, pelatihan)",
+    "APD dan peralatan keselamatan",
+    "prosedur tanggap darurat",
+    "pelaporan/investigasi insiden atau pemantauan kinerja K3 (KPI)"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "CV. ALAM PERKASA menetapkan Kebijakan K3 pada kegiatan Pembangunan/Pengadaan Sarana dan Prasarana TPI/PPI"},
+      {"page": 1, "quote": "SUTRISNO, SE.ST."},
+      {"page": 8, "quote": "Menetapkan program kerja dan melaksanakan semua kegiatan Kesehatan, Keselamatan Kerja (K3) dan 5R di proyek."},
+      {"page": 7, "quote": "Tujuan HIRADC, IEAL, dan Daftar Kriteria Keberterimaan Material/ Produk"},
+      {"page": 9, "quote": "Induksi K3 akan diberikan kepada mandor baru, para pekerja baru, personil subkontraktor baru"},
+      {"page": 13, "quote": "Alat Pelindung Diri (APD) yang sifatnya wajib untuk selalu digunakan ketika memasuki lokasi proyek adalah"},
+      {"page": 20, "quote": "FLOW CHART jika TERJADI KEBAKARAN"},
+      {"page": 16, "quote": "Rencana Pengukuran dan Pemantauan K3"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 4, "quote": "Identifikasi bahaya, penilaian resiko kecelakaan dan tindakan pencegahan :"},
+      {"page": 7, "quote": "Proses pembobotan yang dilakukan untuk mengklasifikasikan potensi - potensi bahaya, dampak aspek lingkungan ke"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 4, "quote": "Pemasangan pagar pengaman"},
+      {"page": 21, "quote": "Saat bekerja di mesin dengan tingkat kebisingan di atas 85 db (A)."},
+      {"page": 23, "quote": "Bekerja pada ketinggian lebih dari 1,5m."},
+      {"page": 23, "quote": "Hanya scafolding yang sudah direkomendasi, yang boleh digunakan."}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 9, "quote": "Security Awareness berdasarkan Peraturan Kapolri No. 24 Tahun 2007"},
+      {"page": 9, "quote": "Pengenalan OHSAS 18001:2007 (Sistem Manajemen K3)"},
+      {"page": 14, "quote": "(SK Menkes No.2380/1983)"},
+      {"page": 6, "quote": "Tenaga kerja yang harus mempunyai setifikat keahlian :"}
+    ],
+    "tanggap_darurat": [
+      {"page": 20, "quote": "FLOW CHART jika TERJADI KEBAKARAN"},
+      {"page": 9, "quote": "Emergency Response Preparedness (Simulasi Tanggap Gawar Darurat), seperti Bahaya"},
+      {"page": 15, "quote": "menyediakan tabung alat pemadam api ringan (APAR) yang mudah"},
+      {"page": 6, "quote": "Penyediaan obat-obatan P3K"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "Kedelapan elemen HSE Plan ada: identitas proyek TPI Bajomulyo dan CV Alam Perkasa, kebijakan K3 bertanda tangan Direktur (Pati, 18 April 2017), struktur dan tugas unit K3, bagian HIRADC/identifikasi bahaya, induksi/briefing/rapat/inspeksi/pelatihan, daftar APD, rencana gawat darurat dengan flowchart, serta flowchart pelaporan kecelakaan dan rencana pengukuran/pemantauan K3. Skor 8/8 = 100.",
+    "identifikasi_bahaya_risiko": "Hanya daftar bahaya umum (jatuh, kejatuhan, luka, sakit mata, menabrak, jenis kecelakaan) tanpa kaitan dengan langkah/aktivitas kerja. Penilaian risiko hanya diuraikan sebagai definisi metode (tinggi/menengah/rendah) tanpa matriks, nilai, atau register hasil, dan tanpa risiko sisa. Sesuai anchor 25.",
+    "pengendalian_risiko_apd": "Pengendalian dipasangkan dengan bahaya tetapi singkat dan banyak yang generik (rambu, penggunaan safety yang benar, briefing). Ada beberapa aturan spesifik (APD per aktivitas, pelindung pendengaran di atas 85 dB, izin kerja ketinggian >1,5 m dan hot work, isolasi/penguncian energi, scaffolding terekomendasi, pengaturan lalu lintas), tetapi tidak dipetakan per bahaya/pekerjaan. Sesuai anchor 50.",
+    "kepatuhan_regulasi_standar": "Ada rujukan bernama (Peraturan Kapolri 24/2007, SK Menkes 2380/1983, OHSAS 18001:2007, ISO 14001) dan persyaratan sertifikat keahlian operator las, operator mobil crane, operator alat berat serta pelatihan Ahli Muda/Madya K3 Konstruksi. Namun rujukan inti K3 (UU 1/1970, PP 50/2012, Permenaker/PUPR) tidak ada dan sertifikasi tidak disebut spesifik (SIO). Anchor 75.",
+    "tanggap_darurat": "Ada rencana gawat darurat, flowchart kecelakaan ringan/berat/meninggal dan kebakaran, struktur tim darurat (kebakaran, P3K) bernama, APAR, P3K, rujukan klinik/RS, pelatihan first aid, fire fighting, drill evakuasi ke muster point. Kekurangan: tidak ada daftar nomor kontak darurat nyata dan sebagian skenario generik. Anchor 75."
+  },
+  "text_quality": "baik",
+  "overall_note": "HSE Plan RK3K proyek konstruksi TPI yang lengkap secara struktur dan sebagian besar berupa teks standar. Bahaya dan pengendalian generik tanpa penilaian risiko terukur; tanggap darurat dan kompetensi cukup baik. Teks ekstraksi sedikit terfragmentasi di beberapa baris tetapi isi dapat dipahami."
+}

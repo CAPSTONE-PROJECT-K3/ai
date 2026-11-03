@@ -1,0 +1,52 @@
+{
+  "file_name": "jsa_test_009__jsa-gathering-station-2-.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 75,
+    "pengendalian_risiko_apd": 100,
+    "kepatuhan_regulasi_standar": 50,
+    "tanggap_darurat": 50
+  },
+  "elements_found": [
+    "identitas pekerjaan",
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "penanggung jawab atau pelaksana pekerjaan",
+    "tanda tangan/persetujuan"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 2, "quote": "JOB(Pekerjaan) | Installasi&Commissioning1UnitOilCather PumpRPTypeSCE | SUPERVISOR:(Pengawas) | RandySeptai dy"},
+      {"page": 7, "quote": "PELAKSANA PEKERJAAN"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 3, "quote": "Tersengat aliran listrik dari jalur kabel . powerexistingyangkebetulanmelintasi jalurpenggalianbaru"},
+      {"page": 7, "quote": "BahayakebocoranMinyaakibatover pressurepadadischargeline"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 5, "quote": "De-energized atau disconnect dari sumber power (Source)Pastikanaliranlistriksudahdimatikan sebelum melakukanterminasikabel(jika memungkinkan pasang LOTO)"},
+      {"page": 2, "quote": "Pastikan tambahan Spark arrestor pada , mufflertelah terpasang"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 3, "quote": "adalahpersonnel yangberkompetendenganpekerjaanlistrikdan"}
+    ],
+    "tanggap_darurat": [
+      {"page": 1, "quote": "Memastikan lokasi Muster point dan . memperhatikantandaarahevakuasimenuju musterpointterdekatdanteraman"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/7 elemen ada: header (pekerjaan, lokasi, tanggal 27 Agustus 2016), langkah kerja 1-9, bahaya, rekomendasi prosedur, daftar APD, kolom penanggung jawab (Pengawas PTLI) dan blok tanda tangan pelaksana/pengawas/pemilik aset (kosong tetapi tersedia).",
+    "identifikasi_bahaya_risiko": "Bahaya spesifik di hampir semua langkah (sengatan listrik pada kabel eksisting, percikan api exhaust, iritasi sikagrout, terjepit, terpeleset tumpahan minyak, kebocoran over pressure). Ada kolom tingkat risiko tetapi semua bernilai M (tidak membedakan) dan tidak ada risiko sisa. Sesuai anchor 75.",
+    "pengendalian_risiko_apd": "Pengendalian spesifik di setiap bahaya, memakai rekayasa (spark arrestor, safety guard poros, hydraulic jack), administratif (koordinasi facility owner, MSDS, hanya personel diizinkan, LOTO/de-energize) dan APD spesifik (dust masker, rubber gloves, safety glasses, cotton gloves). Sesuai anchor 100.",
+    "kepatuhan_regulasi_standar": "Tidak ada rujukan regulasi/standar spesifik. Hanya persyaratan umum kompetensi (personel kompeten pekerjaan listrik), kepatuhan aturan area Loading Terminal, MSDS. Sesuai anchor 50.",
+    "tanggap_darurat": "Hanya beberapa elemen: lokasi muster point dan tanda evakuasi, penanganan tumpahan dengan oil spill absorbent, FIRE EXTINGUISHER pada daftar APD; tidak ada prosedur darurat, kontak, atau rescue. Sesuai anchor 50."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "JSA instalasi pompa di gathering station dengan langkah dan pengendalian cukup rinci dan spesifik, namun tidak ada rujukan regulasi dan aspek darurat minim. Teks ekstraksi kehilangan spasi antar kata tetapi isi masih bisa dipahami."
+}

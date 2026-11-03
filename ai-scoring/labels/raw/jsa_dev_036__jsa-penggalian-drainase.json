@@ -1,0 +1,90 @@
+{
+  "file_name": "jsa_dev_036__jsa-penggalian-drainase.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 50,
+    "kepatuhan_regulasi_standar": 25,
+    "tanggap_darurat": 0
+  },
+  "elements_found": [
+    "identitas pekerjaan",
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "penanggung jawab atau pelaksana pekerjaan",
+    "tanda tangan/persetujuan"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {
+        "page": 1,
+        "quote": "JOB SAFETY ANALYSIS (JSA)"
+      },
+      {
+        "page": 1,
+        "quote": "JSA No. 001"
+      },
+      {
+        "page": 1,
+        "quote": "ANALISA OLEH : Ridwan Arifin"
+      },
+      {
+        "page": 1,
+        "quote": "DIKETAHUI OLEH : Budi Santoso"
+      },
+      {
+        "page": 1,
+        "quote": "PERSONAL PROTECTIVE EQUIPMENT"
+      }
+    ],
+    "identifikasi_bahaya_risiko": [
+      {
+        "page": 2,
+        "quote": "Terkena Kabel yang ada di dalam tanah (Tersengat Listrik)"
+      },
+      {
+        "page": 2,
+        "quote": "Jatuh Didalam Lubang Galian"
+      },
+      {
+        "page": 5,
+        "quote": "Tertusuk besi tajam"
+      }
+    ],
+    "pengendalian_risiko_apd": [
+      {
+        "page": 1,
+        "quote": "Inspeksi alat yang digunakan"
+      },
+      {
+        "page": 2,
+        "quote": "Memberikan Urugan Pasir pada"
+      },
+      {
+        "page": 2,
+        "quote": "Selalu Menggunakan Safety Glass, dan"
+      }
+    ],
+    "kepatuhan_regulasi_standar": [
+      {
+        "page": 1,
+        "quote": "General Work Permit,"
+      }
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/7 elemen ada: judul, nomor JSA 001 dan tanggal, tiga langkah (persiapan, barikade, penggalian), bahaya, rekomendasi tindakan, APD, pelaksana/supervisor, dan kolom Analisa/Diperiksa/Diketahui oleh. Lampiran JSA 002 pengecoran lantai ikut dihitung sebagai bukti tambahan.",
+    "identifikasi_bahaya_risiko": "Bahaya spesifik per langkah (kabel tanah, jatuh ke lubang galian, mata terkena pasir), tetapi tidak ada kolom atau nilai penilaian tingkat risiko sama sekali, dan tidak ada risiko sisa. Sesuai anchor 50.",
+    "pengendalian_risiko_apd": "Pengendalian ada per langkah (teknik angkat maks 25 kg, jarak antar penggali, urugan pasir, inspeksi alat), tetapi banyak bahaya penggalian utama (kabel dalam tanah, jatuh ke lubang, tertimpa) tidak punya kontrol spesifik. APD hanya daftar umum dan 'APD yang disebutkan di atas'. Tidak ada pengendalian rekayasa (shoring/sloping).",
+    "kepatuhan_regulasi_standar": "Hanya menyebut 'General Work Permit' sekilas sebagai dokumen yang dibutuhkan, tanpa regulasi, standar, atau persyaratan kompetensi personel/alat.",
+    "tanggap_darurat": "Tidak ada instruksi darurat, kontak darurat, APAR, P3K, atau titik kumpul."
+  },
+  "text_quality": "baik",
+  "overall_note": "JSA galian drainase (plus lampiran pengecoran lantai) lengkap secara struktur tetapi tanpa penilaian risiko, pengendalian bahaya galian utama tipis, tanpa rujukan regulasi, dan tanpa tanggap darurat."
+}

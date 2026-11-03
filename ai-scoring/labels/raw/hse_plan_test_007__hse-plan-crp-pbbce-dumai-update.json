@@ -1,0 +1,73 @@
+{
+  "file_name": "hse_plan_test_007__hse-plan-crp-pbbce-dumai-update.pdf",
+  "category": "hse_plan",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 75,
+    "tanggap_darurat": 75
+  },
+  "elements_found": [
+    "Identitas proyek/kontraktor dan ruang lingkup pekerjaan",
+    "Kebijakan K3/HSE yang ditandatangani pimpinan",
+    "Organisasi K3 beserta tugas dan tanggung jawab",
+    "Identifikasi bahaya dan penilaian risiko (HIRADC/IBPR/HIRA)",
+    "Program K3 (induction, toolbox meeting, inspeksi, pelatihan)",
+    "APD dan peralatan keselamatan",
+    "Prosedur tanggap darurat",
+    "Pelaporan/investigasi insiden atau pemantauan kinerja K3 (KPI)"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 5, "quote": "PT Cipta Rupa Pertama adalah Perseroan Terbatas yang bergerak dalam bidang Chemical"},
+      {"page": 6, "quote": "Kami berkomitmen untuk menyediakan tempat kerja yang sehat dan aman bagi pekerja"},
+      {"page": 13, "quote": "4.2.1 Tugas dan tanggung jawab Manager Proyek"},
+      {"page": 36, "quote": "Penilaian Risiko merupakan hasil kali antara nilai frekuensi dengan nilai keparahan"},
+      {"page": 22, "quote": "Toolbox meeting akan dilakukan sebelum pekerjaan dimulai."},
+      {"page": 48, "quote": "Safety Belt/Body Harness | 4 | 4 | - | 4 set"},
+      {"page": 56, "quote": "8.1. Prosedur Tanggap Darurat"},
+      {"page": 56, "quote": "Mencatat setiap kecelakaan kerja dan pencemaran lingkungan yang"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 36, "quote": "Penilaian Risiko merupakan hasil kali antara nilai frekuensi dengan nilai keparahan"},
+      {"page": 40, "quote": "a. Dapatkah para karyawan kontak dengan :"},
+      {"page": 46, "quote": "APD dipilih berdasarkan hasil evaluasi bahaya di tempat kerja."},
+      {"page": 4, "quote": "Kategori Resiko : T (Tinggi)"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 34, "quote": "Eliminasi : dengan cara ini sumber bahaya yang dilakukan langsung dihilangkan"},
+      {"page": 47, "quote": "Sarung Tangan Karet, digunakan pada kegiatan menangani bahan kimia,"},
+      {"page": 55, "quote": "Surat Ijin Kerja Aman (SIKA)"},
+      {"page": 55, "quote": "Surat Ijin Kerja Ketinggian"},
+      {"page": 43, "quote": "LOTO harus dipasang oleh pekerja yg memiliki otoritas terhadap mesin/peralatan yang"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 99, "quote": "Undang- Undang Keselamatan Kerja No.1 Tahun 1970, Peraturan"},
+      {"page": 99, "quote": "Menteri Tenaga Kerja R.I. No. 05/ MEN/1996 tentang Sistem Manajemen"},
+      {"page": 67, "quote": "No. PER.15/MEN/VIII/2008 Lampiran II tentang isi kotak P3K disesuaikan dengan"},
+      {"page": 27, "quote": "Selain operator bersertifikat, tidak seorangpun diizinkan mengendarai forklift."},
+      {"page": 26, "quote": "Setiap alat berat harus memiliki sertifikat"}
+    ],
+    "tanggap_darurat": [
+      {"page": 58, "quote": "8.2.2. Kebakaran Dan Peledakan"},
+      {"page": 60, "quote": "Kemudian siramkan cairan oil spill dispersant untuk menguraikan"},
+      {"page": 63, "quote": "Mengaktifkan Tim Keadaan Darurat dengan segera jika terjadi keadaan gawat"},
+      {"page": 68, "quote": "RS Pertamina . Dumai | 0765 439200 -"},
+      {"page": 55, "quote": "APARjenis DryPowder 9 Kg | 6 pcs"},
+      {"page": 30, "quote": "TITIK BERKUMPUL AMAN SAAT"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "8/8 elemen (anchor 100). Identitas kontraktor, proyek, lingkup (hlm 1,4-5); kebijakan HSE (hlm 6; lampiran kebijakan hlm 108 kosong tetapi teks kebijakan ada, tanda tangan tidak dipersyaratkan); organisasi dan tugas tanggung jawab (hlm 13-16, bagan gambar); manajemen risiko dengan matriks dan JSA (hlm 31-41); program K3 (induksi, toolbox, safety talk, inspeksi, audit, pelatihan hlm 19-22, 92-102); APD dan alat keselamatan (hlm 46-50, 55); tanggap darurat (hlm 56-69); investigasi insiden, pelaporan, dan KPI (hlm 12 gambar tabel KPI, 56, 69-79).",
+    "identifikasi_bahaya_risiko": "Anchor 50. Ada metodologi: matriks risiko frekuensi x keparahan dengan parameter (hlm 36-37), daftar pertanyaan bahaya umum (listrik, tertimpa, terjatuh, terjepit, hlm 40-41), analisis bahaya per jenis APD (hlm 46-48), klasifikasi proyek berisiko tinggi, dan matriks APD per aktivitas (gambar hlm 50). Namun tidak ada identifikasi bahaya per langkah kerja proyek (scaffolding menggantung di bawah dermaga, bobok/chipping, grouting, pembesian, bekisting) dan tidak ada penilaian risiko terukur yang diterapkan pada pekerjaan ini. Bagian 5.2.2 hanya membahas potensi kebakaran umum (bahkan fasilitas nuklir, boiler). Form JSA hanya 'lampiran contoh' dan tidak disertakan. Bahaya khas kerja di atas air tidak diidentifikasi. Jadi generik, belum mencapai 75.",
+    "pengendalian_risiko_apd": "Anchor 75. Hierarki pengendalian dijelaskan (eliminasi, substitusi, rekayasa, administrasi, APD; hlm 34), APD spesifik per bahaya (kepala, mata/muka, telinga >85 dB, pernapasan, tangan per jenis sarung tangan, kaki, harness untuk kerja >1,8 m), matriks APD per aktivitas dan per peran (gambar hlm 49-50, scaffolding memakai fall arrester dan live jacket), izin kerja (SIKA, izin kerja ketinggian, izin kelistrikan), LOTO, kontrol akses, SOP alat (gerinda, bor, demolition hammer, scaffolding, kompresor 30 psi), standar alat berat/rigging, dan pengelolaan limbah spesifik proyek. Tidak 100 karena pengendalian tidak dipetakan per bahaya/langkah kerja (JSA tidak ada), serta kontrol bahaya khas dermaga (bekerja di atas air, penyelamatan jatuh/tenggelam, hot work di terminal BBM) tidak diuraikan; sebagian isi boilerplate umum dan MSDS ditulis 'tidak menggunakan bahan kimia berbahaya' meski ada grout Conbextra GP.",
+    "kepatuhan_regulasi_standar": "Anchor 75. Rujukan regulasi spesifik dengan nomor: UU No. 1 Tahun 1970, UU 13/2003, Permenaker 01/MEN/1980 (K3 konstruksi bangunan), Per 02/MEN/1982 (kualifikasi juru las), Per 01/MEN/1989 (kualifikasi operator kran), Permenaker 05/MEN/1996 (SMK3), PP 50/2012, PER.15/MEN/VIII/2008 (isi kotak P3K), ISRS, ANSI Z359/OSHA, serta aturan Pertamina. Persyaratan kompetensi ada (operator forklift bersertifikat, alat berat bersertifikat, derek oleh tenaga berkualifikasi, juru las, ahli scaffolding/kelistrikan) tetapi sebagian besar menyebut 'bersertifikat/berkualifikasi' tanpa nama sertifikat spesifik (SIO, Ahli K3), dan persyaratan petugas HSE hanya 'dasar pengetahuan'. Karena ragu antara 75 dan 100, dipilih 75.",
+    "tanggap_darurat": "Anchor 75. Ada prosedur (hlm 56-66): tim keadaan darurat dan organisasinya, tugas tiap peran (direktur, PM, HSE manager, officer, site manager), pelatihan dan evaluasi simulasi, penanggulangan kebocoran, kebakaran/ledakan beserta klasifikasi api, tumpahan minyak (oil boom, dispersant, absorbent), kerusuhan, ancaman bom, gempa, serta P3K. Sarana: kontak RS/damkar/polisi dengan nomor telepon (hlm 68-69), APAR DCP 9 kg 6 pcs, kotak P3K, fire blanket, oil spill dispersant, rambu titik berkumpul. Skenario sebagian relevan (kebakaran dan tumpahan minyak di dermaga BBM) tetapi banyak yang generik (kerusuhan, bom), dan tidak ada rescue plan untuk jatuh/tenggelam saat kerja scaffolding di atas air serta tidak ada jalur evakuasi spesifik lokasi."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "HSE Plan 121 halaman untuk perbaikan struktur dermaga PBBCE Dumai; semua 8 elemen ada dan regulasi serta tanggap darurat cukup kuat, tetapi identifikasi bahaya hanya berupa metodologi generik tanpa HIRA/JSA spesifik pekerjaan. Teks sebagian rusak (tabel KPI, matriks APD, bagan organisasi, dan lampiran berupa gambar tidak terekstrak; sebagian tabel tergabung), isi gambar dibaca dari PDF."
+}

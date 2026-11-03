@@ -1,0 +1,110 @@
+{
+  "file_name": "jsa_dev_003__52-jsa-pengecatan-dinding.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 75,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 50,
+    "tanggap_darurat": 0
+  },
+  "elements_found": [
+    "identitas pekerjaan",
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "penanggung jawab atau pelaksana pekerjaan",
+    "tanda tangan/persetujuan"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {
+        "page": 1,
+        "quote": "Company&Project (Perusahaan&Proyek)"
+      },
+      {
+        "page": 2,
+        "quote": "Pengecatan Dinding"
+      },
+      {
+        "page": 1,
+        "quote": "EkamatraMultki PT arya . | DepanGedung"
+      },
+      {
+        "page": 3,
+        "quote": "RECOMMENDEDACTION (REKOMENDASI) | RRL (STR) | RESPONSIBLE"
+      },
+      {
+        "page": 4,
+        "quote": "Pemasanganscafoldingyang standardandidirikanpada strukturyangkokoh"
+      },
+      {
+        "page": 2,
+        "quote": "Approved by ( Disetujui oleh ) :"
+      },
+      {
+        "page": 5,
+        "quote": "Signature"
+      }
+    ],
+    "identifikasi_bahaya_risiko": [
+      {
+        "page": 1,
+        "quote": "Low(Rendah) Middle(Sedang) High(Tingi) Ekstreme(SangatTingi)"
+      },
+      {
+        "page": 3,
+        "quote": "Cideraringan patah , tulang cideraberat , | D | 3 | M"
+      },
+      {
+        "page": 3,
+        "quote": "Tersandung material , terjatuh manual , handling | Cideraringan , LBP/nyeribagian tubuh kerusakan , material | E | 2 | L"
+      },
+      {
+        "page": 3,
+        "quote": "RECOMMENDEDACTION (REKOMENDASI) | RRL (STR) | RESPONSIBLE"
+      }
+    ],
+    "pengendalian_risiko_apd": [
+      {
+        "page": 3,
+        "quote": "pemasangandilakukanoleh orangyangkompeten"
+      },
+      {
+        "page": 4,
+        "quote": "Pemasanganscafoldingyang standardandidirikanpada strukturyangkokoh"
+      },
+      {
+        "page": 4,
+        "quote": "dilakukanolehtenagaahliatau"
+      },
+      {
+        "page": 3,
+        "quote": "gunakan , APDlengkap(bodyharness"
+      }
+    ],
+    "kepatuhan_regulasi_standar": [
+      {
+        "page": 3,
+        "quote": "pemasangandilakukanoleh orangyangkompeten"
+      },
+      {
+        "page": 4,
+        "quote": "dilakukanolehtenagaahliatau"
+      }
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/7 elemen ada: judul pekerjaan Pengecatan Dinding, perusahaan PT Ekamatra Multikarya, lokasi Depan Gedung, 4 langkah (transfer material, pendirian scaffolding, pengecatan dinding, housekeeping), bahaya, rekomendasi tindakan, APD di kolom rekomendasi, kolom Responsible/Accountable, serta Analisa/Dikaji ulang/Disetujui oleh dan kolom Signature (kosong). JSEA No dan tanggal kosong tetapi nama pekerjaan dan lokasi ada. Teks ekstraksi sangat terpecah (tile halaman), PDF dibuka dan dirakit untuk verifikasi.",
+    "identifikasi_bahaya_risiko": "Ada matriks risiko (Chance A-E x Consequence 1-5, level L/M/H/E) dan tiap langkah punya Chance, Cons, RL, serta risiko sisa (RRL). Bahaya spesifik per langkah (jatuh dari ketinggian, scaffolding rubuh, tertimpa, tergores tepian plafond). Dikurangi dari 100: bahaya kimia/uap cat dan percikan mata, yang merupakan bahaya utama pengecatan, tidak teridentifikasi, dan bahaya listrik/kebakaran tidak disebut. Anchor 75.",
+    "pengendalian_risiko_apd": "Kontrol spesifik untuk bahaya utama (scaffolding standar di struktur kokoh dan stabil, inspeksi oleh tenaga ahli/kompeten, cek peralatan dan kondisi fit, alat bantu angkat, 5R) dengan kombinasi rekayasa, administratif, dan APD (body harness, helm, sepatu, sarung tangan, masker). Belum 100 karena APD sama di semua langkah, bahaya material jatuh dan tergores plafond tidak punya kontrol spesifik, tidak ada izin kerja ketinggian, dan tidak ada kontrol bahan kimia cat.",
+    "kepatuhan_regulasi_standar": "Hanya pernyataan umum: pemasangan scaffolding oleh orang kompeten dan inspeksi oleh tenaga ahli/kompeten, tanpa sertifikasi atau regulasi spesifik. Kolom 'SOP yang terkait' pada form tidak diisi. Anchor 50.",
+    "tanggap_darurat": "Tidak ada prosedur darurat, kontak, APAR, P3K, rescue plan ketinggian, atau titik kumpul. Kolom Consulted/Inform di form hanya rantai eskalasi umum 'bila terjadi permasalahan', bukan aspek tanggap darurat."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "JSA Danone-Aqua untuk pengecatan dinding satu-satunya dokumen dengan matriks risiko dan risiko sisa, namun bahaya kimia cat tidak teridentifikasi dan tidak ada tanggap darurat maupun regulasi spesifik. Teks ekstraksi terfragmentasi, isi diverifikasi dengan PDF."
+}

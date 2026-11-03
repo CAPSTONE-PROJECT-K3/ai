@@ -1,0 +1,60 @@
+{
+  "file_name": "jsa_dev_031__jsa-pemasangan-panel.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 50,
+    "kepatuhan_regulasi_standar": 25,
+    "tanggap_darurat": 0
+  },
+  "elements_found": [
+    "identitas pekerjaan",
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "penanggung jawab/pelaksana",
+    "tanda tangan/persetujuan"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {
+        "page": 1,
+        "quote": "Pekerjaan | :PemasanganPanelMV"
+      },
+      {
+        "page": 1,
+        "quote": "SafetyHelmet"
+      },
+      {
+        "page": 1,
+        "quote": "DibuatOleh: | Diperiksa: Disetujui:"
+      }
+    ],
+    "identifikasi_bahaya_risiko": [
+      {
+        "page": 1,
+        "quote": "Terjatuh ,terantuk ,tersengat aliran listrik"
+      }
+    ],
+    "pengendalian_risiko_apd": [
+      {
+        "page": 1,
+        "quote": "-Pasang police line untuk menandakan area yang akan dikerjakan dan mencegah orang lewat di area kerja"
+      }
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/7 elemen: identitas (pekerjaan, lokasi GI Koto Panjang, tanggal, No Dok FR-PDG-K3-25), 4 langkah, potensi bahaya, prosedur bekerja aman, daftar APD (safety helmet, safety shoes, uniform, glasses), pengawas pekerjaan/K3/penanggung jawab, dan blok tanda tangan (Dibuat/Diperiksa/Disetujui, satu terisi). Skor 100.",
+    "identifikasi_bahaya_risiko": "Bahaya utama kelistrikan (tersengat listrik tegangan tinggi) tercakup, tetapi kalimat bahaya 'terjatuh, terantuk, tersengat aliran listrik tegangan tinggi' diulang hampir sama di langkah 1-3; bahaya tertimpa/terjepit panel berat dan ergonomi tidak ada. Tidak ada penilaian tingkat risiko atau risiko sisa. Anchor 50.",
+    "pengendalian_risiko_apd": "Ada prosedur kerja aman (police line, cek hand pallet, pelat penutup lubang, atur posisi sesuai layout, bersihkan debu), tetapi banyak yang berupa langkah kerja dan generik ('selalu memakai APD standart', 'hati-hati'). Pengendalian bahaya listrik tegangan tinggi tidak spesifik (tanpa LOTO/jarak aman/PTW; formulir menyatakan tidak perlu pemadaman) dan APD tidak mencakup sarung tangan isolasi. Anchor 50.",
+    "kepatuhan_regulasi_standar": "Tidak ada rujukan regulasi/standar maupun kompetensi/sertifikasi personel. Hanya header Sistem Manajemen K3 PT PLN dengan nomor formulir, 'APD standart', dan 'layout approved' yang disebut sekilas. Anchor 25.",
+    "tanggap_darurat": "Tidak ada aspek tanggap darurat (tidak ada APAR, P3K, kontak darurat, evakuasi, atau tindakan saat tersengat listrik). Skor 0."
+  },
+  "text_quality": "baik",
+  "overall_note": "Formulir JSA PLN pemasangan panel MV lengkap secara struktur (7/7) dengan daftar APD, tetapi bahaya berulang tanpa penilaian risiko, pengendalian bahaya listrik tidak spesifik, tanpa regulasi, dan tanpa tanggap darurat. Teks terbaca meski sebagian spasi hilang."
+}

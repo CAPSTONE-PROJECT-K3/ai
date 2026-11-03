@@ -1,0 +1,60 @@
+{
+  "file_name": "hse_plan_test_009__pra-rk3k-irigasi-salimbatu.pdf",
+  "category": "hse_plan",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 50,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 75,
+    "tanggap_darurat": 25
+  },
+  "elements_found": [
+    "identitas proyek/kontraktor dan ruang lingkup pekerjaan",
+    "kebijakan K3/HSE",
+    "organisasi K3 beserta tugas dan tanggung jawab",
+    "identifikasi bahaya dan penilaian risiko",
+    "program K3",
+    "APD dan peralatan keselamatan"
+  ],
+  "elements_missing": [
+    "prosedur tanggap darurat",
+    "pelaporan/investigasi insiden atau pemantauan kinerja K3"
+  ],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "CV. NUR MEGA JAYA"},
+      {"page": 1, "quote": "P R A - R K 3 K P e m b a n g u n a n K a n a l d i S a l i m b a t u"},
+      {"page": 2, "quote": "MUHAMMAD ERWIN"},
+      {"page": 3, "quote": "IDENTIFIKASI BAHAYA DAN PENGENDALIAN RESIKO"},
+      {"page": 6, "quote": "Program K3"},
+      {"page": 6, "quote": "Sabuk pengaman (untuk pekerja ditempat yang tinggi)"},
+      {"page": 7, "quote": "Organisasi K3"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 3, "quote": "Dump Truck terguling -->luka"},
+      {"page": 3, "quote": "Tertimbun bahan galian --> luka berat"},
+      {"page": 4, "quote": "Bahayadaripecahanlapisan"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 3, "quote": "Memasang rambu-rambu pada lokasi"},
+      {"page": 3, "quote": "Semua gigi rantai -rantai dan roda"},
+      {"page": 4, "quote": "Dihubungkanketanah(earthed)"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 5, "quote": "UU No. 1 Tahun 1970 tentang keselamatan kerja"},
+      {"page": 5, "quote": "Keputusan Menteri Tenaga Kerja RI Nomor kep- 187/Men1999 Tentang pengendalian bahan"},
+      {"page": 5, "quote": "Permen PU No.9 /PRT/M/2008 tentang pedoman sistem manajemen keselamatan Kerja"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "6/8. Ada nama CV dan pekerjaan (pembangunan kanal Salimbatu, tertulis di footer), kebijakan K3 bertanda tangan Direktur, bagan organisasi K3 (penanggung jawab, P3K, kebakaran, emergency tanpa uraian tugas), tabel identifikasi bahaya dan pengendalian per pekerjaan, bagian Program K3 (bendera, sign board, slogan, pamflet), sarana APD. Tidak ada prosedur tanggap darurat dan tidak ada pelaporan insiden atau KPI (hanya sasaran umum tanpa ukuran). Skor 50.",
+    "identifikasi_bahaya_risiko": "Bahaya per jenis pekerjaan spesifik (dump truck terguling, tertimbun galian, concrete mixer, vibrator listrik, pancang kayu ulin dan pengawet creosote, tertabrak saat pengukuran) tetapi tidak ada penilaian tingkat risiko sama sekali (tanpa matriks, nilai, atau risiko sisa). Anchor 50.",
+    "pengendalian_risiko_apd": "Pengendalian spesifik untuk sebagian besar bahaya pekerjaan beton dan pancang (pelindung gigi rantai, pagar pengaman penyangga mixer, penguncian sumber tenaga, grounding dan isolasi vibrator, tali pengarah, rel pengarah) dan pengukuran (rambu, petugas bendera), ditambah APD. Pekerjaan tanah dan plesteran hanya APD dan rambu atau instruksi generik; tidak ada PTW. Anchor 75.",
+    "kepatuhan_regulasi_standar": "Daftar regulasi dengan nomor (UU 1/1970, UU 18/1999, Kepmenaker 51/1999 dan 187/1999, SE Binawas SE.05/BW/1997, PER.05/MEN/1996, Permen PU 9/PRT/M/2008, OHSAS 18001). Kompetensi hanya umum ('tenaga terampil dan berpengalaman', 'ahli dan berpengalaman'), tanpa sertifikasi spesifik. Anchor 75.",
+    "tanggap_darurat": "Hanya disebut sekilas: obat-obatan P3K, pelampung renang, kotak organisasi P3K/Kebakaran/Emergency tanpa isi, rambu bahaya api. Tidak ada prosedur, kontak, APAR, titik kumpul, atau skenario. Anchor 25."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "Pra-RK3K berbasis templat umum (mirip dokumen kontraktor lain) untuk pekerjaan kanal: bahaya dan pengendalian per pekerjaan cukup spesifik dan regulasi bernomor, tetapi tanpa penilaian risiko dan tanggap darurat hanya disebut sekilas."
+}

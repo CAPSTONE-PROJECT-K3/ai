@@ -1,0 +1,97 @@
+file_name,split,category,kelengkapan_dokumen,identifikasi_bahaya_risiko,pengendalian_risiko_apd,kepatuhan_regulasi_standar,tanggap_darurat,weighted_score,recommendation_level,text_quality,labeler
+jsa_dev_001__027jsa-hydrotest-rev.pdf,dev,jsa,100,100,100,75,25,85.0,QUALIFIED,sebagian rusak,claude-sonnet-subagent
+jsa_dev_002__1-jsa-install-scaffolding.pdf,dev,jsa,100,50,75,75,25,66.25,CONDITIONAL,sebagian rusak,claude-sonnet-subagent
+jsa_dev_003__52-jsa-pengecatan-dinding.pdf,dev,jsa,100,75,75,50,0,65.0,CONDITIONAL,sebagian rusak,claude-sonnet-subagent
+jsa_dev_004__form-jsa-penggalian.pdf,dev,jsa,100,50,75,75,0,62.5,CONDITIONAL,rusak,claude-sonnet-subagent
+jsa_dev_005.pdf,dev,jsa,75,50,75,75,50,65.0,CONDITIONAL,sebagian rusak,claude-sonnet-subagent
+jsa_dev_006__jsa-004-pemancangan.pdf,dev,jsa,100,50,75,75,0,62.5,CONDITIONAL,sebagian rusak,claude-sonnet-subagent
+jsa_dev_007__jsa-011-pemasangan-sirtu.pdf,dev,jsa,100,50,75,50,25,62.5,CONDITIONAL,sebagian rusak,claude-sonnet-subagent
+jsa_dev_008__jsa-034-pemasangan-scaffolding-9.pdf,dev,jsa,100,50,100,50,0,65.0,CONDITIONAL,baik,claude-sonnet-subagent
+jsa_dev_009__jsa-2-4.pdf,dev,jsa,100,50,75,75,25,66.25,CONDITIONAL,sebagian rusak,claude-sonnet-subagent
+jsa_dev_010__jsa-amp-hira-loading-amp-unloading-kereta.pdf,dev,jsa,100,75,75,75,0,68.75,CONDITIONAL,sebagian rusak,claude-sonnet-subagent
+jsa_dev_011__jsa-bongkar-1-ton.pdf,dev,jsa,100,50,50,0,25,48.75,REJECTED,sebagian rusak,claude-sonnet-subagent
+jsa_dev_012__jsa-drainase.pdf,dev,jsa,100,50,50,25,25,52.5,CONDITIONAL,baik,claude-sonnet-subagent
+jsa_dev_013__jsa-fabrikasi-stairway.pdf,dev,jsa,100,100,75,75,25,78.75,QUALIFIED,sebagian rusak,claude-sonnet-subagent
+jsa_dev_014__jsa-fabrikasi-support.pdf,dev,jsa,100,50,75,50,25,62.5,CONDITIONAL,baik,claude-sonnet-subagent
+jsa_dev_015__jsa-galian.pdf,dev,jsa,75,50,75,75,0,57.5,CONDITIONAL,sebagian rusak,claude-sonnet-subagent
+jsa_dev_016__jsa-hira-cleaning-servis.pdf,dev,jsa,100,100,75,75,0,75.0,QUALIFIED,sebagian rusak,claude-sonnet-subagent
+jsa_dev_017__jsa-hot-work-in-confined-spaces.pdf,dev,jsa,100,100,75,75,25,78.75,QUALIFIED,sebagian rusak,claude-sonnet-subagent
+jsa_dev_018__jsa-instalasi-overhead-crane-station-dumai-dan-station-duri.pdf,dev,jsa,100,75,75,50,25,68.75,CONDITIONAL,sebagian rusak,claude-sonnet-subagent
+jsa_dev_019__jsa-install-grounding-rod.pdf,dev,jsa,100,75,75,50,0,65.0,CONDITIONAL,sebagian rusak,claude-sonnet-subagent
+jsa_dev_020__jsa-install-orifice.pdf,dev,jsa,100,50,50,25,25,52.5,CONDITIONAL,sebagian rusak,claude-sonnet-subagent
+jsa_dev_021__jsa-install-pipe-rack.pdf,dev,jsa,100,50,75,75,25,66.25,CONDITIONAL,sebagian rusak,claude-sonnet-subagent
+jsa_dev_022__jsa-install-shelter.pdf,dev,jsa,100,75,75,75,25,72.5,CONDITIONAL,sebagian rusak,claude-sonnet-subagent
+jsa_dev_023__jsa-land-clearing-area.pdf,dev,jsa,100,75,75,50,25,68.75,CONDITIONAL,sebagian rusak,claude-sonnet-subagent
+jsa_dev_024__jsa-loading-unloading-pondasi.pdf,dev,jsa,100,100,100,75,75,92.5,QUALIFIED,sebagian rusak,claude-sonnet-subagent
+jsa_dev_025__jsa-pekerjaan-pengeboran-rev-0.pdf,dev,jsa,100,50,50,50,25,56.25,CONDITIONAL,sebagian rusak,claude-sonnet-subagent
+jsa_dev_026__jsa-pemancangan-darat.pdf,dev,jsa,100,50,75,75,75,73.75,CONDITIONAL,sebagian rusak,claude-sonnet-subagent
+jsa_dev_027__jsa-pemancangan-hspd.pdf,dev,jsa,100,50,75,25,25,58.75,CONDITIONAL,sebagian rusak,claude-sonnet-subagent
+jsa_dev_028__jsa-pemancangan-hspd-3.pdf,dev,jsa,100,50,75,50,50,66.25,CONDITIONAL,sebagian rusak,claude-sonnet-subagent
+jsa_dev_029__jsa-pemancangan-rev001.pdf,dev,jsa,100,50,75,75,25,66.25,CONDITIONAL,sebagian rusak,claude-sonnet-subagent
+jsa_dev_030__jsa-pemasangan-instalasi-ipal-.pdf,dev,jsa,100,50,75,50,25,62.5,CONDITIONAL,sebagian rusak,claude-sonnet-subagent
+jsa_dev_031__jsa-pemasangan-panel.pdf,dev,jsa,100,50,50,25,0,48.75,REJECTED,baik,claude-sonnet-subagent
+jsa_dev_032__jsa-pemasangan-tiang-beton-listrik.pdf,dev,jsa,100,75,75,75,50,76.25,QUALIFIED,baik,claude-sonnet-subagent
+jsa_dev_033__jsa-pengelasan-14.pdf,dev,jsa,100,75,75,75,25,72.5,CONDITIONAL,sebagian rusak,claude-sonnet-subagent
+jsa_dev_034__jsa-pengelasan-diatas-scaffolding.pdf,dev,jsa,100,50,75,50,25,62.5,CONDITIONAL,rusak,claude-sonnet-subagent
+jsa_dev_035__jsa-penggalian.pdf,dev,jsa,100,50,75,50,50,66.25,CONDITIONAL,sebagian rusak,claude-sonnet-subagent
+jsa_dev_036__jsa-penggalian-drainase.pdf,dev,jsa,100,50,50,25,0,48.75,REJECTED,baik,claude-sonnet-subagent
+jsa_dev_037__jsa-pondasi.pdf,dev,jsa,100,50,75,0,0,51.25,CONDITIONAL,sebagian rusak,claude-sonnet-subagent
+jsa_dev_038__jsa-scaffolding-7.pdf,dev,jsa,100,50,75,75,50,70.0,CONDITIONAL,sebagian rusak,claude-sonnet-subagent
+jsa_dev_039__jsa-scaffolding-perancah.pdf,dev,jsa,75,50,75,50,0,53.75,CONDITIONAL,sebagian rusak,claude-sonnet-subagent
+jsa_dev_040__jsa-uphk-crane-50-ton.pdf,dev,jsa,100,50,25,25,0,42.5,REJECTED,sebagian rusak,claude-sonnet-subagent
+jsa_test_001__03-jsa-pekerjaan-bekisting-balok-dan-pelat-lantai.pdf,test,jsa,100,50,50,50,0,52.5,CONDITIONAL,sebagian rusak,claude-sonnet-subagent
+jsa_test_002__form-jsa-4.pdf,test,jsa,100,50,50,25,25,52.5,CONDITIONAL,sebagian rusak,claude-sonnet-subagent
+jsa_test_003__jsa-assembly-pc2000-bnt-rev.pdf,test,jsa,100,50,75,75,25,66.25,CONDITIONAL,sebagian rusak,claude-sonnet-subagent
+jsa_test_004__jsa-bongkar-bop.pdf,test,jsa,100,50,75,50,25,62.5,CONDITIONAL,baik,claude-sonnet-subagent
+jsa_test_005__jsa-bongkar-tiang-pju.pdf,test,jsa,100,50,75,75,0,62.5,CONDITIONAL,sebagian rusak,claude-sonnet-subagent
+jsa_test_006__jsa-esdv-makassar-rev3.pdf,test,jsa,100,50,100,75,50,76.25,QUALIFIED,sebagian rusak,claude-sonnet-subagent
+jsa_test_007__jsa-fabrikasi.pdf,test,jsa,75,50,75,25,25,53.75,CONDITIONAL,sebagian rusak,claude-sonnet-subagent
+jsa_test_008__jsa-galian-3.pdf,test,jsa,100,50,75,75,25,66.25,CONDITIONAL,sebagian rusak,claude-sonnet-subagent
+jsa_test_009__jsa-gathering-station-2-.pdf,test,jsa,100,75,100,50,50,78.75,QUALIFIED,sebagian rusak,claude-sonnet-subagent
+jsa_test_010__jsa-golden-joint-2.pdf,test,jsa,100,50,75,50,50,66.25,CONDITIONAL,baik,claude-sonnet-subagent
+jsa_test_011__jsa-install-squer-tank200bbls.pdf,test,jsa,100,50,50,25,50,56.25,CONDITIONAL,sebagian rusak,claude-sonnet-subagent
+jsa_test_012__jsa-land-clearing.pdf,test,jsa,100,50,75,50,0,58.75,CONDITIONAL,baik,claude-sonnet-subagent
+jsa_test_013__jsa-pemasangan-gantry-crane.pdf,test,jsa,100,50,75,75,25,66.25,CONDITIONAL,sebagian rusak,claude-sonnet-subagent
+jsa_test_014__jsa-pemasangan-oil-boom.pdf,test,jsa,100,50,75,50,50,66.25,CONDITIONAL,baik,claude-sonnet-subagent
+jsa_test_015__jsa-pengecoran-17.pdf,test,jsa,100,50,75,25,0,55.0,CONDITIONAL,rusak,claude-sonnet-subagent
+jsa_test_016__jsa-pengecoran-menggunakan-excavator.pdf,test,jsa,100,50,75,50,25,62.5,CONDITIONAL,sebagian rusak,claude-sonnet-subagent
+jsa_test_017__jsa-pengecoran-pondasi-2.pdf,test,jsa,100,50,50,25,25,52.5,CONDITIONAL,baik,claude-sonnet-subagent
+jsa_test_018__jsa-pengelasan.pdf,test,jsa,75,75,75,50,50,67.5,CONDITIONAL,sebagian rusak,claude-sonnet-subagent
+jsa_test_019__jsa-pengelasan-2.pdf,test,jsa,75,50,50,25,0,43.75,REJECTED,sebagian rusak,claude-sonnet-subagent
+jsa_test_020__jsa-penggalian-manual-dan-mekanis-2018.pdf,test,jsa,100,50,75,75,50,70.0,CONDITIONAL,sebagian rusak,claude-sonnet-subagent
+jsa_test_021__jsa-penggalian-tanah.pdf,test,jsa,100,75,75,75,0,68.75,CONDITIONAL,sebagian rusak,claude-sonnet-subagent
+jsa_test_022__jsa-truck-mixer.pdf,test,jsa,50,50,75,75,0,52.5,CONDITIONAL,baik,claude-sonnet-subagent
+hse_plan_dev_001__03-rkk-rencana-keselamatan-kerja.pdf,dev,hse_plan,100,75,50,100,50,73.75,CONDITIONAL,sebagian rusak,claude-sonnet-subagent
+hse_plan_dev_002__3e-rkk-rencana-keselamatan-kerja.pdf,dev,hse_plan,100,50,50,75,75,67.5,CONDITIONAL,sebagian rusak,claude-sonnet-subagent
+hse_plan_dev_003__dokumen-pra-rk3k.pdf,dev,hse_plan,50,50,50,75,25,50.0,CONDITIONAL,baik,claude-sonnet-subagent
+hse_plan_dev_004__dokumen-rk3k.pdf,dev,hse_plan,100,50,50,100,75,71.25,CONDITIONAL,sebagian rusak,claude-sonnet-subagent
+hse_plan_dev_005__draft-hsse-plan-rev-2-2019-rahma-mandiri.pdf,dev,hse_plan,75,50,75,50,50,61.25,CONDITIONAL,baik,claude-sonnet-subagent
+hse_plan_dev_006__hse-plan-8.pdf,dev,hse_plan,50,0,50,50,75,41.25,REJECTED,baik,claude-sonnet-subagent
+hse_plan_dev_007__hse-plan-k3-dyahpdf.pdf,dev,hse_plan,50,0,75,75,75,51.25,CONDITIONAL,baik,claude-sonnet-subagent
+hse_plan_dev_008__hse-plan-pekerjaan-pagar-pengaman-belakang-banua-patra-pertamina-ru-v-balikpapan.pdf,dev,hse_plan,100,50,75,50,75,70.0,CONDITIONAL,sebagian rusak,claude-sonnet-subagent
+hse_plan_dev_009__hse-plan-pt-amka-persero.pdf,dev,hse_plan,100,25,75,100,75,71.25,CONDITIONAL,sebagian rusak,claude-sonnet-subagent
+hse_plan_dev_010__hse-plan-pt-bgm.pdf,dev,hse_plan,100,75,75,75,50,76.25,QUALIFIED,sebagian rusak,claude-sonnet-subagent
+hse_plan_dev_011__hse-plan-rencana-k3ll-pt-dian-bahari-sejati.pdf,dev,hse_plan,100,25,50,100,50,61.25,CONDITIONAL,baik,claude-sonnet-subagent
+hse_plan_dev_012__pra-rencana-keselamatan-dan-kesehatan-kerja-kontrak-pra-rk3k-.pdf,dev,hse_plan,50,50,75,75,25,56.25,CONDITIONAL,sebagian rusak,claude-sonnet-subagent
+hse_plan_dev_013__pra-rk3k-17.pdf,dev,hse_plan,75,50,50,100,50,62.5,CONDITIONAL,sebagian rusak,claude-sonnet-subagent
+hse_plan_dev_014__rencana-k3-7.pdf,dev,hse_plan,75,50,50,75,25,55.0,CONDITIONAL,sebagian rusak,claude-sonnet-subagent
+hse_plan_dev_015__rencana-keselamatan-kerja-rkk-4.pdf,dev,hse_plan,100,75,75,75,50,76.25,QUALIFIED,sebagian rusak,claude-sonnet-subagent
+hse_plan_dev_016__rencana-keselamatan-kerja-rkk-5.pdf,dev,hse_plan,50,50,50,100,25,53.75,CONDITIONAL,sebagian rusak,claude-sonnet-subagent
+hse_plan_dev_017__rencana-keselamatan-kerja-rkk-8.pdf,dev,hse_plan,100,50,50,75,75,67.5,CONDITIONAL,sebagian rusak,claude-sonnet-subagent
+hse_plan_dev_018__rencana-keselamatan-kesehatan-kerja-dan-lingkungan-rk3l.pdf,dev,hse_plan,75,0,50,50,50,42.5,REJECTED,baik,claude-sonnet-subagent
+hse_plan_dev_019__rencana-keselematan-kerja-rkk.pdf,dev,hse_plan,100,50,50,100,75,71.25,CONDITIONAL,sebagian rusak,claude-sonnet-subagent
+hse_plan_dev_020__rencana-keslamatan-konstruksi-rk3k.pdf,dev,hse_plan,75,25,50,100,50,56.25,CONDITIONAL,sebagian rusak,claude-sonnet-subagent
+hse_plan_dev_021__rk3k-22.pdf,dev,hse_plan,75,50,50,75,50,58.75,CONDITIONAL,sebagian rusak,claude-sonnet-subagent
+hse_plan_dev_022__rk3k-57.pdf,dev,hse_plan,100,75,50,100,75,77.5,QUALIFIED,sebagian rusak,claude-sonnet-subagent
+hse_plan_test_001__321728259-rencana-k3-proyek-konstruksi-rk3k-pdf.pdf,test,hse_plan,50,50,50,75,50,53.75,CONDITIONAL,sebagian rusak,claude-sonnet-subagent
+hse_plan_test_002__a-kebijakan-k3-rencana-keselamatan-dan-kesehatan-kerja-konstruksi-rk3k.pdf,test,hse_plan,100,25,50,75,75,61.25,CONDITIONAL,baik,claude-sonnet-subagent
+hse_plan_test_003__contoh-hse-plan-subcont-pdf.pdf,test,hse_plan,75,25,50,100,50,56.25,CONDITIONAL,baik,claude-sonnet-subagent
+hse_plan_test_004__hse-plan-15.pdf,test,hse_plan,50,25,50,50,50,43.75,REJECTED,sebagian rusak,claude-sonnet-subagent
+hse_plan_test_005__hse-plan-53.pdf,test,hse_plan,100,50,50,75,50,63.75,CONDITIONAL,sebagian rusak,claude-sonnet-subagent
+hse_plan_test_006__hse-plan-contractor-pertamina-ru-v-balikpapan.pdf,test,hse_plan,100,50,75,75,50,70.0,CONDITIONAL,baik,claude-sonnet-subagent
+hse_plan_test_007__hse-plan-crp-pbbce-dumai-update.pdf,test,hse_plan,100,50,75,75,75,73.75,CONDITIONAL,sebagian rusak,claude-sonnet-subagent
+hse_plan_test_008__pra-rencana-keselamatan-dan-kesehatan-kerja-kontrak.pdf,test,hse_plan,75,75,50,75,50,65.0,CONDITIONAL,baik,claude-sonnet-subagent
+hse_plan_test_009__pra-rk3k-irigasi-salimbatu.pdf,test,hse_plan,50,50,75,75,25,56.25,CONDITIONAL,sebagian rusak,claude-sonnet-subagent
+hse_plan_test_010__rk3k-10.pdf,test,hse_plan,75,50,50,100,50,62.5,CONDITIONAL,baik,claude-sonnet-subagent
+hse_plan_test_011__rk3k-40.pdf,test,hse_plan,50,50,50,75,25,50.0,CONDITIONAL,baik,claude-sonnet-subagent
+hse_plan_test_012__rk3k-konstruksi-waryory.pdf,test,hse_plan,100,75,50,100,50,73.75,CONDITIONAL,sebagian rusak,claude-sonnet-subagent

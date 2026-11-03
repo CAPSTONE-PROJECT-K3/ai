@@ -1,0 +1,61 @@
+{
+  "file_name": "jsa_dev_005.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 75,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 75,
+    "tanggap_darurat": 50
+  },
+  "elements_found": [
+    "Identitas pekerjaan (nama pekerjaan, lokasi, tanggal atau nomor dokumen)",
+    "Urutan langkah kerja",
+    "Potensi bahaya per langkah",
+    "Pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "Penanggung jawab atau pelaksana pekerjaan"
+  ],
+  "elements_missing": [
+    "Tanda tangan/persetujuan (disusun, diperiksa, disetujui)"
+  ],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "DATE: 9April2019"},
+      {"page": 1, "quote": "SEQUENCEOFBASICJOBSTEPS"},
+      {"page": 1, "quote": "PERSONALPROTECTIVEEQUIPMENT(PPE)NEEDEDTOPERFORMTHETASK"},
+      {"page": 1, "quote": "SUPERVISORCONTRACTOR: (PengawasKontraktor): Arifin Ayu"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 1, "quote": "2Tersengatlistrik"},
+      {"page": 2, "quote": "Platformjatuh forkliftmenubruk"},
+      {"page": 2, "quote": "terpapargaslas"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 1, "quote": "benar-benaraman/LOTObyFMC"},
+      {"page": 2, "quote": "Ijinkerjapanas(APAR air karunggoni)danijinkerjaketinggian"},
+      {"page": 12, "quote": "ijin kerja confinespace danhotpermit"},
+      {"page": 12, "quote": "saat menggunakan jack hammer maksimal 30 menit perorang/8"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 1, "quote": "Driver forklift memiliki SIO forklift"},
+      {"page": 8, "quote": "Ijinkerjaketinggianjikapekerjalebihdari12meter"}
+    ],
+    "tanggap_darurat": [
+      {"page": 14, "quote": "Rencanatni dakandarurat:AreaPekerjaan/Garden"},
+      {"page": 14, "quote": "Assembly Point 1 / 2"},
+      {"page": 14, "quote": "LokasiFireExtni guisher :AreaPekerjaan"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "6/7 elemen ada: judul pekerjaan (relokasi mesin ITP, volpak, dust collector, allfill), lokasi gedung insektisida dan fungisida, tanggal 9 April 2019; 56 langkah kerja; kolom potensi bahaya; kolom rekomendasi tindakan; daftar APD; supervisor kontraktor dan tim analisis. Tidak ada kolom tanda tangan/persetujuan (disusun/diperiksa/disetujui) sama sekali; kolom 'analysis performed by' hanya daftar nama. 6/7 = 75.",
+    "identifikasi_bahaya_risiko": "Bahaya spesifik per langkah dan mencakup bahaya utama (tersengat listrik, forklift menabrak, platform jatuh, jatuh dari ketinggian, terbakar saat hot work, ruang terbatas, kekurangan oksigen, paparan gas las). Namun tidak ada penilaian tingkat risiko (tidak ada matriks/nilai) dan tidak ada risiko sisa. Anchor 50 (tidak ada penilaian tingkat risiko). Beberapa baris bahaya generik atau berulang (PSSR: 'Semua temuan yang belum standar').",
+    "pengendalian_risiko_apd": "Sebagian besar bahaya punya pengendalian spesifik: LOTO, SIO forklift, jarak 1-3 meter dan pemandu forklift, support platform, barikade, izin kerja panas/ketinggian/ruang terbatas, line break, batas pemakaian jack hammer, APD spesifik (body harness, face shield, apron las, tyvek). Hierarki dipakai tidak konsisten; beberapa langkah hanya housekeeping atau 'gunakan APD sesuai standar' yang generik. Anchor 75.",
+    "kepatuhan_regulasi_standar": "Tidak ada rujukan UU/Permenaker/SNI/ISO. Persyaratan kompetensi spesifik hanya SIO forklift (diulang di banyak langkah), izin kerja ketinggian dan ruang terbatas, serta proses client (LOTO by FMC, PSSR). Salah satu sisi spesifik, yang lain tidak ada. Anchor 75.",
+    "tanggap_darurat": "Ada halaman Rencana Tindakan Darurat berisi assembly point 1/2, lokasi eye wash/safety shower, lokasi fire extinguisher, dan fire alarm box zona 2, serta APAR di izin kerja panas. Daftar nama kontraktor dan nomor ID card kosong. Tidak ada prosedur darurat, kontak darurat, atau skenario spesifik (misal rescue kerja ketinggian). Anchor 50 (beberapa elemen tanpa prosedur)."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "JSA besar (56 langkah) dengan bahaya dan pengendalian spesifik, tetapi tanpa penilaian tingkat risiko dan tanpa blok tanda tangan/persetujuan. Rujukan regulasi nyaris tidak ada. Halaman rencana darurat berisi titik kumpul dan fasilitas tetapi tanpa prosedur. Teks ekstraksi memiliki spasi yang menyatu dan halaman 14 acak, tetapi isi masih dapat dibaca (diverifikasi dari PDF halaman 1 dan 14)."
+}

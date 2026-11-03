@@ -1,0 +1,49 @@
+{
+  "file_name": "jsa_dev_004__form-jsa-penggalian.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 75,
+    "tanggap_darurat": 0
+  },
+  "elements_found": [
+    "identitas pekerjaan",
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "penanggung jawab atau pelaksana",
+    "tanda tangan/persetujuan"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "Job Safety Analysis ( JSA )"},
+      {"page": 3, "quote": "SHE Manager Konsorsium"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 1, "quote": "Terkena swing bucket"},
+      {"page": 2, "quote": "Dinding galian runtuh pekerja berpotensi tertimbun"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 2, "quote": "-Pasangsafetysign&Baricadedisekitar"},
+      {"page": 5, "quote": "pe and bench) sesuai dengan aturan keamanan penggalian;"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 4, "quote": "emiliki SIMSIA&SIO yangberlaku/valid"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/7 elemen ada: proyek, jenis pekerjaan, area kerja, tanggal 06 Maret 2018 dan No JSA; 7 langkah kerja; kolom risiko dan potensi bahaya; kolom Rekomendasi; checklist APD; pelaksana konsorsium dan pembuat; blok tanda tangan SHE PTPN XI, SHE PMC, SHE Manager, Manager Konstruksi (garis tanda tangan kosong tetap dihitung ada).",
+    "identifikasi_bahaya_risiko": "Bahaya spesifik per langkah (terkena swing bucket, dinding galian runtuh/tertimbun, terperosok ke galian, excavator terperosok, dump truck menabrak, cutting disk, tangan terjepit). Namun tidak ada penilaian tingkat risiko (tidak ada matriks/nilai) dan tidak ada risiko sisa; kolom Referensi HIRARC kosong. Anchor 50 karena tidak ada penilaian risiko.",
+    "pengendalian_risiko_apd": "Kontrol spesifik untuk hampir semua bahaya: sloping/bench, barikade dan safety sign, spotter, material galian minimal 1 m dari bibir galian, pre-start check, permit kerja dan JSA, pengawas lapangan, sarung tangan, safety glass, safety shoes. Hierarki campuran administratif, rekayasa, APD; beberapa kontrol generik ('gunakan APD yang dipersyaratkan', 'pengawasan yang memadai'). Tidak ada kontrol khusus utilitas bawah tanah atau tangga akses.",
+    "kepatuhan_regulasi_standar": "Ada persyaratan kompetensi/sertifikasi spesifik (operator dan alat berat memiliki SIM, SIA dan SIO yang berlaku) tetapi tidak ada rujukan regulasi atau standar bernomor/bernama; hanya 'patuhi ketentuan K3 yang ada'.",
+    "tanggap_darurat": "Tidak ada instruksi darurat, kontak darurat, titik kumpul, P3K, APAR, atau rencana penyelamatan galian."
+  },
+  "text_quality": "rusak",
+  "overall_note": "JSA penggalian dan pembesian fondasi berbentuk tabel lebar yang terpotong di beberapa halaman sehingga teks ekstraksi terpecah dan kalimat terpotong; isi dibaca dari PDF halaman 1-5. Bahaya dan kontrol spesifik, tetapi tanpa penilaian risiko, tanpa rujukan regulasi, dan tanpa tanggap darurat."
+}

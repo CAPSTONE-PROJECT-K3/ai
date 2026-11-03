@@ -1,0 +1,66 @@
+{
+  "file_name": "hse_plan_dev_021__rk3k-22.pdf",
+  "category": "hse_plan",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 75,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 50,
+    "kepatuhan_regulasi_standar": 75,
+    "tanggap_darurat": 50
+  },
+  "elements_found": [
+    "Identitas proyek/kontraktor dan ruang lingkup pekerjaan",
+    "Kebijakan K3/HSE yang ditandatangani pimpinan",
+    "Identifikasi bahaya dan penilaian risiko (HIRADC/IBPR/HIRA)",
+    "Program K3 (induction, toolbox meeting, inspeksi, pelatihan)",
+    "APD dan peralatan keselamatan",
+    "Prosedur tanggap darurat",
+    "Pelaporan/investigasi insiden atau pemantauan kinerja K3 (KPI)"
+  ],
+  "elements_missing": [
+    "Organisasi K3 beserta tugas dan tanggung jawab"
+  ],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "PEMBANGUNAN EMBUNG DIKAWASAN PERDESAAN"},
+      {"page": 11, "quote": "Mematuhi dan memenuhi peraturan/perundangan dan persyaratan K3 yang dikeluarkan oleh pemerintah"},
+      {"page": 2, "quote": "TABEL 1. IDENTIFIKASI BAHAYA, PENILAIAN RISIKO,PENGENDALIAN RISIKO K3, DAN PROGRAM K3."},
+      {"page": 20, "quote": "SafetyInduction(PengenalanKeselamatanKerjaDiProyek)"},
+      {"page": 6, "quote": "Melaksanakan Program K3 dengan menyediakan sumber daya K3 (APD, Ramburambu, Spanduk, Poster, Pagar pengaman, Jaringan Pengaman dsb) secara"},
+      {"page": 29, "quote": "Hentikanseluruhpekerjaandanamankanareatersebut"},
+      {"page": 36, "quote": "Permenaker No: Per. 03/MEN/1998 tentang Tata Cara Peloporan"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 2, "quote": "Terperosok/terpeleset/terj - atuh ke dalam lubang galian"},
+      {"page": 3, "quote": "Terpeleset/terjatuh dari - perancah (saat plesteran , acian)"},
+      {"page": 4, "quote": "Terpeleset/terjatuh (saat memasang geomembran)"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 2, "quote": "Menggunakan rambu - peringatan disekitar lokasi Pekerjaan Dilakukan training K3 - untuk pekerja Meningkatkan - kedisiplinan pekerja terhadap K3"},
+      {"page": 20, "quote": "misalnya pelampung, dll"},
+      {"page": 14, "quote": "Selalu disiapkan kotak P3K di lokasi untuk tindakan pertolongan pertama terhadap Kecelakaan"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 6, "quote": "Peraturan Menteri PU No. 09/PRT/M/2008 tentang Pedoman Sistem"},
+      {"page": 6, "quote": "UU No. 1 Tahun 1970 tentang Keselamatan Kerja"},
+      {"page": 36, "quote": "Permenaker No: Per. 03/MEN/1998 tentang Tata Cara Peloporan"}
+    ],
+    "tanggap_darurat": [
+      {"page": 29, "quote": "Perlu diketahui no. HP pengawas dan safety officer, agar apabila ada kecelakaan segera dapat dihubungi"},
+      {"page": 29, "quote": "Laporkansecepatmungkinkepadabagiansafetydanpusat"},
+      {"page": 20, "quote": "Training(Pemadamankebakaran)"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/8 elemen ada: identitas CV Dirja Kencana Utama dan paket embung Kab. Wajo; kebijakan K3 ditandatangani direktur (hal. 11); Tabel 1 identifikasi bahaya; program K3 (safety induction, training, inspeksi rutin, rapat harian/mingguan/bulanan); sumber daya APD/rambu; prosedur kesiagaan dan tanggap darurat (singkat); penyelidikan insiden dan pemantauan. Organisasi K3: bagan organisasi ada (gambar pada PDF, tidak terbaca di teks) tetapi uraian tugas dan tanggung jawab kosong ('AKAN DI ISI SETELAH RESMI MENJADI PEMENANG'), sehingga elemen dihitung belum terpenuhi. 7/8 = 75. Banyak formulir lain (IBPR hal. 12, kompetensi, rekaman, audit) kosong.",
+    "identifikasi_bahaya_risiko": "Tabel 1 memuat bahaya yang spesifik per jenis pekerjaan (galian, pasangan batu, geomembran, paving, beton, pagar BRC, tiang pipa). Namun tidak ada penilaian tingkat risiko (tidak ada kolom peluang/akibat/nilai/tingkat) walaupun judul tabel menyebut 'penilaian risiko', dan tidak ada risiko sisa. Bahaya sekitar air/embung (tenggelam) tidak dibahas. Anchor 50 (tidak ada penilaian tingkat risiko).",
+    "pengendalian_risiko_apd": "Kolom pengendalian identik di setiap baris: rambu peringatan, training K3, kedisiplinan pekerja, plus kebutuhan sumber daya generik (tenaga terampil, peralatan memadai, pakaian kerja). Tidak ada APD spesifik per bahaya, tidak ada PTW/LOTO. Sedikit pengendalian spesifik hanya di program pelatihan (rigger untuk crane/excavator, pelampung untuk kerja di sungai, watchman lalu lintas) dan kotak P3K. Anchor 50 (sebagian besar generik)."
+    ,
+    "kepatuhan_regulasi_standar": "Rujukan regulasi spesifik dan relevan (Permen PU 09/PRT/M/2008, UU 1/1970, Permenaker Per.01/1980, SKB 174/MEN/1986 dan 104/KPTS/1986, Kepmenkes 1405/2002, Permenaker 03/MEN/1998, ISO 14001). Persyaratan kompetensi tidak spesifik (hanya 'tenaga kerja terampil', pelatihan rigger; tabel kompetensi karyawan kosong). Anchor 75.",
+    "tanggap_darurat": "Ada prosedur 'Kesiagaan dan Tanggap Darurat' berupa kerangka dengan 4 langkah umum (hentikan pekerjaan, amankan area, jangan menyeret diri ke bahaya, lapor ke bagian safety dan layanan medis), catatan perlunya nomor HP pengawas dan safety officer serta data tempat perawatan medis terdekat, pelatihan pemadaman kebakaran, dan kotak P3K. Bagian wewenang, kondisi khusus, lampiran kosong; tidak ada titik kumpul, jalur evakuasi, APAR, atau skenario spesifik. Anchor 50."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "Dokumen Pra-RK3K berbentuk formulir; banyak bagian kosong (IBPR, uraian tugas, kompetensi, rekaman, audit). Isi yang ada: kebijakan, tabel bahaya per pekerjaan tanpa penilaian risiko, pengendalian seragam, daftar regulasi memadai, dan prosedur darurat singkat. Bagan organisasi berupa gambar tidak terekstrak ke teks."
+}

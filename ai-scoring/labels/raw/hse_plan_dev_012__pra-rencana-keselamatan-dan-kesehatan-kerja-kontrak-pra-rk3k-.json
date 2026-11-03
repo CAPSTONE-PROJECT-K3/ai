@@ -1,0 +1,58 @@
+{
+  "file_name": "hse_plan_dev_012__pra-rencana-keselamatan-dan-kesehatan-kerja-kontrak-pra-rk3k-.pdf",
+  "category": "hse_plan",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 50,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 75,
+    "tanggap_darurat": 25
+  },
+  "elements_found": [
+    "identitas proyek/kontraktor dan ruang lingkup pekerjaan",
+    "kebijakan K3/HSE",
+    "organisasi K3 beserta tugas dan tanggung jawab",
+    "identifikasi bahaya dan penilaian risiko",
+    "program K3",
+    "APD dan peralatan keselamatan"
+  ],
+  "elements_missing": [
+    "prosedur tanggap darurat",
+    "pelaporan/investigasi insiden atau pemantauan kinerja K3"
+  ],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "PT. KAYAN JAYA BULUNGAN"},
+      {"page": 2, "quote": "Direktur Utama"},
+      {"page": 3, "quote": "IDENTIFIKASIJENISBAHAYADAN RESIKOK3"},
+      {"page": 11, "quote": "Program K3"},
+      {"page": 11, "quote": "c) Sabuk pengaman (untuk pekerja ditempat yang tinggi)"},
+      {"page": 13, "quote": "Organisasi K3"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 3, "quote": "Alat berat terguling dari tronton-->luka"},
+      {"page": 7, "quote": "Tertimbun bahan galian --> luka berat"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 4, "quote": "Alatpengangkattidakboleh digunakansebelumdiperiksa dandiberisertifikatsertadiuji olehorangyangberwenang"},
+      {"page": 6, "quote": "Dihubungkan ketanah"},
+      {"page": 7, "quote": "Memasangjenisrambudan"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 10, "quote": "UU No. 1 Tahun 1970 tentang keselamatan kerja"},
+      {"page": 10, "quote": "Peraturan Menteri tenaga Kerja No: PER .05/MEN/1996 tentang sistem Manajemen"},
+      {"page": 11, "quote": "Permen PU No.9 /PRT/M/2008 tentang pedoman sistem manajemen keselamatan Kerja"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "6/8 elemen. Ada nama perusahaan dan jenis pekerjaan, kebijakan K3 bertanda tangan Direktur Utama, bagan organisasi K3 (penanggung jawab, P3K, kebakaran, emergency; tanpa uraian tugas), tabel identifikasi bahaya dan pengendalian per jenis pekerjaan, bagian Program K3 (bendera, sign board, slogan, pamflet), dan daftar sarana/APD. Tidak ada prosedur tanggap darurat dan tidak ada mekanisme pelaporan insiden atau KPI. Skor 50.",
+    "identifikasi_bahaya_risiko": "Bahaya per jenis pekerjaan cukup spesifik (pancang kayu, beton, geomembran, pekerjaan erection, galian), tetapi tidak ada penilaian tingkat risiko sama sekali (tanpa matriks, nilai, atau risiko sisa) dan beberapa baris disalin berulang (Pancang Kayu tiga kali, Pasangan Batu dua kali). Menurut anchor 50 (tidak ada penilaian tingkat risiko).",
+    "pengendalian_risiko_apd": "Pengendalian untuk sebagian besar bahaya spesifik dan memakai hierarki (pagar pengaman, pelindung gigi rantai, grounding dan isolasi vibrator, penguncian sumber tenaga, pemeriksaan alat angkat oleh pihak berwenang, tali pengarah, plus APD). Pekerjaan tanah dan beberapa baris lain hanya berupa APD dan rambu generik, tidak ada PTW. Anchor 75.",
+    "kepatuhan_regulasi_standar": "Daftar 14 regulasi spesifik dengan nomor (UU 1/1970, UU 18/1999, Kepmenaker 51/1999 dan 187/1999, SE Binawas SE.05/BW/1997, PER.05/MEN/1996, Permen PU 9/PRT/M/2008, OHSAS 18001). Persyaratan kompetensi hanya umum ('orang yang ahli dan berpengalaman'), alat angkat harus bersertifikat dan diuji tetapi tidak ada SIO, Ahli K3, atau sertifikasi spesifik. Anchor 75.",
+    "tanggap_darurat": "Hanya disebut sekilas: obat-obatan P3K, kotak organisasi P3K/Kebakaran/Emergency tanpa isi, rambu bahaya api. Tidak ada prosedur, kontak, jalur evakuasi, titik kumpul, APAR, atau drill. Anchor 25."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "Pra-RK3K kontraktor konstruksi sipil (pancang, beton, geosintetik) dengan kebijakan bertanda tangan dan daftar regulasi lengkap, tetapi tanpa penilaian risiko dan tanggap darurat nyaris tidak ada. Teks tabel agak berantakan (spasi hilang) namun isinya dapat dibaca."
+}

@@ -1,0 +1,52 @@
+{
+  "file_name": "jsa_dev_008__jsa-034-pemasangan-scaffolding-9.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 100,
+    "kepatuhan_regulasi_standar": 50,
+    "tanggap_darurat": 0
+  },
+  "elements_found": [
+    "identitas pekerjaan",
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "penanggung jawab atau pelaksana pekerjaan",
+    "tanda tangan/persetujuan"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "NamaPekerjaan | PerakitanScaffolding | Tanggal | 26 -Maret 2017 | NoJSA:JSA/KUM/034/VII/14"},
+      {"page": 1, "quote": "DiperiksaOleh | A Syahroni . | Tandatangan | Direview | SHE"},
+      {"page": 1, "quote": "AlatPelindungDiriYangHarusDipakai:Helm sepatupelindung sarungtangandanrompi , , reflektif"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 1, "quote": "Tangan terjepit base plate/frame scaffolding Pekerjatertimpascaffolding Pekerjaterjatuhdariscaffolding"},
+      {"page": 2, "quote": "Pekerjatertimpa materialscaffolding Scaffoldingroboh/ ambruk Pekerjaterjatuhdariscaffolding"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 2, "quote": "Pastikanbodyharnessdigunakansesuaidenganprinsiptayoff"},
+      {"page": 5, "quote": "Pastikansudahmendapatkanijinbekerjadiketinggian"},
+      {"page": 4, "quote": "Pastikan arm lock sudah terpasang di semua joint frame antar set yang sudahterpasang"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 5, "quote": "Pastikansudahmendapatkanijinbekerjadiketinggian"},
+      {"page": 1, "quote": "PastikanbodyharnesssudahdiinspeksidandipasangKIP"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/7 elemen ada: nama pekerjaan, tanggal, No JSA; 12 langkah kerja; risiko; tindakan pencegahan; APD di header; jabatan pekerja/superior dan nama penyusun; kolom tanda tangan Disusun/Diperiksa/Disetujui (nama terisi, kolom tanda tangan tersedia).",
+    "identifikasi_bahaya_risiko": "Bahaya spesifik per langkah (tangan terjepit, tertimpa material, scaffolding roboh, jatuh dari scaffolding), cukup relevan untuk perakitan scaffolding, tetapi berulang dan tidak ada penilaian tingkat risiko ataupun risiko sisa. Tanpa penilaian risiko maksimal anchor 50.",
+    "pengendalian_risiko_apd": "Pengendalian spesifik dan dapat dilaksanakan untuk setiap bahaya: body harness dengan tie-off dan inspeksi KIP, tiga titik tumpu, pin cross brace dikunci, arm lock, leveling oleh 2 orang, tidak ada orang di bawah, ijin bekerja di ketinggian, sepatu tidak licin. Memakai rekayasa, administratif dan APD. APD header (helm, sepatu, sarung tangan, rompi) cukup spesifik.",
+    "kepatuhan_regulasi_standar": "Tidak ada rujukan regulasi atau standar. Hanya persyaratan ijin bekerja di ketinggian dan inspeksi serta tagging (KIP) body harness; tidak ada persyaratan kompetensi personel spesifik. Dinilai 50 (persyaratan administratif umum tanpa rujukan spesifik).",
+    "tanggap_darurat": "Tidak ada aspek tanggap darurat (tidak ada rescue plan kerja ketinggian, kontak darurat, titik kumpul, P3K/APAR)."
+  },
+  "text_quality": "baik",
+  "overall_note": "JSA perakitan scaffolding yang lengkap secara format dan pengendalian jatuh sangat spesifik, namun tanpa penilaian risiko, tanpa rujukan regulasi, dan tanpa tanggap darurat."
+}

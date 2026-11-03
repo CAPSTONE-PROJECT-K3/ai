@@ -1,0 +1,60 @@
+{
+  "file_name": "hse_plan_dev_005__draft-hsse-plan-rev-2-2019-rahma-mandiri.pdf",
+  "category": "hse_plan",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 75,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 50,
+    "tanggap_darurat": 50
+  },
+  "elements_found": [
+    "identitas proyek/kontraktor dan ruang lingkup",
+    "organisasi K3 beserta tugas dan tanggung jawab",
+    "identifikasi bahaya dan penilaian risiko (JSA/HIRA)",
+    "program K3 (inspeksi, safety talk, promosi)",
+    "APD dan peralatan keselamatan",
+    "prosedur tanggap darurat",
+    "pelaporan insiden dan KPI"
+  ],
+  "elements_missing": [
+    "kebijakan K3/HSE yang ditandatangani pimpinan (hanya tertulis 'Terlampir', isi kebijakan tidak ada di teks)"
+  ],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 3, "quote": ": PT. Dwi Rahma Mandiri"},
+      {"page": 5, "quote": "5. PENGELOLAAN ASPEK HSSE"},
+      {"page": 14, "quote": "15.PROGRAM INSPEKSI YANG DIRENCANAKAN"},
+      {"page": 15, "quote": "Maksimal Pelaporan Awal Insiden 1x24 Jam dari Kejadian"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 5, "quote": "a. Potensi Bahaya Utama Pekerjaan : Bekerja dengan peralatan bertekanan tinggi (High Pressure Pump)"},
+      {"page": 7, "quote": "-Kekurangan oksigen -Terhirup gas berbahaya"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 6, "quote": "Sambungan hose - bertekanan tinggi dalam kondisi baik dan telah dipasang safetywire"},
+      {"page": 6, "quote": "Safety Harness Double Hook untuk bekerja diketinggian"},
+      {"page": 7, "quote": "lakukan gas test untuk area confinedspace"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 12, "quote": "2 | Heri Fantika | HSE | Ahli K3U & Operator HSE Migas"},
+      {"page": 13, "quote": "3 | November 2018 | Ahli K3 Umum | Dinas Tenaga Kerja Provinsi Riau | Sertifikasi"}
+    ],
+    "tanggap_darurat": [
+      {"page": 15, "quote": "b. ALUR PELAPORAN KEADAAN DARURAT"},
+      {"page": 16, "quote": "NAMA :HeriFantika Office : Mobile :081372870735 | HSSEOfficer"},
+      {"page": 17, "quote": "6 . | APAR | Ada | 8 Pcs"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7 dari 8 elemen ada; kebijakan HSSE hanya berupa penunjuk 'Terlampir' tanpa isi, dihitung tidak ada (75).",
+    "identifikasi_bahaya_risiko": "Draft JSA per tahapan memuat bahaya yang cukup spesifik (air bertekanan tinggi, jatuh dari ketinggian, kekurangan oksigen/gas, panas), tetapi tidak ada penilaian tingkat risiko (matriks/nilai) maupun risiko sisa (50).",
+    "pengendalian_risiko_apd": "Pengendalian per tahap cukup spesifik (safety wire pada sambungan hose, cek scaffolding, gas test confined space, permit kerja panas, rambu) dan APD per tahap disebut spesifik (harness double hook, face shield, ear plug), tetapi beberapa tahap masih generik ('Gunakan APD yang sesuai') dan Hot Bolting tidak lengkap (75).",
+    "kepatuhan_regulasi_standar": "Tidak ada rujukan regulasi bernomor. Hanya kompetensi petugas HSSE (Ahli K3 Umum, sertifikasi Pusdiklat Migas) dan sebutan ISO 45001 sebagai judul pelatihan; kompetensi pekerja lain generik; tidak ada SIO/riksa uji alat (50).",
+    "tanggap_darurat": "Ada bagan alur pelaporan keadaan darurat, daftar kontak darurat (hanya HSSE Officer yang terisi), stok APAR; prosedur darurat hanya 'Terlampir', RS rujukan kosong, tidak ada titik kumpul/evakuasi/drill/skenario (50)."
+  },
+  "text_quality": "baik",
+  "overall_note": "HSSE Plan format Pertamina RU V dengan JSA draft yang cukup baik, namun tanpa penilaian risiko, rujukan regulasi, dan banyak bagian tanggap darurat serta kebijakan yang kosong atau hanya 'Terlampir'."
+}

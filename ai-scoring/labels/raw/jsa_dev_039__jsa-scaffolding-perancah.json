@@ -1,0 +1,55 @@
+{
+  "file_name": "jsa_dev_039__jsa-scaffolding-perancah.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 75,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 50,
+    "tanggap_darurat": 0
+  },
+  "elements_found": [
+    "Identitas pekerjaan (nama pekerjaan, lokasi, tanggal atau nomor dokumen)",
+    "Urutan langkah kerja",
+    "Potensi bahaya per langkah",
+    "Pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "Penanggung jawab atau pelaksana pekerjaan"
+  ],
+  "elements_missing": [
+    "Tanda tangan/persetujuan (disusun, diperiksa, disetujui)"
+  ],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "Menggunakan Scaffolding"},
+      {"page": 1, "quote": "COMPANY | CNOOC COSL | Department | Drilling"},
+      {"page": 1, "quote": "Pemasanganperancahharus diawasioleh pengawas yangberkompeten"},
+      {"page": 2, "quote": "Gunakanharnees denganbenarjikapekerjaan dilakukanpada ketinggianlebihdari2 meter"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 1, "quote": "Tiangperancahamblas -Perancahrubuh -Terjepit -Terpleset Jatuh"},
+      {"page": 3, "quote": "BarangJatuh -Cidera -Kejatuhantiangperancah -Tiangperancahrusak"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 2, "quote": "Gunakanharnees denganbenarjikapekerjaan dilakukanpada ketinggianlebihdari2 meter"},
+      {"page": 2, "quote": "Pastikanpekerjaanmemilikiizin/ work permit daripihakyangberwenang"},
+      {"page": 3, "quote": "Pekerjaanpembongkarandilakukandarititik tertinggiperancahdanharnessharus dipakai"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 1, "quote": "sudahmendapat pelatihankhususdan berpengalaman"},
+      {"page": 1, "quote": "APDharus diperiksandandigunkandenganbaik danbenarsesuaiSOPyangberlaku"}
+    ],
+    "tanggap_darurat": []
+  },
+  "notes": {
+    "kelengkapan_dokumen": "6/7 elemen: nama pekerjaan + perusahaan/departemen (kolom nomor dan tanggal kosong), 6 langkah kerja, bahaya, kontrol, APD (disebut di tiap kontrol, tanpa kolom khusus), pelaksana/pengawas berkompeten disebut. Tidak ada kolom tanda tangan/persetujuan sama sekali. Anchor 75.",
+    "identifikasi_bahaya_risiko": "Bahaya spesifik perancah per langkah (ambles, roboh, jatuh, kejatuhan barang/tiang, terjepit), cakupan bahaya utama baik, tetapi tidak ada penilaian tingkat risiko dan tidak ada risiko sisa. Anchor 50 karena tidak ada penilaian risiko sama sekali.",
+    "pengendalian_risiko_apd": "Kontrol umumnya spesifik dan dapat dilaksanakan (landasan keras rata, pasang sesuai petunjuk pabrik, mekanisme pengunci berfungsi, harness di atas 2 m, work permit, tali untuk menurunkan tiang, bongkar dari titik tertinggi, alat dalam kantong diikat) dan memakai administratif + APD. Langkah 1 dan 2 masih generik, tidak ada guardrail/tagging scaffold. Anchor 75.",
+    "kepatuhan_regulasi_standar": "Hanya rujukan umum: SOP yang berlaku, standar keselamatan perusahaan, rekomendasi pabrik, pelatihan khusus dan pengawas berkompeten. Tidak ada nomor/nama regulasi atau sertifikasi spesifik. Anchor 50.",
+    "tanggap_darurat": "Tidak ada instruksi darurat, rescue plan, kontak, P3K, atau titik kumpul. Anchor 0."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "JSA perancah dengan bahaya dan kontrol cukup spesifik (kerja ketinggian, harness, work permit), tetapi tanpa penilaian risiko, tanpa kolom tanda tangan, rujukan regulasi umum, dan tanpa tanggap darurat. Spasi antar kata hilang di ekstraksi tetapi isi tetap terbaca."
+}

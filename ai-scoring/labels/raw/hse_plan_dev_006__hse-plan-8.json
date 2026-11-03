@@ -1,0 +1,61 @@
+{
+  "file_name": "hse_plan_dev_006__hse-plan-8.pdf",
+  "category": "hse_plan",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 50,
+    "identifikasi_bahaya_risiko": 0,
+    "pengendalian_risiko_apd": 50,
+    "kepatuhan_regulasi_standar": 50,
+    "tanggap_darurat": 75
+  },
+  "elements_found": [
+    "identitas proyek/kontraktor dan ruang lingkup pekerjaan",
+    "organisasi K3 beserta tugas dan tanggung jawab",
+    "program K3",
+    "APD dan peralatan keselamatan",
+    "prosedur tanggap darurat",
+    "pelaporan/investigasi insiden atau pemantauan kinerja K3"
+  ],
+  "elements_missing": [
+    "kebijakan K3/HSE yang ditandatangani pimpinan",
+    "identifikasi bahaya dan penilaian risiko"
+  ],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "Pekerjaan Fitting Out Ruangan Kerja Lantai 5 / Kantor PEPC"},
+      {"page": 4, "quote": "STRUKTUR ORGANISASI HSE"},
+      {"page": 4, "quote": "TUGAS DAN TANGGUNG JAWAB"},
+      {"page": 6, "quote": "HSE Induction dilakukan untuk memberikan pengarahan tentang K3L secara umum"},
+      {"page": 7, "quote": "Setiap kecelakaan kerja dan pencemaran lingkungan akan dicatat dan diinvestigasi dengan"},
+      {"page": 7, "quote": "StandarHelmet"},
+      {"page": 10, "quote": "Lokasi muster point terletak di area terbuka yang berdekatan dengan pintu keluar proyek yang mana"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 7, "quote": "StandarHelmet | Kuning | Putih | Kuning | Kuning | Kuning"},
+      {"page": 7, "quote": "TutupLubang | √ | √ | √ | √"},
+      {"page": 6, "quote": "Team HSE akan langsung memberikan perintah lisan di tempat untuk menghentikan pekerjaan"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 4, "quote": "a. Prosedur K3L"},
+      {"page": 5, "quote": "melakukan evaluasi pemenuhan / kepatuhan terhadap perundang-undangan/ peraturan Pemda"},
+      {"page": 10, "quote": "APAR yang sudah diregister dan diservice"}
+    ],
+    "tanggap_darurat": [
+      {"page": 10, "quote": "Rencana pembuatan simulasi Tanggap Darurat dilakukan oleh HSE Officer dan tim K3L di proyek."},
+      {"page": 10, "quote": "Lokasi muster point terletak di area terbuka yang berdekatan dengan pintu keluar proyek yang mana"},
+      {"page": 10, "quote": "Apabila terjadi kecelakaan saat bekerja dapat dilarikan ke Rumah Sakit Tebet"},
+      {"page": 7, "quote": "MenjadisatudengankantorK3Ldilengkapidengan tandu&kotakP3K"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "6/8. Ada lembar pengesahan dan data proyek fitting out kantor PEPC, struktur organisasi HSE beserta tugas dan tanggung jawab, program (induksi, toolbox, HSE talk, inspeksi, kegiatan K3L, simulasi), APD dan APK, bagian tanggap darurat, serta pelaporan kecelakaan dan near miss dengan form NCR. Kebijakan K3L dan HIRADC hanya dirujuk sebagai lampiran A dan C yang tidak ada di dokumen (PDF hanya 10 halaman), sehingga dihitung belum ada. Skor 50.",
+    "identifikasi_bahaya_risiko": "Tidak ada satu pun bahaya pekerjaan yang diuraikan. Bagian 5.1 hanya menyatakan bahaya terbesar akan diidentifikasi (lihat lampiran C) dan HIRA didokumentasikan terpisah; lampiran tidak ada. Anchor 0 (tidak ada bukti identifikasi bahaya di dokumen).",
+    "pengendalian_risiko_apd": "Pengendalian berupa program umum dan sarana: matriks APD per kelompok pekerja (warna helm, safety shoe, safety glass, belt, earmuff, sarung tangan), APK per lokasi (railing, tutup lubang, panel, APAR, scaffolding), izin kerja K3L, stop-work oleh tim HSE, penanganan limbah B3 dan spillage control. Tidak ada pengendalian yang dikaitkan dengan bahaya atau langkah kerja tertentu. Anchor 50.",
+    "kepatuhan_regulasi_standar": "Referensi hanya 'Prosedur K3L' dan 'Standar K3L' tanpa nama atau nomor, dan evaluasi kepatuhan terhadap perundang-undangan/peraturan Pemda secara umum. Persyaratan spesifik terbatas pada APAR teregistrasi dan diservice 6 bulan oleh perusahaan kompeten serta pelatihan P3K/APAR; tidak ada sertifikasi personel atau regulasi bernomor. Anchor 50.",
+    "tanggap_darurat": "Ada prosedur dasar (lapor ke security, muster point area terbuka dekat pintu keluar, informasi lokasi P3K dan APAR saat induksi), simulasi 2 kali setahun, latihan APAR, evakuasi dan P3K sebelum proyek, pos P3K dengan tandu dan kotak P3K, personel terlatih APAR/P3K, APAR teregistrasi, tim tanggap darurat dibentuk PM, rumah sakit rujukan, alat komunikasi, serta peran HSE officer dan security. Kontak darurat tidak tercantum (di lampiran C yang tidak ada) dan skenario hanya kebakaran/ledakan umum. Anchor 75."
+  },
+  "text_quality": "baik",
+  "overall_note": "HSE Plan fitting out kantor yang kuat di program dan tanggap darurat, tetapi HIRADC dan kebijakan hanya dirujuk ke lampiran yang tidak disertakan sehingga identifikasi bahaya bernilai 0. Referensi regulasi tidak spesifik."
+}

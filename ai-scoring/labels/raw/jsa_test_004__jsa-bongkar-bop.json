@@ -1,0 +1,70 @@
+{
+  "file_name": "jsa_test_004__jsa-bongkar-bop.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 50,
+    "tanggap_darurat": 25
+  },
+  "elements_found": [
+    "identitas pekerjaan",
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "penanggung jawab/pelaksana",
+    "tanda tangan/persetujuan"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {
+        "page": 1,
+        "quote": "11 Desember 2005"
+      },
+      {
+        "page": 1,
+        "quote": "Rig Supt., Toolpusher, Crew Bor"
+      },
+      {
+        "page": 2,
+        "quote": "SIGNED SUPERVISOR TANDA TANGAN PENGAWAS"
+      }
+    ],
+    "identifikasi_bahaya_risiko": [
+      {
+        "page": 1,
+        "quote": "Percikan api saat potong line HCR"
+      }
+    ],
+    "pengendalian_risiko_apd": [
+      {
+        "page": 1,
+        "quote": "Lakukan flammable gas test yakinkan , lingkungan bersih dan siapkan water spray"
+      },
+      {
+        "page": 1,
+        "quote": "Gunakan takeline untuk guide BOP"
+      }
+    ],
+    "kepatuhan_regulasi_standar": [
+      {
+        "page": 1,
+        "quote": "Complete PPE, Certified"
+      }
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/7 elemen: identitas (No. dokumen F-006/D20540/2005-SO, tanggal, uraian pekerjaan Bongkar BOP), 4 langkah, bahaya, pengendalian, kolom PPE (Complete PPE), kolom 'Tindakan oleh siapa' (Welder, Crew Bor, Operator Crane) dan pengawas, serta blok tanda tangan pengawas dengan nama. Skor 100.",
+    "identifikasi_bahaya_risiko": "Bahaya spesifik untuk langkah 1-3 (percikan api saat potong line HCR, line accumulator menyabet bila bertekanan, jatuh dari ketinggian, kunci ring terjatuh, BOP membentur peralatan/personil), langkah 4 tanpa bahaya; tidak ada penilaian tingkat risiko atau risiko sisa; bahaya tertimpa beban saat lifting tidak disebut eksplisit. Anchor 50.",
+    "pengendalian_risiko_apd": "Pengendalian spesifik dan operasional (flammable gas test, water spray, tekanan accumulator 0 psi, pijakan, tali pengikat kunci, takeline, komunikasi aba-aba, jarak aman) dengan penanggung jawab per langkah. APD hanya 'Complete PPE' (generik) dan pengendalian jatuh dari ketinggian lemah (hanya pijakan), tidak ada PTW/LOTO. Anchor 75.",
+    "kepatuhan_regulasi_standar": "Hanya persyaratan personel 'Complete PPE, Certified' tanpa menyebut sertifikasi apa, tanpa rujukan regulasi atau standar. Pernyataan umum. Anchor 50.",
+    "tanggap_darurat": "Hanya 'siapkan water spray' untuk antisipasi percikan api saat pemotongan; tidak ada prosedur darurat, kontak, evakuasi, atau P3K. Anchor 25."
+  },
+  "text_quality": "baik",
+  "overall_note": "JSA bongkar BOP rig pemboran dengan struktur lengkap dan pengendalian operasional cukup spesifik, tetapi tanpa penilaian risiko, APD generik 'Complete PPE', kompetensi hanya 'Certified', dan tanggap darurat minimal. Teks terbaca dengan kolom tabel tergabung."
+}

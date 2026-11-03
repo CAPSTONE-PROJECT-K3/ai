@@ -1,0 +1,55 @@
+{
+  "file_name": "hse_plan_test_011__rk3k-40.pdf",
+  "category": "hse_plan",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 50,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 50,
+    "kepatuhan_regulasi_standar": 75,
+    "tanggap_darurat": 25
+  },
+  "elements_found": [
+    "identitas proyek/kontraktor dan ruang lingkup pekerjaan",
+    "kebijakan K3/HSE",
+    "identifikasi bahaya dan penilaian risiko",
+    "program K3",
+    "APD dan peralatan keselamatan",
+    "pelaporan/investigasi insiden atau pemantauan kinerja K3 (KPI)"
+  ],
+  "elements_missing": [
+    "organisasi K3 beserta tugas dan tanggung jawab",
+    "prosedur tanggap darurat"
+  ],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "LINGKUP PEKERJAAN :"},
+      {"page": 3, "quote": "1. KEBIJAKAN K3"},
+      {"page": 6, "quote": "1) Identifikasi Bahaya dan Pengendalian Resiko Bahaya"},
+      {"page": 4, "quote": "Setiap pekerja harus sudah mengikuti induksi K3 sebelum mulai bekerja."},
+      {"page": 4, "quote": "Tidak ada kecelakaan yang berdampak korban jiwa (Zero Fatal Accident)"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 6, "quote": "TerkenaAlatTukang(Palu , GergajidanPaku)padasaat saatPembuatanPatok"},
+      {"page": 6, "quote": "TerjepitKayu"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 7, "quote": "MenggunakanAlatPelindungan diri(APD)Seperti:Sarung Tangan SepatuSafety Masker , ,"},
+      {"page": 6, "quote": "Menyediakankantorlapangan dantempattinggalpekerja yangmemenuhisyarat ,"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 4, "quote": "UU No 1 Tahun 1970 Tentang keselamatan Kerja"},
+      {"page": 4, "quote": "Peraturan Menteri PU No.09 /PRT/M/2008 tentang Pedoman System Manajemen"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "6/8 elemen: identitas dan lingkup pekerjaan (halaman 1), kebijakan K3 (halaman 3, tanpa tanda tangan tetapi dihitung ada), tabel identifikasi bahaya dan pengendalian, program dan sasaran K3 (induksi, inspeksi, daftar 17 program), APD, sasaran K3 terukur dan butir investigasi kecelakaan/pelaporan. Tidak dihitung: organisasi K3 (halaman 8 hanya bagan kotak Penanggung Jawab, Asuransi, Emergensi, P3K, Kebakaran tanpa tugas dan tanggung jawab) dan prosedur tanggap darurat (hanya judul 'Keadaan Darurat').",
+    "identifikasi_bahaya_risiko": "Bahaya diidentifikasi per jenis pekerjaan (mobilisasi, patok, bekisting, pasir, cor rabat, pembersihan) tetapi sangat umum dan berulang (terkena alat kerja, jarak pekerja), banyak bahaya utama tidak ada (lalu lintas kendaraan, manual handling, semen/beton), serta tidak ada penilaian tingkat risiko dan risiko sisa. Anchor 50.",
+    "pengendalian_risiko_apd": "Pengendalian bersifat generik: 'Menggunakan Alat Keselamatan Kerja', 'Memperhatikan kondisi lingkungan sekitar', 'menggunakan APD seperti sarung tangan, sepatu safety, helm, masker', sebagian besar bertumpu pada APD. Anchor 50.",
+    "kepatuhan_regulasi_standar": "Daftar peraturan spesifik dan relevan (UUD 1945 pasal 27, UU 1/1970, UU 18/1999 Jasa Konstruksi, Permen PU 09/PRT/M/2008 SMK3 Konstruksi, beberapa Permenaker/Kepmenaker termasuk Ahli K3 dan Unit Penanggulangan Kebakaran). Persyaratan kompetensi hanya umum ('meningkatkan kompetensi pekerja', pelatihan). Anchor 75.",
+    "tanggap_darurat": "Hanya disinggung sebagai judul program 'Keadaan Darurat', 'Pencegahan dan Penanggulangan kebakaran', kotak Emergensi/P3K/Kebakaran pada bagan, dan Kepmenaker 186/1999. Tidak ada prosedur, kontak, evakuasi, atau sarana. Anchor 25."
+  },
+  "text_quality": "baik",
+  "overall_note": "Pra-RK3K proyek semenisasi jalan desa yang bersifat template: regulasi lengkap, tetapi bahaya dan pengendalian generik tanpa penilaian risiko, organisasi dan tanggap darurat hanya berupa judul atau bagan kosong tugas."
+}

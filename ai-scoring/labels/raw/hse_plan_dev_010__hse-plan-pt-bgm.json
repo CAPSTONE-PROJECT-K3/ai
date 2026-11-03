@@ -1,0 +1,70 @@
+{
+  "file_name": "hse_plan_dev_010__hse-plan-pt-bgm.pdf",
+  "category": "hse_plan",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 75,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 75,
+    "tanggap_darurat": 50
+  },
+  "elements_found": [
+    "identitas proyek/kontraktor dan ruang lingkup",
+    "kebijakan K3/HSE yang ditandatangani pimpinan",
+    "organisasi K3 beserta tugas dan tanggung jawab",
+    "identifikasi bahaya dan penilaian risiko (HIRADC/IBPR/HIRA)",
+    "program K3 (induction, toolbox meeting, inspeksi, pelatihan)",
+    "APD dan peralatan keselamatan",
+    "prosedur tanggap darurat",
+    "pelaporan/investigasi insiden atau pemantauan kinerja K3 (KPI)"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "PEMBANGUNAN JALAN TOL SEKSI SIMPANG INDRALAYA-PRABUMULIH"},
+      {"page": 4, "quote": "DIREKTUR UTAMA"},
+      {"page": 6, "quote": "QHSE MANAGER"},
+      {"page": 17, "quote": "HAZARD IDENTIFICATION RISK ASSASMENT RISK CONTROL (HIRARC)"},
+      {"page": 9, "quote": "wajib melakukan TBM sebelum melaksanakan pekerjaan setiap hari"},
+      {"page": 11, "quote": "Berikut adalah matriks kebutuhan APD"},
+      {"page": 12, "quote": "6. EMERGENCY RESPONSE PLAN"},
+      {"page": 14, "quote": "7. INVESTIGASI INSIDEN"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 7, "quote": "METODE ANALISIS SEMI KUANTITATIF YANG MERUJUK PADA OHSAS"},
+      {"page": 19, "quote": "SopirDTmenabrakpada saatmanuvermundur untukmendekati excavatorpadasaat pengisianbakDT"},
+      {"page": 22, "quote": "Isisolartumpahketanah"},
+      {"page": 24, "quote": "Unittergulingsaatakan naikketrailer"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 19, "quote": "Pada saat DT melakukan manuver sebaiknya dibantu oleh banksman"},
+      {"page": 22, "quote": "Selama melakukan pemindahan isi solar pastikan dibuatkan oil spill"},
+      {"page": 23, "quote": "Sediakan APAR di dekat tanki solar"},
+      {"page": 9, "quote": "PT. Buana Global Mandiri wajib mengajukan Surat Izin Kerja (Work Permit)"},
+      {"page": 11, "quote": "APD yang disediakan harus dalam kondisi layak, sesuai standar dan dalam jumlah yang cukup."}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 7, "quote": "METODE ANALISIS SEMI KUANTITATIF YANG MERUJUK PADA OHSAS 18001:2007DAN AS/NZS 4360:2004"},
+      {"page": 8, "quote": "personel dibuktikan dengan sertifikat kompetensi yang masih berlaku"},
+      {"page": 12, "quote": "telah mengikuti pelatihan defensive driving"},
+      {"page": 29, "quote": "ASTM F2413 -2005"}
+    ],
+    "tanggap_darurat": [
+      {"page": 13, "quote": "AKTIVASI TIM OPKD UNTUK PENANGGULANGAN KEADAAN DARURAT"},
+      {"page": 13, "quote": "Nomor kontak dalam keadaan darurat adalah sebagai berikut"},
+      {"page": 13, "quote": "melaksanakan latihan keadaan darurat minimal 1 kali"},
+      {"page": 14, "quote": "APARDrypowder3kg"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "8/8 elemen ada: sampul dan ruang lingkup, kebijakan HSE bertanda Direktur Utama, struktur organisasi dan kewajiban tim manajemen, HIRARC (Lampiran 3), program (induksi, TBM, inspeksi, MSDS, work permit), matriks APD, Emergency Response Plan, investigasi insiden, dan HSE Performance Indicator. Lampiran 4 (sertifikat kompetensi) hanya berupa judul, tetapi tidak mengurangi 8 elemen inti.",
+    "identifikasi_bahaya_risiko": "HIRARC per tahapan pekerjaan (mobilisasi, land clearing, penggalian/penimbunan, pengisian solar, pekerjaan kantor, demobilisasi, housekeeping) dengan bahaya dan risiko yang spesifik (DT menabrak saat manuver, solar tumpah, unit terguling dari trailer). Ada penilaian terukur P x C dengan tingkat R/S/T. Tidak ada kolom risiko sisa setelah pengendalian, sehingga 75, bukan 100.",
+    "pengendalian_risiko_apd": "Pengendalian spesifik per bahaya (banksman, batas kecepatan, SIM sesuai unit, oil spill kit, APAR, larangan merokok, kapasitas trailer, pengikatan oleh juru ikat) memakai rekayasa, administratif, dan APD; ada Work Permit dan JSA. APD pada HIRARC sering generik ('Gunakan APD selama bekerja yang sesuai') dan matriks APD hanya helm, sepatu, rompi, kacamata, sehingga 75.",
+    "kepatuhan_regulasi_standar": "Standar disebut spesifik (OHSAS 18001:2007, AS/NZS 4360:2004, ANSI/ISEA Z89.1, ASTM F2413, EN ISO 20345, EN 166). Tidak ada UU 1/1970, PP 50/2012, atau Permenaker. Persyaratan kompetensi dan sertifikasi bersifat umum ('sertifikat kompetensi yang masih berlaku', SIM sesuai unit, defensive driving), dan Lampiran 4 kosong. Maka satu sisi spesifik dan sisi lain umum: 75.",
+    "tanggap_darurat": "Ada alur pelaporan keadaan darurat, tabel kontak (satu orang per pihak), satu kali latihan APAR, dan satu APAR 3 kg di truk. Tidak ada jalur evakuasi atau titik kumpul, tidak ada P3K, tidak ada skenario darurat spesifik pekerjaan, dan penanggulangan diserahkan ke PT HKi. Sarana dan skenario belum cukup untuk 75, sehingga 50."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "HSE Plan kontraktor pekerjaan jalan tol yang lengkap secara struktur dengan HIRARC bermatriks risiko dan program yang jelas. Kelemahan: tidak ada risiko sisa, rujukan regulasi nasional tidak ada, dan tanggap darurat minim (tanpa evakuasi/P3K). Teks ekstraksi memiliki spasi hilang di tabel HIRARC dan halaman 27 tidak ada, tetapi isinya dapat dipahami."
+}

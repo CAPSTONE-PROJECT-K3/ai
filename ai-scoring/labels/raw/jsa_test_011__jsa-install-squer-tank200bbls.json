@@ -1,0 +1,74 @@
+{
+  "file_name": "jsa_test_011__jsa-install-squer-tank200bbls.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 50,
+    "kepatuhan_regulasi_standar": 25,
+    "tanggap_darurat": 50
+  },
+  "elements_found": [
+    "identitas pekerjaan",
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "penanggung jawab/pelaksana",
+    "tanda tangan/persetujuan"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {
+        "page": 1,
+        "quote": "Job Description: INSTALL SQUER TANK / POP TANK"
+      },
+      {
+        "page": 2,
+        "quote": "Prepared by:"
+      },
+      {
+        "page": 1,
+        "quote": "Masker(gasprotector)"
+      }
+    ],
+    "identifikasi_bahaya_risiko": [
+      {
+        "page": 1,
+        "quote": "bebasdarigasberacun&gasmudahbakar"
+      }
+    ],
+    "pengendalian_risiko_apd": [
+      {
+        "page": 1,
+        "quote": "bebasdarigasberacun&gasmudahbakar"
+      },
+      {
+        "page": 1,
+        "quote": "KritikalBECKHUEtadakbolehuntukangkat"
+      }
+    ],
+    "tanggap_darurat": [
+      {
+        "page": 1,
+        "quote": "Alatpemadamapiringan"
+      },
+      {
+        "page": 1,
+        "quote": "jikaterjadiemergensyBLOWPRESSURE"
+      }
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/7 elemen (penilaian longgar pada dua elemen): identitas (job description, area/unit, tanggal, nomor JSA, W/O No), 5 job step, potential hazard, control statement, APD (masker gas protector, 'manfaat menggunakan PPE', seragam/badge), pelaksana (leader, petugas HSE, crew), dan blok 'Prepared by' dengan nama dan nomor registrasi (satu-satunya tanda tangan/persetujuan; tidak ada diperiksa/disetujui). Skor 100.",
+    "identifikasi_bahaya_risiko": "Campuran spesifik dan generik. Spesifik untuk langkah 3-4 (hydraulic tidak proper, telescopic boom menerjang instalasi, grounding/plug sumber api, H2S dan gas mudah bakar, oil spill) tetapi langkah 1 'kecelakaan terhadap pekerja, aset fisik' generik. Tidak ada penilaian risiko dan risiko sisa; bahaya confined space/lifting tank tidak eksplisit. Anchor 50.",
+    "pengendalian_risiko_apd": "Sebagian pengendalian spesifik (HSE memastikan tangki bebas gas beracun dan gas mudah bakar sebelum masuk, beckhue tidak untuk angkat, knek boomtruck mengawasi dan aba-aba, cek sling dan shackle), tetapi banyak bahaya tanpa pengendalian yang sesuai (grounding/plug, oil spill, hydraulic) dan pengendalian langkah 1 serta 5 generik. APD hanya masker gas protector dan 'manfaat menggunakan PPE'. Tidak ada PTW/gas test terukur. Anchor 50.",
+    "kepatuhan_regulasi_standar": "Tidak ada rujukan regulasi/standar maupun kompetensi/sertifikasi. Hanya 'check semua prosedur' dan 'prosedur bekerja yang aman' sekilas; nomor registrasi pembuat JSA bukan persyaratan. Anchor 25.",
+    "tanggap_darurat": "Ada beberapa elemen tanpa prosedur jelas: APAR/alat pemadam api ringan, safety sign, oil sorbent, petugas HSE siaga, dan instruksi jalur tidak terhalang selang/kabel bila terjadi emergensi blow pressure, kebakaran, atau bocor gas racun. Tidak ada kontak darurat, titik kumpul, P3K, atau peran terstruktur. Anchor 50."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "JSA pemasangan squer tank di area gas dengan bahaya H2S/gas mudah bakar yang spesifik dan beberapa elemen darurat, tetapi pengendalian tidak merata, tanpa penilaian risiko dan tanpa regulasi/kompetensi. Teks ekstraksi kehilangan spasi dan penuh typo dari sumber; PDF halaman 1-2 dibuka untuk verifikasi."
+}

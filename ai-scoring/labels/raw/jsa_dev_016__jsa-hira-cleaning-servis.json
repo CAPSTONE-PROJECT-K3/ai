@@ -1,0 +1,50 @@
+{
+  "file_name": "jsa_dev_016__jsa-hira-cleaning-servis.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 100,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 75,
+    "tanggap_darurat": 0
+  },
+  "elements_found": [
+    "identitas pekerjaan",
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "penanggung jawab atau pelaksana pekerjaan",
+    "tanda tangan/persetujuan"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "JOBSAFETYANALISYS CLEANINGSERVIS | Nomor :/JSA/INKA/2018 Tanggal : Revisi : - Halaman :1dari1"},
+      {"page": 1, "quote": "DibuatOleh Sta f | DiperiksaOleh: SM | DianalisadanDisahkanOleh: DepartemenMMLH AgusPurwanto"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 7, "quote": "Tersandung , terbentur , kejatuhan material t erpleset , Tertabrak"},
+      {"page": 7, "quote": "Kemungkinan(p) | Keparahanb(s) | PenialaianRisisko(pxs)"},
+      {"page": 7, "quote": "PerhitunganSisa Risiko | Peraturan Terkait"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 8, "quote": "Jagajarakamanketki aadaproses pengelasandanpenggerindaan , bilaperlugu nak ankacamata safe ty"},
+      {"page": 1, "quote": "Gunakan masker dan kacamata safety"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 7, "quote": "UUNo01 Tah un 197 0 /MEN, Per08 . /2010"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/7 elemen ada: judul dan nomor JSA (tanggal kosong tetapi nama pekerjaan dan nomor ada), 3 langkah kerja, bahaya dan risiko, tindakan pengendalian, APD (helm, sepatu safety, masker, sarung tangan karet), kolom Penanggung Jawab di HIRA (Petugas Patroli, Petugas CS), tanda tangan Dibuat/Diperiksa/Disahkan.",
+    "identifikasi_bahaya_risiko": "Ada JSA plus HIRA lengkap: bahaya spesifik per aktivitas (tersandung, tertabrak forklift, percikan las, kebisingan, debu blasting, uap kimia kamar mandi, manual handling), kategori bahaya berkode, matriks 5x5 (kemungkinan x keparahan) dengan hasil perhitungan, dan kolom Perhitungan Sisa Risiko. Sesuai anchor 100.",
+    "pengendalian_risiko_apd": "Pengendalian spesifik (jalur hijau, jarak aman dari forklift, kacamata untuk percikan, masker untuk uap/debu, teknik angkat, tanda awas licin) dan kolom hirarki pengendalian dipakai, tetapi praktis hanya administratif dan APD tanpa rekayasa/eliminasi; tidak ada pelindung telinga untuk bahaya kebisingan. Sesuai anchor 75.",
+    "kepatuhan_regulasi_standar": "Kolom Peraturan Terkait mengutip UU No. 01 Tahun 1970 dan Permenaker Per.08/MEN/2010 (rujukan spesifik). Persyaratan kompetensi hanya umum (safety induction petugas, dianalisa Ahli K3 Umum). Salah satu spesifik, yang lain umum: anchor 75.",
+    "tanggap_darurat": "Tidak ada instruksi darurat, kontak darurat, titik kumpul, P3K/APAR terkait pekerjaan. Kata P3K hanya muncul pada skala keparahan."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "JSA dan HIRA pekerjaan cleaning service dengan matriks risiko dan risiko sisa yang lengkap serta rujukan regulasi, tetapi pengendalian bertumpu pada administratif/APD dan tidak ada tanggap darurat. Tabel JSA di halaman 1 terekstrak berantakan namun isinya masih terbaca."
+}

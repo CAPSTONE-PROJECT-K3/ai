@@ -1,0 +1,60 @@
+{
+  "file_name": "jsa_dev_034__jsa-pengelasan-diatas-scaffolding.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 50,
+    "tanggap_darurat": 25
+  },
+  "elements_found": [
+    "identitas pekerjaan",
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "penanggung jawab atau pelaksana pekerjaan",
+    "tanda tangan/persetujuan"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "No. Dok.: SOP-09-02-L7-00"},
+      {"page": 1, "quote": "Pengelasan diatas scaffolding"},
+      {"page": 1, "quote": "MMP Warehouse Cikarang Fase 3"},
+      {"page": 1, "quote": "Dony Febriyan"},
+      {"page": 2, "quote": "Dibuat Oleh :"},
+      {"page": 2, "quote": "Disetujui oleh"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 2, "quote": "3.5.1.1 Tersengat Listrik 3.6.1.1 Tersengat Listrik"},
+      {"page": 2, "quote": "3.8.1.1 Sesak napas"},
+      {"page": 2, "quote": "3.10.1.1 Kebakaran"},
+      {"page": 1, "quote": "2.1.1.1.1 Cacat Pemanen Kematain"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 1, "quote": "DC : Checklist Inspeksi Scaffolding, Izin kerja, SOP WAH"},
+      {"page": 1, "quote": "2.5.1.1.1.1.1 DC : Izin kerja, SOP lifitng and rigging, TBM ."},
+      {"page": 2, "quote": "3.2.1.1.1.1.1 DC : TBM, Izin kerja, SOP Hot Work . APAR (Dry Chemical)"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 1, "quote": "DC : Checklist Inspeksi Scaffolding, Izin kerja, SOP WAH"},
+      {"page": 1, "quote": "2.5.1.1.1.1.1 DC : Izin kerja, SOP lifitng and rigging, TBM ."}
+    ],
+    "tanggap_darurat": [
+      {"page": 2, "quote": "3.2.1.1.1.1.1 DC : TBM, Izin kerja, SOP Hot Work . APAR (Dry Chemical)"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/7 elemen (dikonfirmasi dari PDF): nama pekerjaan, lokasi, no. dokumen dan tanggal issue (periode kerja dan jumlah pekerja kosong); 3 aktivitas dengan 22 sub-langkah; kolom potensi bahaya/risiko; kolom tindakan pencegahan DC/EC/APD; checklist APD, peralatan, dan dokumen keselamatan di bagian atas; penanggung jawab Dony Febriyan; blok Dibuat Oleh (K3) dan Disetujui oleh (PM).",
+    "identifikasi_bahaya_risiko": "Bahaya spesifik per langkah dan kategori bahaya utama tercakup: jatuh dari ketinggian, kejatuhan material, tersengat listrik, kebakaran, sesak napas/asap las, flash UV, ergonomi. Kolom 'Risiko' hanya memuat akibat dengan tingkat keparahan (P3K, luka sedang, cacat permanen, kematian) dan kolom kondisi Rutin/Non-rutin, Normal/Emergency; tidak ada penilaian tingkat risiko (kemungkinan x keparahan, matriks) dan tidak ada risiko sisa. Ragu 50 vs 75; dipilih 50 sesuai aturan lebih rendah. Teks ekstraksi acak pada kolom bahaya; isi dikonfirmasi dari PDF.",
+    "pengendalian_risiko_apd": "Kolom pengendalian memakai hierarki DC (dokumen/administratif), EC (rekayasa) dan APD: guardrail + SFBH 2 hook, ventilasi/blower, welding screen dan fire blanket, cap las shade 8, masker respirator, apron, APAR dry chemical, izin kerja, TBM, SOP Hot Work/WAH/lifting. Tidak semua langkah sama spesifiknya: banyak langkah inspeksi scaffolding dan lifting hanya menulis rujukan dokumen (checklist, izin kerja, SOP, TBM) tanpa APD, dan gas test/rescue tidak ada. Anchor 75.",
+    "kepatuhan_regulasi_standar": "Tidak ada regulasi atau standar nasional/internasional dan tidak ada persyaratan kompetensi/sertifikasi personel atau alat (operator, rigger, welder). Hanya rujukan prosedur internal bernama (SOP WAH, SOP Hot Work, SOP Lifting and Rigging, Checklist Inspeksi Scaffolding/alat angkat, Izin kerja) tanpa nomor. Anchor 50.",
+    "tanggap_darurat": "Hanya APAR dry chemical pada langkah pengelasan, fire blanket dan barikade area sebagai pencegahan; tidak ada rescue plan kerja ketinggian, kontak darurat, titik kumpul, atau prosedur darurat. Label 'Emergency' pada kolom kondisi bukan prosedur darurat. Anchor 25."
+  },
+  "text_quality": "rusak",
+  "overall_note": "JSA tabel proyek warehouse dengan struktur lengkap, bahaya spesifik per langkah dan pengendalian berhierarki (DC/EC/APD), tetapi tanpa penilaian tingkat risiko, tanpa regulasi dan kompetensi spesifik, dan tanpa tanggap darurat memadai. Teks ekstraksi kolom tabel sangat acak sehingga PDF asli (2 halaman) dibuka untuk membaca isi."
+}

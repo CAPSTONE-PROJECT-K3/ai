@@ -1,0 +1,63 @@
+{
+  "file_name": "hse_plan_dev_002__3e-rkk-rencana-keselamatan-kerja.pdf",
+  "category": "hse_plan",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 50,
+    "kepatuhan_regulasi_standar": 75,
+    "tanggap_darurat": 75
+  },
+  "elements_found": [
+    "identitas proyek/kontraktor dan ruang lingkup pekerjaan",
+    "kebijakan K3/HSE yang ditandatangani pimpinan",
+    "organisasi K3 beserta tugas dan tanggung jawab",
+    "identifikasi bahaya dan penilaian risiko (HIRADC/IBPR/HIRA)",
+    "program K3 (induction, toolbox meeting, inspeksi, pelatihan)",
+    "APD dan peralatan keselamatan",
+    "prosedur tanggap darurat",
+    "pelaporan/investigasi insiden atau pemantauan kinerja K3 (KPI)"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 5, "quote": "PAKTA KOMITMEN KESELAMATAN KONSTRUKSI"},
+      {"page": 7, "quote": "TABEL 1. IDENTIFIKASI BAHAYA, PENILAIAN RISIKO,PENGENDALIAN RISIKO K3, DAN PROGRAM K3."},
+      {"page": 40, "quote": "5 | LapbulK3LProyek | setai pbulan"},
+      {"page": 40, "quote": "1 | SafetyMorningTalk | 1xseminggu"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 8, "quote": "Terjadi - kecelakaanlalu lintasdengan penggunajalan umum"},
+      {"page": 13, "quote": "E=ExtremeRisk"},
+      {"page": 31, "quote": "2 Terjatuh dari tempat ketni ggian ."}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 9, "quote": "Operator harus punya Surat Izin Operasi"},
+      {"page": 9, "quote": "Galian harus memiliki exit way/jalur"},
+      {"page": 10, "quote": "-Menggunakan APD (Rompi helm , , safetyshoes)dansarungtangan"},
+      {"page": 27, "quote": "5 . Pengguaan APD yang sesuai"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 32, "quote": "Peraturan Pemerintah Nomor 50 tahun 2012 tentang Penerapan SMK3;"},
+      {"page": 32, "quote": "Peraturan Menteri PU Nomor 05/PRT/M/2014 tentang Pedoman SMK3"},
+      {"page": 5, "quote": "2. Menggunakan tenaga kerja kompeten bersertifikat;"}
+    ],
+    "tanggap_darurat": [
+      {"page": 35, "quote": "Lay out/site plan (tentukan tti ik kumpul) danjalurevakuasi"},
+      {"page": 35, "quote": "Hub RS terdekat dan . datangkanambulance apabiladiperlukan"},
+      {"page": 40, "quote": "3. Kotak P3K dengan jumlah yang memadai sesuai ketentuan yang berlaku."},
+      {"page": 40, "quote": "5 | SimulasiKeadaan Darurat | 1kali"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "Delapan elemen ada: sampul/identitas CV Tri Jaya Konstruksi dan pekerjaan gudang benih, Pakta Komitmen + Kebijakan K3 ditandatangani Direktur, struktur penanggung jawab K3 dengan uraian tugas, Tabel 1 IBPR, tabel Program K3 (safety morning talk, toolbox meeting, patrol, induction), APD di kolom pengendalian dan kotak P3K/APAR, rencana penanganan keadaan darurat, serta Lapbul K3L bulanan dan indikator/monitoring di Tabel 2 (elemen 8 tergolong tipis tetapi ada). Skor 100 (8/8).",
+    "identifikasi_bahaya_risiko": "Ada penilaian risiko terukur (kekerapan x keparahan, matriks E/H/M/L) di Tabel 1, tetapi bahaya sangat berulang ('Pekerja terkena alat-alat/benda tajam' hampir di semua baris) dan butir pekerjaan memuat item tidak relevan untuk gudang (cofferdam, pintu pengurasan, tebang pohon sawit, saluran). Tabel kedua lebih spesifik per pekerjaan (galian longsor, tersengat listrik, terjatuh dari ketinggian) tetapi tanpa tingkat risiko. Tidak ada risiko sisa. Banyak yang generik/berulang, jadi 50.",
+    "pengendalian_risiko_apd": "Pengendalian mayoritas berulang: APD (rompi, helm, safety shoes, sarung tangan) dan 'alat kerja yang baik'. Ada beberapa kontrol spesifik (SIO operator, rambu/police line, pagar pengaman, pengatur lalu lintas, exit way galian), namun Tabel 2 sebagian besar paket generik (metode, instruksi kerja, rambu, pelatihan, APD yang sesuai). Tidak ada PTW/LOTO. Sebagian besar generik dan mengandalkan APD, jadi 50.",
+    "kepatuhan_regulasi_standar": "Rujukan regulasi spesifik dan relevan (UU 2/2017, UU 13/2003, PP 50/2012, Permenaker PER.05/MEN/1996, Permen PU 05/PRT/M/2014). Kompetensi hanya sebagian spesifik (SIO operator alat berat, SIM driver, 'tenaga kerja kompeten bersertifikat'); bagian Kompetensi (C.2) kosong dan tidak ada persyaratan Ahli K3. Karena ragu antara 75 dan 100, dipilih 75.",
+    "tanggap_darurat": "Ada prosedur penanganan untuk kecelakaan, kebakaran, serangan penyakit; sarana (kotak P3K, ambulans/tandu, APAR, daftar nomor telepon penting, site plan titik kumpul/jalur evakuasi); struktur peran Emergency dan P3K dengan uraian tugas; simulasi darurat dan pelatihan P3K. Skenario kurang spesifik terhadap pekerjaan, nomor kontak dan titik kumpul belum diisi. Skor 75."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "RKK lengkap secara struktur dan memiliki IBPR bermatriks, tetapi bahaya dan pengendalian banyak berulang/generik dan sebagian disalin dari proyek lain (cofferdam, saluran). Regulasi spesifik, tanggap darurat memadai tetapi tidak spesifik terhadap pekerjaan."
+}

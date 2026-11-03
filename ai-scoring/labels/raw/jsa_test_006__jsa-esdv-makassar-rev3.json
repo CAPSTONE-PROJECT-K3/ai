@@ -1,0 +1,60 @@
+{
+  "file_name": "jsa_test_006__jsa-esdv-makassar-rev3.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 100,
+    "kepatuhan_regulasi_standar": 75,
+    "tanggap_darurat": 50
+  },
+  "elements_found": [
+    "Identitas pekerjaan (nama pekerjaan, lokasi, tanggal atau nomor dokumen)",
+    "Urutan langkah kerja",
+    "Potensi bahaya per langkah",
+    "Pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "Penanggung jawab atau pelaksana pekerjaan",
+    "Tanda tangan/persetujuan (disusun, diperiksa, disetujui)"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "Pekerjaan Pemasangan Paket ESDV & MOV di Jalur Penerimaan | 23 -Feb -21"},
+      {"page": 1, "quote": "REQUIRE/RECOMENDEDPPE APD YANG DIBUTUHKAN/DISARANKAN Helm Safety SepatuSafety Coverall Kaos tangan masker Welding APD Face Shield Life Jacket"},
+      {"page": 14, "quote": "DISTRIBUSI : ASLI (Disimpan penanggung jawab pekerjaan ) Salinan disimpan HSE (Arsip) | Dibuat , | Disetujui , | Disetujui ,"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 3, "quote": "c Terjatuh dari ketinggian . d TertimpaMaterial ."},
+      {"page": 8, "quote": "a Kebakaran /Peledakan ."},
+      {"page": 9, "quote": "e Terjatuh padaperairan ."}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 3, "quote": "-pekerjawajib menggunakan full bodyharnessdan dikaitkan saat bekerjadi"},
+      {"page": 7, "quote": "pasangkan LOTO pada Gate valve yang dilakukan Isolasi dan kunci"},
+      {"page": 8, "quote": "lakukan gastester sebelum dilakukan pengisian N2"},
+      {"page": 7, "quote": "-pastikan Operatormemiliki SIO yang masih berlaku"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 14, "quote": "pastikan lisensi dan ijin bapeten untuk operator pengetesan"},
+      {"page": 3, "quote": "-pastikan saat pemasangan scaffolding dipasang oleh orang yang berkompeten dan sertfikasi"},
+      {"page": 6, "quote": "-pastikan SILO masih berlaku"}
+    ],
+    "tanggap_darurat": [
+      {"page": 8, "quote": "standby APAR dilokasi pengisian N2"},
+      {"page": 12, "quote": "sediakan kotak p3k terutamagelaspencuci matadan insto"},
+      {"page": 10, "quote": "berhenti bekerja dan segera mencari tempat aman yang jauh dari area bau gas"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/7 elemen ada: header pekerjaan (nama, lokasi ITM Makassar, tanggal 23 Feb 21, Revisi), 13+ kelompok langkah kerja, kolom bahaya, kolom tindakan/pengendalian, daftar APD, kolom PIC, dan blok Dibuat/Disetujui dengan tiga nama. Anchor 100.",
+    "identifikasi_bahaya_risiko": "Bahaya spesifik per langkah dan mencakup bahaya utama (jatuh dari ketinggian, kebakaran/peledakan, kebocoran LPG, tersengat listrik, tenggelam di perairan, radiasi, galian). Namun tidak ada penilaian tingkat risiko (tidak ada matriks/nilai/level) dan tidak ada risiko sisa. Sesuai anchor 50 (tidak ada penilaian tingkat risiko sama sekali).",
+    "pengendalian_risiko_apd": "Hampir setiap bahaya punya pengendalian spesifik dan bertingkat: isolasi, LOTO, gas tester, inspeksi scaffolding berlabel, safety line, rigger/sinyalman, chain block, ditambah APD spesifik (full body harness, life jacket, welding glove/apron, ear muff, masker, kacamata). Izin kerja/SIKA pekerjaan panas, work permit, dan LOTO disebut. Anchor 100.",
+    "kepatuhan_regulasi_standar": "Persyaratan kompetensi/sertifikasi spesifik: SIO operator, SILO forklift, scaffolding oleh orang berkompeten bersertifikat, lisensi dan izin BAPETEN untuk radiografi, lisensi welder, safety induction dan safety passport Pertamina. Tidak ada rujukan regulasi bernomor/nama (UU, Permenaker, ISO). Hanya satu dari dua sisi yang spesifik, anchor 75.",
+    "tanggap_darurat": "Hanya beberapa elemen terkait pekerjaan: APAR standby saat purging N2 dan genset, lifebuoy standby di area perairan, kotak P3K dengan pencuci mata, instruksi menjauh dari area bau gas. Tidak ada prosedur darurat terpadu, kontak darurat, titik kumpul, atau rescue plan kerja ketinggian. Anchor 50."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "JSA lengkap dan sangat rinci untuk pengendalian, bahaya spesifik per langkah, tetapi tanpa penilaian tingkat risiko dan tanpa rujukan regulasi bernomor. Teks ekstraksi memiliki spasi yang menyatu dan kolom tabel tergabung, tetapi isi masih dapat dipahami."
+}

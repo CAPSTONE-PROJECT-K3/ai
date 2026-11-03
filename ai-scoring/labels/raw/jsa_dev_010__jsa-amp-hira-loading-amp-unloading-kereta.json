@@ -1,0 +1,54 @@
+{
+  "file_name": "jsa_dev_010__jsa-amp-hira-loading-amp-unloading-kereta.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 75,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 75,
+    "tanggap_darurat": 0
+  },
+  "elements_found": [
+    "identitas pekerjaan",
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "penanggung jawab/pelaksana",
+    "tanda tangan/persetujuan"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "Nomor :126/JSA/INKA/2018 Tanggal :18Oktober2018"},
+      {"page": 1, "quote": "No | UrutanLangkahKerja | PotensiBahayadanRisiko | TindakanPengendalian"},
+      {"page": 3, "quote": "DibuatOleh SPV | DiperiksaOleh: SM | DianalisadanDisahkanOleh: DepartemenMMLH(AhliK3) AgusPurwanto"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 1, "quote": "Sling crane putus , kereta terguling , jig atau rangka putus"},
+      {"page": 2, "quote": "Ikatan tali putus, jatuh dari ketinggian"},
+      {"page": 4, "quote": "Kemungkinan(p) | Keparahanb(s) | PenialaianRisisko(pxs)"},
+      {"page": 5, "quote": "Skor 10-16 | Perluti ndakanperbaikandankontrol"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 2, "quote": "Pastikan ikatan sudah kencang dan aman, saat menali atau menutupi terpal di"},
+      {"page": 1, "quote": "Pastikan crane dalam keadaan layak (Sertifki at masih berlaku)"},
+      {"page": 4, "quote": "Hirarki Pengendal ian"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 4, "quote": "UUNo1 tah un1 9 70 & PP50 tahun 201 4"},
+      {"page": 1, "quote": "Pastikan crane dalam keadaan layak (Sertifki at masih berlaku)"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/7 elemen ada. JSA Loading Kereta nomor 126/JSA/INKA/2018 tanggal 18 Oktober 2018 dengan langkah, bahaya, tindakan pengendalian; field APD di header kosong tetapi helm, rompi, sepatu keselamatan, sarung tangan disebut di kolom pengendalian; penanggung jawab (supervisor) dan blok tanda tangan Dibuat/Diperiksa/Disahkan. HIRA terlampir dihitung sebagai bukti tambahan.",
+    "identifikasi_bahaya_risiko": "Bahaya spesifik per langkah (sling crane putus, kereta terguling, jatuh dari ketinggian saat menutup terpal, armada menabrak fasilitas) dan HIRA lampiran memuat matriks kemungkinan x keparahan dengan skor dan kategori warna. Kolom 'Perhitungan Sisa Risiko' ada tetapi kosong, jadi tidak ada risiko sisa. Anchor 75.",
+    "pengendalian_risiko_apd": "Kontrol spesifik untuk hampir semua bahaya (briefing, pendampingan security, ganjal, stoper, jig, scaffolding atau crane untuk menutup terpal), ditambah kolom hierarki pengendalian di HIRA yang hanya diisi administratif/APD (tidak ada rekayasa/eliminasi). APD generik (helm, rompi, sepatu, sarung tangan) dan tidak ada harness untuk kerja ketinggian. Tidak ada PTW. Anchor 75.",
+    "kepatuhan_regulasi_standar": "Kolom 'Peraturan Terkait' di HIRA menyebut UU No 1 tahun 1970 dan PP 50 (tertulis tahun 2014). Peralatan: crane layak dengan sertifikat masih berlaku; operator forklift telah diberi pelatihan (tanpa SIO spesifik). Rujukan regulasi spesifik, kompetensi baru sebagian spesifik, sehingga anchor 75.",
+    "tanggap_darurat": "Tidak ada kontak darurat, APAR, P3K, titik kumpul, rescue plan, atau prosedur darurat di JSA maupun HIRA. Anchor 0."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "JSA loading kereta dengan lampiran HIRA yang memuat matriks risiko dan rujukan UU 1/1970 & PP 50. Bahaya dan kontrol cukup spesifik, risiko sisa kosong, dan tidak ada aspek tanggap darurat. Teks tabel HIRA sebagian terinterleave tetapi isinya dapat dipahami (dikonfirmasi dengan PDF halaman 1, 4, 5)."
+}

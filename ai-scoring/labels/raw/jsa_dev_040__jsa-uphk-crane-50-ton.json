@@ -1,0 +1,43 @@
+{
+  "file_name": "jsa_dev_040__jsa-uphk-crane-50-ton.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 25,
+    "kepatuhan_regulasi_standar": 25,
+    "tanggap_darurat": 0
+  },
+  "elements_found": [
+    "identitas pekerjaan",
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "penanggung jawab atau pelaksana pekerjaan",
+    "tanda tangan/persetujuan"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "No . SPK/WO : 0953 .SPMK/061KRMMSU/23 Pekerjaan :JasaSewaCrane50ton NamaPerusahaan :PT RindantaAbadi . LokasiPekerjaan :PLTGUKeramasan"},
+      {"page": 1, "quote": "Disetujui Oleh,"},
+      {"page": 1, "quote": "Pembuat JSA,"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 1, "quote": "- Terti mpa beban berat"},
+      {"page": 1, "quote": "- Terjepit saat loading barang"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/7 elemen ada: identitas (No SPK/WO, pekerjaan, perusahaan, lokasi, tgl terbit), 3 langkah kerja, kolom bahaya, kolom pengendalian, APD (Body Harness), pembuat JSA/pemberi jobs/TL K3L, serta blok tanda tangan Disetujui/Diketahui/Pembuat JSA. Sesuai anchor 100 (7/7).",
+    "identifikasi_bahaya_risiko": "Ada lima bahaya (tertimpa beban, tertabrak kendaraan, tersengat listrik, terjepit, terbentur kepala) tetapi daftar yang sama diulang persis di ketiga langkah, tanpa kaitan dengan perbedaan aktivitas (mis. memasang rotor vs mengangkat chasing). Tidak ada penilaian tingkat risiko dan risiko sisa. Bahaya utama lifting (tertimpa beban) ada, tetapi bahaya khusus crane (crane terguling, tali sling putus, kontak dengan beban ayun) tidak ada. Anchor 50: generik/berulang dan tanpa penilaian risiko.",
+    "pengendalian_risiko_apd": "Pengendalian hanya dua baris yang sama di tiap langkah: 'Memakai APD lengkap dan menggunakan alat sesuai prosedur' dan 'Memakai Body Harness safety'. Tidak dipetakan ke bahaya tertentu, tidak ada kontrol rekayasa/administratif (rigger, signalman, area barikade, PTW lifting, pemeriksaan sling). Body harness tidak berkaitan dengan bahaya yang tercantum. Sangat minim dan generik, mendekati anchor 25 (batas dengan 50, dipilih yang lebih rendah).",
+    "kepatuhan_regulasi_standar": "Tidak ada rujukan regulasi, standar, atau persyaratan kompetensi (operator SIO, rigger, riksa uji crane). Hanya frasa sekilas 'alat sesuai prosedur' dan header Integrated Management System. Anchor 25.",
+    "tanggap_darurat": "Tidak ada instruksi darurat, kontak darurat, APAR, P3K, atau titik kumpul di dokumen. Anchor 0."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "JSA satu halaman berbentuk tabel dengan struktur lengkap dan tanda tangan, tetapi isi bahaya identik di setiap langkah, pengendalian hanya APD generik, tanpa penilaian risiko, regulasi, maupun tanggap darurat. Teks hasil ekstraksi banyak kata tergabung tanpa spasi namun masih terbaca dan sesuai PDF."
+}

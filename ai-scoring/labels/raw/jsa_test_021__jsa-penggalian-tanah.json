@@ -1,0 +1,53 @@
+{
+  "file_name": "jsa_test_021__jsa-penggalian-tanah.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 75,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 75,
+    "tanggap_darurat": 0
+  },
+  "elements_found": [
+    "identitas pekerjaan",
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "penanggung jawab atau pelaksana pekerjaan",
+    "tanda tangan/persetujuan"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "PENGGALIAN TANAH"},
+      {"page": 1, "quote": "APD WAJIB :"},
+      {"page": 1, "quote": "Disiapkan Oleh"},
+      {"page": 1, "quote": "Supervisor/Work Leader"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 3, "quote": "BahayaGravitasi: Kondisitanah"},
+      {"page": 3, "quote": "Pekerjatertmi paalat berat"},
+      {"page": 8, "quote": "Probability = (FP+PA+SP+PP+KP)"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 3, "quote": "Flagmanselalu mengawasijalannyapergerakan alatberat"},
+      {"page": 2, "quote": "Pastki anPekerjamenggunakan APDwajibdanmaskerdebu"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 2, "quote": "Operatorharusterlathi dan memilikisuratijinoperasi(SIO)"},
+      {"page": 2, "quote": "Pastki anSILOValid"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/7 elemen ada: nama pekerjaan PENGGALIAN TANAH, proyek/perusahaan; 5 langkah kerja; bahaya, tindakan pengendalian, daftar APD wajib; Supervisor/Work Leader; kolom Disiapkan/Direview/Diverifikasi/Disetujui dengan kolom tanda tangan (kosong tetap dihitung ada).",
+    "identifikasi_bahaya_risiko": "Bahaya per langkah cukup spesifik (peralatan rusak, alat terguling/pekerja tertimpa, tertabrak SIMOP, debu/heat stress, gigitan ular, terperosok, ergonomi) dengan matriks PR x SV = RR (L/M/H) dan risiko sisa. Namun bahaya utama galian seperti longsor dinding galian, jatuh ke galian, dan utilitas bawah tanah tidak tercantum; beberapa bahaya (SIMOP, heat stress) berulang di beberapa langkah. Anchor 75.",
+    "pengendalian_risiko_apd": "Pengendalian cukup spesifik dan memakai beberapa tingkat hierarki (flagman, barikade/signboard, inspeksi alat, SIO, induksi, JSA, APD). Kekurangan: banyak kalimat berulang di tiap langkah ('Seluruh pekerja menggunakan APD wajib'), APD sebagian generik, tidak ada PTW atau izin kerja khusus galian. Anchor 75.",
+    "kepatuhan_regulasi_standar": "Persyaratan kompetensi spesifik (operator ber-SIO, SILO valid, alat lulus inspeksi, induksi HSSE dan training matrix, hierarchy of control). Tidak ada rujukan regulasi dengan nomor/nama (UU/Permenaker). Anchor 75.",
+    "tanggap_darurat": "Tidak ada instruksi darurat terkait pekerjaan (tidak ada kontak darurat, APAR, P3K tindakan, titik kumpul, rescue). Kata P3K dan kebakaran hanya muncul di tabel definisi severity."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "JSA penggalian tanah proyek JTB dengan format lengkap dan matriks risiko beserta risiko sisa; pengendalian dan kompetensi cukup spesifik. Teks ekstraksi spasi hilang tetapi isi dapat dipahami. Tidak ada aspek tanggap darurat."
+}

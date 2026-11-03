@@ -1,0 +1,75 @@
+{
+  "file_name": "jsa_dev_015__jsa-galian.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 75,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 75,
+    "tanggap_darurat": 0
+  },
+  "elements_found": [
+    "identitas pekerjaan",
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "penanggung jawab/pelaksana",
+    "tanda tangan/persetujuan"
+  ],
+  "elements_missing": [
+    "APD yang dibutuhkan"
+  ],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {
+        "page": 1,
+        "quote": "Disiapkanoleh/ Preparedby | Mengetahui | Disetujuioleh/Approvedby | PengawasLangsung"
+      },
+      {
+        "page": 1,
+        "quote": "Excalator - Buldozer - DumpTruck -"
+      },
+      {
+        "page": 1,
+        "quote": "No Dokumen/DocNumber :02/JSA/VS/II/2018"
+      }
+    ],
+    "identifikasi_bahaya_risiko": [
+      {
+        "page": 2,
+        "quote": "Tertabrak - Terlindas - Terperosok - TertimbunLongsor -"
+      }
+    ],
+    "pengendalian_risiko_apd": [
+      {
+        "page": 2,
+        "quote": "Memastikan kondisi lahan atau area tidak rawanlongsor"
+      },
+      {
+        "page": 2,
+        "quote": "Pemasangan tanda - pemberitahuan atau rambu-rabu jika ada alat berat yang sedang beroperasi"
+      }
+    ],
+    "kepatuhan_regulasi_standar": [
+      {
+        "page": 1,
+        "quote": "memiliki SIO yang dikeluarkan oleh Departemen Ketenagakerjaan"
+      },
+      {
+        "page": 1,
+        "quote": "STNK atau surat izin jalan dari kepolisian dan KIR dari Dinas"
+      }
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "6/7 elemen: identitas (proyek Waduk Pidekso, job type Galian, No JSA, tanggal berlaku), 4 langkah, kemungkinan risiko, pencegahan, pelaksana/pengawas langsung (PT Viratama), blok tanda tangan (kosong tetap dihitung). Tidak ada APD yang dibutuhkan: kolom berjudul 'Incl APD/PPE' tetapi tidak ada satu pun APD disebut. Skor 75.",
+    "identifikasi_bahaya_risiko": "Bahaya spesifik alat berat/galian (tertabrak, terlindas, terperosok, tertimbun longsor) tetapi hampir identik di semua langkah, tidak ada penilaian tingkat risiko atau risiko sisa, dan bahaya lain (utilitas bawah tanah, jatuh ke galian, debu/bising) tidak ada. Anchor 50.",
+    "pengendalian_risiko_apd": "Pengendalian spesifik dan dapat dilaksanakan (TBM, checklist alat, flagman, rambu, area bebas orang, cek lahan rawan longsor, isyarat sebelum menggali), terutama administratif/rambu. Tidak ada APD sama sekali dan tidak ada pengendalian rekayasa seperti shoring/sloping. Anchor 75.",
+    "kepatuhan_regulasi_standar": "Persyaratan kompetensi/sertifikasi spesifik: SILO alat berat, SIO operator, SIM B operator dump truck, STNK dan KIR dump truck. Tidak ada rujukan regulasi dengan nomor/nama. Satu sisi spesifik, sisi lain tidak ada. Anchor 75.",
+    "tanggap_darurat": "Tidak ada aspek tanggap darurat (tidak ada APAR, P3K, kontak darurat, evakuasi, rescue). Flagman bukan prosedur darurat. Skor 0."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "JSA galian dengan alat berat berfokus pada tertabrak/terlindas/longsor dengan pengendalian administratif spesifik dan syarat SIO/SILO/KIR, tetapi tanpa APD, tanpa penilaian risiko, dan tanpa tanggap darurat. Teks ekstraksi sebagian rusak di header dan pengulangan kalimat; PDF halaman 1-3 dibuka untuk verifikasi."
+}

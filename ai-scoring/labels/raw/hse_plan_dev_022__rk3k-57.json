@@ -1,0 +1,69 @@
+{
+  "file_name": "hse_plan_dev_022__rk3k-57.pdf",
+  "category": "hse_plan",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 75,
+    "pengendalian_risiko_apd": 50,
+    "kepatuhan_regulasi_standar": 100,
+    "tanggap_darurat": 75
+  },
+  "elements_found": [
+    "identitas proyek/kontraktor dan ruang lingkup pekerjaan",
+    "kebijakan K3/HSE yang ditandatangani pimpinan",
+    "organisasi K3 beserta tugas dan tanggung jawab",
+    "identifikasi bahaya dan penilaian risiko (HIRADC/IBPR/HIRA)",
+    "program K3 (induction, toolbox meeting, inspeksi, pelatihan)",
+    "APD dan peralatan keselamatan",
+    "prosedur tanggap darurat",
+    "pelaporan/investigasi insiden atau pemantauan kinerja K3 (KPI)"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "PRESERVASI JALAN PURUK CAHU - P. PUNJUNG"},
+      {"page": 5, "quote": "menetapkan Kebijakan K3 sebagai berikut"},
+      {"page": 6, "quote": "Saya yang bertandatangan dibawah ini selaku pimpinan perusahaan siap dan bersedia untuk menerapkan Sistim Manajemen Keselamatan dan Kesehatan"},
+      {"page": 8, "quote": "Tugas,Tanggung Jawab dan Wewenang Tenaga Keselamatan Konstruksi :"},
+      {"page": 27, "quote": "TABEL 1 : IDENTIFIKASI BAHAYA, PENILAIAN RESIKO, PENGENDALIAN DAN PELUANG (IBRP)"},
+      {"page": 7, "quote": "Pertemuan kelompok kerja (toolbox meeting)"},
+      {"page": 20, "quote": "Alat pelindung diri (APD) diberikan kepada pekerja sesuai dengan jenis pekerjaan"},
+      {"page": 10, "quote": "DIAGRAM ALIR KEADAAN DARURAT"},
+      {"page": 24, "quote": "Penyelidikan insiden (kecelakaan, kejadian berbahaya, dan penyakit akibat kerja)"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 27, "quote": "3 | 3 | 9 | Fatal | Monitoring, Administratif | 0 | 0 | 0 | Zero Accident"},
+      {"page": 29, "quote": "Terluka oleh percikan aspal panas - luka berat"},
+      {"page": 29, "quote": "Tertusuk paku saat pemasangan bekisiting"},
+      {"page": 30, "quote": "Terjatuh saat mengecat - luka berat"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 29, "quote": "Instruksi sebelum kerja dan Metode Pelaksanaan Pekerjaan, penggunaan APD Standart serta"},
+      {"page": 20, "quote": "Alat pelindung diri (APD) diberikan kepada pekerja sesuai dengan jenis pekerjaan"},
+      {"page": 21, "quote": "Seluruh alat berat dan perkakas yang akan digunakan harus lolos tahapan inspeksi"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 7, "quote": "Undang-Undang Nomor 2 Tahun 2017 tentang Jasa Konstruksi"},
+      {"page": 7, "quote": "PeraturanMenteriPUNomor05/PRT/M/2014"},
+      {"page": 20, "quote": "Setiap Operator alat angkat harus memiliki SIO (Surat Izin Operasi)"},
+      {"page": 29, "quote": "Menteri PU Nomor 05/PRT/M/2014"}
+    ],
+    "tanggap_darurat": [
+      {"page": 9, "quote": "Memastikan kesiapan tim dan peralatan keadaan darurat tersedia sesuai kondisi lapangan"},
+      {"page": 9, "quote": "Mendata seluruh personil dan menugaskan Tim P3K dalam pencarian orang yang hilang"},
+      {"page": 22, "quote": "Pertolongan P3K berupa P3K dengan jumlah 1 kotak untuk setiap 25 pekerja"},
+      {"page": 13, "quote": "TanggapDarurat | TimTanggapDarurat"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "8/8 elemen ada: identitas PT Bogajaya Tirtamarga dan paket preservasi jalan; kebijakan/komitmen K3 (hal. 5-6) ditambah Fakta Komitmen Keselamatan Konstruksi bertanda tangan Direktur (hal. 4, gambar); struktur organisasi SMKK dan tugas tanggung jawab (hal. 8-9); Tabel 1 IBRP; program induksi, safety morning, toolbox meeting, inspeksi, pelatihan; APD; diagram alir keadaan darurat dan D2; pelaporan/penyelidikan insiden dan sasaran SR. Anchor 100.",
+    "identifikasi_bahaya_risiko": "Tabel IBRP 22 uraian kegiatan dengan bahaya spesifik per jenis pekerjaan (percikan aspal panas, tertabrak kendaraan/alat berat, tertusuk paku bekisting, jatuh saat mengecat) dan penilaian risiko terukur (kemungkinan x keparahan = nilai, tingkat Fatal/Besar/Sedang/Kecil). Kolom penilaian sisa risiko ada tetapi seluruhnya 0/0/0 'Zero Accident', tidak kredibel sebagai risiko sisa. Beberapa bahaya diulang generik ('Terluka karena alat kerja ringan') dan beberapa kegiatan (Manajemen Mutu, K3) generik. Anchor 75.",
+    "pengendalian_risiko_apd": "Kolom pengendalian awal hampir identik di semua kegiatan ('Instruksi sebelum kerja dan Metode Pelaksanaan Pekerjaan, penggunaan APD Standart serta Lokasi diberikan rambu peringatan') dan pengendalian lanjutan hanya 'Monitoring, Administratif'. Tabel 2 juga berulang (APD, rambu, instruksi kerja, pelatihan). Ada beberapa persyaratan umum yang lebih konkret (operator alat angkat ber-SIO, alat berat lolos inspeksi dan stiker laik operasi, izin kerja/JSA, manajemen lalu lintas, daftar APD pada contoh JSA) tetapi tidak dipetakan ke tiap bahaya. Anchor 50: sebagian besar generik dan bertumpu pada APD/administratif.",
+    "kepatuhan_regulasi_standar": "Tabel B3 dan kolom persyaratan IBRP merujuk regulasi spesifik dengan nomor: UU 1/1970, UU 13/2003, UU 2/2017 Jasa Konstruksi, Permenaker PER.01/MEN/1980, PER.05/MEN/1996, Permen PU 05/PRT/M/2014, Permen PUPR 19/2020. Kompetensi spesifik: operator alat angkat wajib SIO/bersertifikat, alat berat laik operasi bersticker, tabel personel Ahli K3 dengan kolom sertifikasi kompetensi, tenaga kerja kompeten bersertifikat. Anchor 100 (sebagian rujukan sudah usang, mis. PER.05/1996, tetapi spesifik dan relevan).",
+    "tanggap_darurat": "Ada tim Emergency/Kedaruratan, P3K, dan Kebakaran dengan tugas dan tanggung jawab, rasio kotak P3K 1 per 25 pekerja, jadwal pelatihan Tanggap Darurat, serta dua diagram alir keadaan darurat (kebakaran dan kecelakaan) pada hal. 10 yang berupa gambar dan tidak ada di teks ekstraksi (alarm, pemadaman dengan APAR, rumah sakit/klinik, pelaporan formulir). Kekurangan: skenario generik (belum spesifik jalan/aspal/lalu lintas), kontak darurat dan nama RS masih titik-titik kosong, jalur evakuasi/titik kumpul tidak ada. Anchor 75. Catatan: tanpa diagram hal. 10 hanya bagian peran dan sarana yang terbaca di teks."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "RKK preservasi jalan yang strukturnya lengkap (8/8) dengan tabel IBRP bernilai risiko dan rujukan regulasi spesifik, tetapi pengendalian per kegiatan berulang dan generik, risiko sisa diisi nol seragam, serta skenario darurat masih umum. Teks ekstraksi sebagian rusak: kolom persyaratan/pengendalian awal tabel IBRP hal. 27-28 teracak, dan hal. 4, 10, 26, 31 berupa gambar tanpa teks."
+}

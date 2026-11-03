@@ -1,0 +1,59 @@
+{
+  "file_name": "jsa_test_020__jsa-penggalian-manual-dan-mekanis-2018.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 75,
+    "tanggap_darurat": 50
+  },
+  "elements_found": [
+    "identitas pekerjaan",
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "penanggung jawab atau pelaksana pekerjaan",
+    "tanda tangan/persetujuan"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "DeskripsiTugas/Task: PenggalianManualdanMekanis"},
+      {"page": 2, "quote": "Langkah1: Memastikan Patok Stick survey ada dan sesuai dengan gambar hasil pemeriksaan fasilitasbawahtanah"},
+      {"page": 10, "quote": "PersetujuanJSAolehPersonManagingControlofWork: Nama: | TandaTangandanTanggal:"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 2, "quote": "Gigitan binatang berbisa . mengakibatkan cedera serius"},
+      {"page": 3, "quote": "yang ditempatkan dipinggir galian bisa menimpa pekerja dan menyebabkan pekerjacedera"},
+      {"page": 4, "quote": "Ujung alat gali mengenai/ . | 251 . . | Pastikan penggalian sesuai dengan layout"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 1, "quote": "APDyangdiperlukan: Safetyshoes SafetyGlasses safetyhelmet Handgloves EarPlug"},
+      {"page": 3, "quote": "Tempatkan tanah galian berjarak minimum . . 60cmdaripinggirgalian"},
+      {"page": 5, "quote": "Hentikan pekerjaan (SWA) bila hasil . . pemeriksaan gas disekitar area kerja melebihinilaiambangbatas:"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 1, "quote": "SOPExcavation SOPPencegahanDigigitBinatangBerbisa"},
+      {"page": 8, "quote": "Hasil pengujian gas melebihi kondisi atmosfer yang tertera pada MSW 2014"},
+      {"page": 9, "quote": "Gas tester qualified dan memahami dengan baik cara pengetesan Gas yang benar."}
+    ],
+    "tanggap_darurat": [
+      {"page": 1, "quote": "EmergencyResponder: SMOEmergencyResponseTeam"},
+      {"page": 2, "quote": "PastikanketersediaanP3Kdilokasikerja"},
+      {"page": 9, "quote": "Rescue Personnel terlatih dan mempunyai Rescue Equipment"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "Ketujuh elemen JSA ada: nama tugas dan lokasi (tanggal kosong), 3 langkah kerja, bahaya per langkah, safeguard, daftar APD, kolom pekerja penanggung jawab dan PMCoW, serta halaman persetujuan JSA (kolom tanda tangan kosong tetap dihitung ada).",
+    "identifikasi_bahaya_risiko": "Bahaya sangat spesifik per langkah dan kategori utama penggalian tercakup (longsor/runtuh, tertimpa tanah galian, kabel listrik, kekurangan O2/gas, binatang berbisa, panas). Namun tidak ada penilaian tingkat risiko (matriks/nilai/tingkat) dan tidak ada risiko sisa, sehingga mengikuti anchor 50 (tidak ada penilaian tingkat risiko sama sekali).",
+    "pengendalian_risiko_apd": "Pengendalian spesifik dan dapat dilaksanakan (shoring/sloping/benching, jarak tanah galian 60 cm, pot holing, metal/cable detector, listrik dimatikan, gas test per 30 menit, confined space permit, rescue plan, SWA) dengan hierarki rekayasa+administratif+APD. APD khusus ada di daftar atas, tetapi di tiap langkah masih berbunyi PPE standard (generik), sehingga 75.",
+    "kepatuhan_regulasi_standar": "Rujukan spesifik namun berupa standar/prosedur klien (SOP Excavation, MSW 2014, panduan SIFP, dokumen CHESM, PPHA); tidak ada UU/Permenaker bernomor. Kompetensi disebut (qualified gas tester, qualified operator, First-Aider terlatih CPR, Rescue Personnel terlatih) tetapi tanpa sertifikasi spesifik, sehingga 75.",
+    "tanggap_darurat": "Ada bagian Dalam Keadaan Darurat Hubungi (Emergency Responder SMO Emergency Response Team, nomor telepon kosong), P3K di lokasi, rescue personnel dan rescue equipment, serta kewajiban Rescue Plan Confined Space. Tidak ada prosedur darurat yang diuraikan, tidak ada titik kumpul/jalur evakuasi atau APAR, sehingga 50."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "JSA penggalian berformat Upstream Gas yang sangat rinci bahaya dan safeguard-nya, tetapi tanpa penilaian tingkat risiko dan dengan bagian darurat yang tipis. Teks hasil ekstraksi kehilangan spasi antar kata tetapi isinya masih bisa dipahami."
+}

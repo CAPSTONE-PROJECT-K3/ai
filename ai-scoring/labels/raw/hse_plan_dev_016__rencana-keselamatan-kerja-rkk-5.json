@@ -1,0 +1,61 @@
+{
+  "file_name": "hse_plan_dev_016__rencana-keselamatan-kerja-rkk-5.pdf",
+  "category": "hse_plan",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 50,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 50,
+    "kepatuhan_regulasi_standar": 100,
+    "tanggap_darurat": 25
+  },
+  "elements_found": [
+    "identitas proyek/kontraktor dan ruang lingkup pekerjaan",
+    "kebijakan K3/HSE",
+    "identifikasi bahaya dan penilaian risiko",
+    "program K3",
+    "APD dan peralatan keselamatan",
+    "pelaporan/investigasi insiden atau pemantauan kinerja K3"
+  ],
+  "elements_missing": [
+    "organisasi K3 beserta tugas dan tanggung jawab",
+    "prosedur tanggap darurat"
+  ],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "Renovasi Gedung Utama (Ruang Kepala Pusat) Pusat Penelitian dan"},
+      {"page": 3, "quote": "A.1. Kepedulian Pimpinan Terhadap Isu Eksternal dan Internal"},
+      {"page": 4, "quote": "PAKTA KOMITMEN KESELAMATAN KONSTRUKSI"},
+      {"page": 5, "quote": "TABEL 1. IDENTIFIKASI BAHAYA, PENILAIAN RISIKO, PENETAPAN PENGENDALIAN RISIKO K3"},
+      {"page": 7, "quote": "InduksiKeselamatanKonstruksi(SafetyInduction)"},
+      {"page": 8, "quote": "Helm/SafetyHelmet"},
+      {"page": 9, "quote": "InspeksiKeselamatanKonstruksi"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 6, "quote": "DindingTanahLongsorTertimbunCideraKarenaalat"},
+      {"page": 5, "quote": "Tersengat Listrik"},
+      {"page": 5, "quote": "Terkena paku/palu terjatuh"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 5, "quote": "Menggunakan APD; Helm, Sepatu Booth , Sarung Tangan dan Masker"},
+      {"page": 8, "quote": "MengunakanAPD Helmet Sepatu"},
+      {"page": 6, "quote": "APDdipakai , Rambu Terpasang"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 9, "quote": "Peraturan Pemerintah Nomor 50 Tahun 2012 tentang Penerapan SMK3"},
+      {"page": 9, "quote": "UU No. 1 Tahun 1970 Tentang Keselamatan Kerja"},
+      {"page": 10, "quote": "Setiap Operator alat angkat harus memiliki SIO (Surat Izin Operasi) alat yang di"},
+      {"page": 4, "quote": "Menggunakan tenaga kerja kompeten bersertifikat;"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "6/8. Ada identitas PT Revorma Mandiri Utama dan pekerjaan renovasi gedung, komitmen/pakta komitmen yang ditandatangani Dirut, tabel IBPRP, program komunikasi (induksi, safety morning, toolbox), jadwal inspeksi/patroli/audit, daftar APD di JSA, serta pemantauan dan evaluasi kinerja. Tidak ada bagan atau uraian organisasi K3 (hanya nama PIC) dan tidak ada prosedur tanggap darurat (hanya butir templat). Skor 50.",
+    "identifikasi_bahaya_risiko": "Sembilan jenis pekerjaan dengan bahaya singkat yang cukup relevan (longsor galian, tersengat listrik, tertimpa, paku/palu jatuh), ada kolom kemungkinan x keparahan, tetapi nilai angka identik di semua baris (salinan), pengendalian lanjutan 'n/a', dan JSA di halaman 8 mengulang 'tertimpa material' untuk semua langkah. Bahaya utama pekerjaan atap (jatuh dari ketinggian) tidak jelas tercantum. Anchor 50.",
+    "pengendalian_risiko_apd": "Kolom pengendalian identik untuk semua pekerjaan: 'Melaksana Aturan K3' dan 'Menggunakan APD; Helm, Sepatu Booth, Sarung Tangan dan Masker'. Tidak ada pengendalian rekayasa/administratif spesifik, APD tidak disesuaikan bahaya (misal tidak ada sarung tangan isolasi untuk listrik atau body harness untuk atap), tidak ada PTW. Hanya mengandalkan APD, anchor 50.",
+    "kepatuhan_regulasi_standar": "Daftar regulasi bernomor (UU 18/1999, PP 50/2012, UU 1/1970, PER.05/MEN/1996, dll.) dan persyaratan kompetensi spesifik: operator alat angkat wajib ber-SIO dari badan berwenang, tenaga kerja kompeten bersertifikat, peralatan memenuhi standar kelaikan. Anchor 100.",
+    "tanggap_darurat": "Hanya disebut sekilas lewat butir templat 'Prediksi dan rencana penanganan kondisi keadaan darurat tempat kerja', 'Sistem pertolongan pertama pada kecelakaan', 'Persyaratan tanggap darurat'. Tidak ada prosedur, kontak, APAR, titik kumpul, atau skenario. Anchor 25."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "RKK/SMKK berbasis templat PUPR untuk renovasi gedung; struktur dokumen lengkap tetapi isi IBPRP dan pengendalian seragam dan generik, regulasi serta syarat SIO cukup spesifik, tanggap darurat hanya disinggung."
+}

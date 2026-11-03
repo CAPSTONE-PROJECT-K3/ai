@@ -1,0 +1,106 @@
+{
+  "file_name": "jsa_test_015__jsa-pengecoran-17.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 25,
+    "tanggap_darurat": 0
+  },
+  "elements_found": [
+    "identitas pekerjaan",
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "penanggung jawab atau pelaksana pekerjaan",
+    "tanda tangan/persetujuan"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {
+        "page": 1,
+        "quote": "PROYEK UIII DEPOK PAKET"
+      },
+      {
+        "page": 3,
+        "quote": "Pengecoran"
+      },
+      {
+        "page": 3,
+        "quote": "Proyek uiii depok"
+      },
+      {
+        "page": 3,
+        "quote": "5/13/2019"
+      },
+      {
+        "page": 7,
+        "quote": "Penanggung Jawab"
+      },
+      {
+        "page": 6,
+        "quote": "Dib uat Ol eh"
+      },
+      {
+        "page": 8,
+        "quote": "Di se | tuj ui Ol eh"
+      },
+      {
+        "page": 3,
+        "quote": "Sepatu Safety"
+      }
+    ],
+    "identifikasi_bahaya_risiko": [
+      {
+        "page": 3,
+        "quote": "mpa menimpa pekerja saat dilakukan persiapan pengecoran"
+      },
+      {
+        "page": 3,
+        "quote": "ebol pada saat dilakukan pengecoran"
+      },
+      {
+        "page": 3,
+        "quote": "adan tertimpa bucket pengecoran"
+      },
+      {
+        "page": 3,
+        "quote": "mengiritasi kulit"
+      }
+    ],
+    "pengendalian_risiko_apd": [
+      {
+        "page": 5,
+        "quote": "Ad m : pengangk atan h arus sesuai d engan lifti ng"
+      },
+      {
+        "page": 5,
+        "quote": "APD : Menggunak an sarung tangan k acamata sa , Bod h y arness"
+      },
+      {
+        "page": 5,
+        "quote": "Ad m : Mel ak uk an i nspek si b eki st ni g d an perk uat"
+      }
+    ],
+    "kepatuhan_regulasi_standar": [
+      {
+        "page": 5,
+        "quote": "Referensi HIRARC"
+      }
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/7 elemen ada berdasarkan PDF (teks ekstraksi rusak): jenis kegiatan Pengecoran, lokasi Proyek UIII Depok, tanggal 5/13/2019, pelaksana dan SHE bernama, 2 langkah (persiapan, proses pengecoran), kolom bahaya, kolom penanggulangan, checklist APD, kolom Penanggung Jawab, dan blok Dibuat/Direview/Disetujui oleh. Nomor JSA kosong. Bagian tengah tabel terpotong antar tile halaman, tetapi elemen tetap terbaca.",
+    "identifikasi_bahaya_risiko": "Bahaya konkret dan spesifik pengecoran (truk mixer selip, selang pompa menimpa, bekisting jebol, tertimpa bucket, jatuh dari ketinggian, iritasi kulit, getaran vibrator), tetapi hanya 2 langkah kasar dan tidak ada kolom penilaian tingkat risiko maupun risiko sisa. Anchor 50.",
+    "pengendalian_risiko_apd": "Pengendalian berlabel Adm dan APD (hierarki sebagian): perawatan jalan akses, rambu, inspeksi dan perkuatan bekisting dan scaffolding, pengangkatan sesuai lifting plan, APD spesifik (sepatu, sarung tangan, kacamata, helm, full body harness). Sebagian besar bahaya tertangani tetapi tidak ada rekayasa/izin kerja dan beberapa bahaya (selang pompa, vibrator) tidak jelas pengendaliannya. Anchor 75 berdasarkan bagian yang terbaca.",
+    "kepatuhan_regulasi_standar": "Tidak ada regulasi, standar, atau sertifikasi kompetensi. Hanya sebutan sekilas 'Referensi HIRARC', 'lifting plan', dan 'ijin bekerja K3' tanpa konteks. Anchor 25.",
+    "tanggap_darurat": "Tidak terbaca ada aspek tanggap darurat (kontak, APAR, P3K, evakuasi, rescue plan)."
+  },
+  "text_quality": "rusak",
+  "overall_note": "JSA pengecoran Proyek UIII Depok berformat lebar yang terpotong menjadi tile halaman sehingga teks ekstraksi sangat terfragmentasi. Isi yang terbaca di PDF: struktur lengkap, bahaya dan kontrol spesifik tetapi tanpa penilaian risiko, regulasi, dan tanggap darurat. Halaman 9-32 adalah formulir kosong."
+}

@@ -1,0 +1,56 @@
+{
+  "file_name": "jsa_dev_028__jsa-pemancangan-hspd-3.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 50,
+    "tanggap_darurat": 50
+  },
+  "elements_found": [
+    "identitas pekerjaan",
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "penanggung jawab atau pelaksana pekerjaan",
+    "tanda tangan/persetujuan"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "Deskripsi Pekerjaan:Pemancangan dengan Menggunakan HSPD"},
+      {"page": 1, "quote": "Persetujuan oleh Pemimpin dan HSE Proyek:"},
+      {"page": 3, "quote": "Tanda tangan - Semua orang yang melaksanakan tugas"},
+      {"page": 3, "quote": "Sarung Tangan Las, Apron Las, Kedok Las."}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 1, "quote": "- traffic/Access Road - Crane menabrak pekerja - Crane collapse"},
+      {"page": 1, "quote": "- Fatality - Cedera Parah - cedera ringan"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 1, "quote": "- Meamastikan kondisi tangga kokoh dan tidak ada kerusakan"},
+      {"page": 2, "quote": "- Kegiatan pengangkatan harus sesuai dengan lifting plan"},
+      {"page": 2, "quote": "-Melengkapi pekerja dengan APD khusus Pekerjaan Panas"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 2, "quote": "memastika n pekerj a kompe ten dan ber sertifikat"}
+    ],
+    "tanggap_darurat": [
+      {"page": 3, "quote": "Rencana penyelamatan diperlukan Mengetahui lokasi shower darurat terdekat Mengetahui lokasi tombol alarm kebakaran Mengetahui lokasi spill kit terdekat"},
+      {"page": 3, "quote": "Hujan, Kilat/Petir, Kondisi Darurat"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/7 elemen. Nama pekerjaan ada (kolom tanggal/proyek/area kosong), langkah-bahaya-risiko-pengendalian dalam tabel, APD khusus (sarung tangan las, apron las, kedok las), kolom 'Dibuat Oleh', persetujuan Pemimpin/HSE dan tanda tangan pelaksana tersedia tetapi kosong (dihitung ada). Halaman 4-8 adalah templat PJHA berbahasa Inggris yang kosong.",
+    "identifikasi_bahaya_risiko": "Bahaya spesifik per langkah (crane collapse, tertimpa/tercambuk sling, percikan api las, tersenggol HSPD, pinch point, line of fire) dan 'Risiko Bahaya' berisi konsekuensi dengan tingkat keparahan (Fatality/Cedera Parah/Cedera Ringan). Tidak ada penilaian tingkat risiko (kemungkinan x keparahan, matriks/nilai) dan tidak ada risiko sisa, sehingga anchor 50.",
+    "pengendalian_risiko_apd": "Sebagian besar langkah punya pengendalian spesifik dan dapat dilaksanakan (3 point contact, rigger/aba-aba, lifting plan, barikade, tagline, pre-use inspection, APAR, material mudah terbakar dijauhkan, pekerja panas bersertifikat). Hierarki campuran, tetapi APD umumnya generik (sarung tangan) dan beberapa kontrol berupa 'hati-hati dan fokus'. Tidak ada PTW/izin kerja panas eksplisit selain langkah 'Persiapan Izin Kerja'. Anchor 75.",
+    "kepatuhan_regulasi_standar": "Tidak ada rujukan regulasi/standar spesifik. Hanya persyaratan umum 'pekerja kompeten dan bersertifikat' (juru las), rigger, lifting plan dan pre-use inspection tanpa nomor/nama sertifikasi. Anchor 50.",
+    "tanggap_darurat": "Hanya daftar periksa kesiapsiagaan (rencana penyelamatan, lokasi shower darurat, tombol alarm kebakaran, spill kit), kolom nomor darurat kosong, kondisi stop-work (hujan, petir, darurat) dan APAR pada langkah pengelasan. Tidak ada prosedur atau skenario darurat yang jelas. Anchor 50."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "JSA berbentuk tabel dengan langkah dan bahaya spesifik untuk pemancangan HSPD, pengendalian cukup baik, tetapi tanpa penilaian tingkat risiko, tanpa rujukan regulasi, dan tanggap darurat hanya berupa daftar periksa kosong. Teks ekstraksi sebagian acak (karakter tertukar) pada kolom pengendalian; isi dibaca dari PDF asli."
+}

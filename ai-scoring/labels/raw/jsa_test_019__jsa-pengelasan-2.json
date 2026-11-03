@@ -1,0 +1,56 @@
+{
+  "file_name": "jsa_test_019__jsa-pengelasan-2.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 75,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 50,
+    "kepatuhan_regulasi_standar": 25,
+    "tanggap_darurat": 0
+  },
+  "elements_found": [
+    "identitas pekerjaan (nama pekerjaan, lokasi, tanggal atau nomor dokumen)",
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "penanggung jawab atau pelaksana pekerjaan"
+  ],
+  "elements_missing": [
+    "tanda tangan/persetujuan (disusun, diperiksa, disetujui)"
+  ],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 2, "quote": "Nama Pekerjaan : pengelasan Ruang Terbuka"},
+      {"page": 2, "quote": "Nama Pekerja : Tarsim"},
+      {"page": 2, "quote": "Urutanpekerjaan | Potensibahaya"},
+      {"page": 3, "quote": "Tanggal :30Desmber2017 Pengawas : RezaFawzi"},
+      {"page": 3, "quote": "Resiko | Pengendalian"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 2, "quote": "Percikanapi Terkenaelektordepanas Tabungmeledak"},
+      {"page": 2, "quote": "Terjatuhkarnakabelyangtidak beraturan arus listrik"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 3, "quote": "Pemeriksaanselang las menggunakansarung"},
+      {"page": 3, "quote": "MenggunakanAPD alatpelindungmuka sarungtangan pakaianlenganpanjang"}
+    ],
+    "kepatuhan_regulasi_standar": [],
+    "tanggap_darurat": []
+  },
+  "notes": {
+    "kelengkapan_dokumen": "Ada 6 dari 7 elemen: identitas (CV Elang Emas, pekerjaan pengelasan ruang terbuka, tanggal 30 Desember 2017; lokasi hanya 'ruang terbuka'), tujuh langkah kerja, bahaya per langkah, pengendalian, APD yang disebut dalam kolom pengendalian, serta pekerja (Tarsim) dan pengawas (Reza Fawzi). Tidak ada kolom atau bukti tanda tangan/persetujuan (disusun/diperiksa/disetujui). Skor 75 (6/7)."
+    ,
+    "identifikasi_bahaya_risiko": "Bahaya spesifik untuk pengelasan per langkah (selang las, tabung las tertimpa, percikan api, elektroda panas, tabung meledak, arus listrik, logam panas, tepi material tajam) dengan kolom risiko/akibat. Namun tidak ada penilaian tingkat risiko (tanpa matriks, nilai, atau risiko sisa), dan bahaya hot work utama seperti kebakaran, asap las, dan sinar las tidak dibahas sebagai bahaya tersendiri (hanya 'mata terasa silau' di kolom risiko). Skor 50."
+    ,
+    "pengendalian_risiko_apd": "Setiap langkah punya kontrol, tetapi hampir semuanya 'Menggunakan APD sarung tangan, lebih konsentrasi dan mengetahui SOP'. Ada sedikit yang spesifik (periksa selang las, alat pelindung muka dan pakaian lengan panjang saat mengelas, sepatu safety). Tidak ada kontrol rekayasa, PTW kerja panas, APAR/fire watch, penanganan tabung gas, atau LOTO. Sebagian besar generik dan bertumpu pada APD, skor 50."
+    ,
+    "kepatuhan_regulasi_standar": "Hanya sekilas 'mengetahui SOP' tanpa menyebut SOP mana, tidak ada regulasi atau standar, dan tidak ada persyaratan kompetensi (mis. sertifikasi juru las). Skor 25."
+    ,
+    "tanggap_darurat": "Tidak ada aspek tanggap darurat (tanpa APAR, kontak darurat, titik kumpul, P3K, atau instruksi saat terjadi kebakaran/ledakan). Skor 0."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "JSA pengelasan singkat satu tabel dengan tujuh langkah, bahaya dan kontrol yang relevan tetapi dangkal dan bertumpu pada sarung tangan/APD. Tanpa penilaian risiko, tanda tangan, regulasi, maupun tanggap darurat. Teks asli terpotong ke tiga halaman (kolom terpisah), isi diverifikasi lewat PDF."
+}

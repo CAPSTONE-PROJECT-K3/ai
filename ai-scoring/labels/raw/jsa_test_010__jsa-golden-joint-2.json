@@ -1,0 +1,58 @@
+{
+  "file_name": "jsa_test_010__jsa-golden-joint-2.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 50,
+    "tanggap_darurat": 50
+  },
+  "elements_found": [
+    "identitas pekerjaan",
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "penanggung jawab atau pelaksana pekerjaan",
+    "tanda tangan/persetujuan"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "Job Description: Tie-in Point 2 (TP- 3370)"},
+      {"page": 1, "quote": "DATE ISSUED : 02 Juli 2007"},
+      {"page": 1, "quote": "PPE Required to do this Job:"},
+      {"page": 5, "quote": "Disiapkan oleh :"},
+      {"page": 5, "quote": "Disetujui oleh : Disetujui Oleh :"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 3, "quote": "Kebakaran Peledakan dari alat - , untukmelakukan pekerjaan panas (tabung gas oxygen & , cutting torch)"},
+      {"page": 2, "quote": "-Tangan terjepit -Kesalahan menutup & membuka valve -PenggunaanAlat yangtidak benar"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 3, "quote": "-Lengkapi tabung gas & oxygendengan flashback arrestor -Firewatcher standby"},
+      {"page": 2, "quote": "-Pastikan tidak ada kebocoran gas dengan alat gas detector"},
+      {"page": 2, "quote": "-Dapatkan permit sesuai denganpekerjaan yangakan dilakukan"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 1, "quote": "References: HSE Standard Manual Procedure"},
+      {"page": 2, "quote": "-Pastikan pekerjaan dilakukan olehorang yangberpengalaman &berkualifikasi"}
+    ],
+    "tanggap_darurat": [
+      {"page": 3, "quote": "-FireExtinguisher -ZoneDetector -Ambulance (Emergency Car) -SignBoard&Baricade -Water Spray -FireBlanket"},
+      {"page": 3, "quote": "-Siapkanfire portable extinguisher yang adadi tempat kerja"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/7 elemen: judul pekerjaan (Tie-in Point 2), area, nomor dokumen dan tanggal terbit; 10 langkah kerja dengan alat, potensi bahaya, dan pernyataan kontrol; daftar PPE yang dibutuhkan; PT Rekayasa Industri sebagai penyusun/pelaksana; kolom Disiapkan oleh dan Disetujui oleh (garis tanda tangan kosong, dihitung ada).",
+    "identifikasi_bahaya_risiko": "Bahaya utama pekerjaan panas pada pipa gas tercakup (kebakaran, peledakan, percikan, tangan terjepit) dan ada kolom alat/equipment per langkah. Namun banyak butir berulang antar langkah ('Kesalahan pemakaian alat', 'Pemakaian alat tidak tepat'), langkah 1 dan 2 generik, dan tidak ada penilaian tingkat risiko maupun risiko sisa. Anchor 50.",
+    "pengendalian_risiko_apd": "Pengendalian relatif spesifik dan berlapis untuk hot work: flashback arrestor, firewatcher, pemantauan gas kontinyu, fire blanket, pembasahan area, APAR, signboard/barikade, work permit, isolasi/pastikan valve tertutup, personel berpengalaman. APD ada daftar centang PPE dan 'PPE yang diwajibkan', sebagian generik (tidak dikaitkan ke bahaya tertentu kecuali face shield/masker di langkah 9). Anchor 75.",
+    "kepatuhan_regulasi_standar": "Hanya rujukan umum 'HSE Standard Manual Procedure', 'Regulasi, Manual, SOP masih valid', 'JSA Cutting/Grinding/Welding' dan personel 'berpengalaman & berkualifikasi' tanpa nomor atau nama regulasi/sertifikasi spesifik. Anchor 50.",
+    "tanggap_darurat": "Hanya beberapa sarana pada kolom alat langkah pekerjaan panas (APAR, ambulance/emergency car, fire blanket, water spray, zone detector) dan 'siapkan fire portable extinguisher'. Tidak ada prosedur darurat, kontak, atau titik kumpul. Anchor 50."
+  },
+  "text_quality": "baik",
+  "overall_note": "JSA formal proyek gas station dengan struktur lengkap dan pengendalian hot work yang cukup spesifik, tetapi tanpa penilaian tingkat risiko, tanpa rujukan regulasi spesifik, dan tanggap darurat hanya berupa daftar sarana. Teks ekstraksi banyak spasi yang menyatu tetapi tetap terbaca."
+}

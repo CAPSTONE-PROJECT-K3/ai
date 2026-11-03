@@ -1,0 +1,57 @@
+{
+  "file_name": "jsa_dev_002__1-jsa-install-scaffolding.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 75,
+    "tanggap_darurat": 25
+  },
+  "elements_found": [
+    "identitas pekerjaan (nama pekerjaan, lokasi, tanggal atau nomor dokumen)",
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "penanggung jawab atau pelaksana pekerjaan",
+    "tanda tangan/persetujuan (disusun, diperiksa, disetujui)"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "DeskripsiTugas/Task: Pemasanganscaffolding untukpemotonganbesi"},
+      {"page": 1, "quote": "APDyangdiperlukan: SafetyHelmet SafetyShoes(Steeltoeboot)"},
+      {"page": 2, "quote": "Langkah -langkahTugas (Tasksteps)sesuai urutan"},
+      {"page": 2, "quote": "Pekerjayang bertanggungjawab untukpelaksanaan safeguard"},
+      {"page": 31, "quote": "PersetujuanJSAolehPersonManagingControlofWork: Nama:SahrolSaputra"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 1, "quote": "Bahaya yang Umum:"},
+      {"page": 10, "quote": "Terjatuhketingkatyang"},
+      {"page": 11, "quote": "ArusListrik&petir"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 10, "quote": "Gunakanfullbodyharnessdengan100%tie"},
+      {"page": 10, "quote": "PastikanGuardrill&jaringpengaman"},
+      {"page": 11, "quote": "Ikattools(koncirachet)yangdigunakan"},
+      {"page": 11, "quote": "Pastikantidakadapekerjaansaatkondisi"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 1, "quote": "ProsedurManualHandling SOPErectionScaffolding SOPDismantleScaffolding SOPPetir EmergencyRescuePlan WorkingatHeightProcedure"},
+      {"page": 11, "quote": "terlatih&berkualifikasiuntukbekerja diketinggian"}
+    ],
+    "tanggap_darurat": []
+  },
+  "notes": {
+    "kelengkapan_dokumen": "Semua 7 elemen ada: lokasi kerja, organisasi (PT Rodekidinamika Industri) dan deskripsi tugas pemasangan scaffolding; langkah 1-4 dengan sub-langkah 2.1-2.10 dan 3.1-3.10; kolom bahaya dan safeguard; daftar APD; kolom pekerja penanggung jawab pelaksanaan dan verifikasi safeguard; serta pernyataan anggota tim dan persetujuan JSA oleh Person Managing Control of Work bertanggal 21 Desember 2015 (kolom tanda tangan tim kosong tetap dihitung ada). Kolom Tanggal di header kosong, tetapi tanggal ada di persetujuan. Skor 100 (7/7).",
+    "identifikasi_bahaya_risiko": "Bahaya dikelompokkan Motion/Gravity/Temperature/Elektrikal per langkah dan cukup relevan (terjatuh ke tingkat lebih rendah, objek jatuh, tertimpa pipa scaffolding, petir). Namun satu set bahaya yang sama (tangan terjepit, posisi tidak ergonomis, dehidrasi, pusing/lelah) diulang di hampir semua sub-langkah, dan tidak ada penilaian tingkat risiko (tanpa matriks, nilai, atau risiko sisa) di formulir. Skor 50.",
+    "pengendalian_risiko_apd": "Mitigasi umumnya spesifik dan dapat dilaksanakan: FBH dengan 100% tie off, guardrail dan jaring pengaman, soleboard sesuai kekerasan tanah, tools diikat, ember untuk clamp, tali dan pulley, barikade, larangan kerja saat petir, batas angkat 20 kg, checklist drop object. Hierarki dipakai (rekayasa, administratif, APD) dan prosedur khusus disebut (Working at Height, Emergency Rescue Plan, GPTW). Sebagian kontrol generik ('Pastikan koordinasi yang baik', 'Pastikan posisi tubuh... aman') dan APD tidak dipetakan per bahaya (daftar APD di header). Ragu antara 75 dan 100, dipilih 75.",
+    "kepatuhan_regulasi_standar": "Tidak ada rujukan regulasi nasional (UU/Permenaker). Rujukan prosedur spesifik disebut dengan nama (SOP Erection Scaffolding, SOP Dismantle Scaffolding, SOP Petir, Working at Height Procedure, Prosedur Manual Handling, GPTW). Kompetensi hanya umum ('terlatih & berkualifikasi untuk bekerja di ketinggian') tanpa sertifikasi spesifik. Skor 75.",
+    "tanggap_darurat": "Hanya disinggung: 'Emergency Rescue Plan' sebagai nama prosedur, kolom kontak darurat (Company Rep, Contractor Rep, Emergency Responder) yang kosong, serta alarm darurat sebagai pemicu Stop Work Authority. Tidak ada isi rescue plan kerja ketinggian, nomor kontak, titik kumpul, atau APAR/P3K. Skor 25."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "JSA scaffolding yang terstruktur dengan langkah rinci dan safeguard praktis untuk kerja ketinggian, tetapi tanpa penilaian tingkat risiko, tanpa rujukan regulasi nasional, dan kontak/rescue darurat tidak terisi. Spasi antar kata hilang pada hasil ekstraksi namun isinya terbaca."
+}

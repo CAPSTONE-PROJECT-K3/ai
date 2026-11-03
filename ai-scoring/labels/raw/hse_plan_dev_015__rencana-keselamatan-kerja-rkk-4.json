@@ -1,0 +1,64 @@
+{
+  "file_name": "hse_plan_dev_015__rencana-keselamatan-kerja-rkk-4.pdf",
+  "category": "hse_plan",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 75,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 75,
+    "tanggap_darurat": 50
+  },
+  "elements_found": [
+    "identitas proyek/kontraktor dan ruang lingkup pekerjaan",
+    "kebijakan K3/HSE yang ditandatangani pimpinan",
+    "organisasi K3 beserta tugas dan tanggung jawab",
+    "identifikasi bahaya dan penilaian risiko (HIRADC/IBPR/HIRA)",
+    "program K3 (induction, toolbox meeting, inspeksi, pelatihan)",
+    "APD dan peralatan keselamatan",
+    "prosedur tanggap darurat",
+    "pelaporan/investigasi insiden atau pemantauan kinerja K3 (KPI)"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 3, "quote": "PEMBANGUNAN TPA DELI SERDANG, PT. MAYBRAT LESTARI"},
+      {"page": 3, "quote": "pekerja maupun manajamen yang ditanda tangani oleh pimpinan perusahaan, yaitu sebagai berikut :"},
+      {"page": 16, "quote": "Tugas, Tanggung Jawab dan Wewenang Tenaga Keselamatan Konstruksi:"},
+      {"page": 4, "quote": "Identifikasi Bahaya, Penilaian Risiko, Pengendalian dan Peluang"},
+      {"page": 9, "quote": "Program Kerja K3"},
+      {"page": 15, "quote": "Peraturan Peraturan Menteri Tenaga Kerja Nomor : PER.08/MEN/VII/2010 tentang Alat Pelindung Diri."},
+      {"page": 16, "quote": "Penanganan Tanggap Darurat (Emergency)"},
+      {"page": 21, "quote": "Pengendalian pemeriksaan dan evaluasi kinerja K3 dilakukan mengacu pada kegiatan yang dilaksanakan pada bagian"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 4, "quote": "Parameter yang digunakan untuk melakukan penilaian resiko adalah likelihood dan severity. Likelihood adalah"},
+      {"page": 4, "quote": "Untuk terkena sengatan listrik pada saat menghidupkan panel operasional, tindakan pengendalian/penurunan"},
+      {"page": 9, "quote": "perkalian antara nilai kekerapan terjadinya Risiko K3 Konstruksi (P) dengan nilai keparahan yang"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 9, "quote": "Bentuk pengendalian risiko menggunakan hirarki pengendalian risiko sebagai berikut :"},
+      {"page": 4, "quote": "memasang rambu berupa Police Line dan Rambu-rambu Peringatan, Memakai Safety Atribute seperti : masker,"},
+      {"page": 4, "quote": "risiko dapat dilakukan dengan penggunaan APD seperti safety shoes dan sarung tangan kulit."}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 14, "quote": "Peraturan Pemerintah Republik Indonesia Nomor 50 Tahun 2012 tentang Penerapan Sistem Manajemen"},
+      {"page": 15, "quote": "Peraturan Peraturan Menteri Tenaga Kerja Nomor : PER.08/MEN/VII/2010 tentang Alat Pelindung Diri."},
+      {"page": 16, "quote": "kompetensi kerja yang dibuktikan dengan sertifikat dan memiliki kewenangan di bidang K3, Petugas Penanganan"}
+    ],
+    "tanggap_darurat": [
+      {"page": 16, "quote": "Tanggap Darurat (Emergency), Petugas P3K, dan Petugas Penanganan Kebakaran."},
+      {"page": 16, "quote": "Mengkoordinir pelaksanaan penanganan kondisi darurat, evakuasi dan evaluasi kondisi darurat secara"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "8/8 elemen ada (anchor 100). Identitas proyek (PT Maybrat Lestari, Pembangunan TPA Deli Serdang, Kab. Deli Serdang), kebijakan/deklarasi A.1 dan Pakta Komitmen Keselamatan Konstruksi ditandatangani Direktur (hal. 2, hanya gambar), organisasi dan tugas (C.1), Tabel B.1 IBPR (hal. 5-8, hanya gambar), program/sasaran Tabel B.2 (hal. 11-13, hanya gambar), APD, bagian tanggap darurat/P3K/kebakaran (C.1), pemantauan evaluasi dan tinjauan manajemen (E). Elemen 7 (prosedur tanggap darurat) dihitung ada hanya sebagai bagian/penugasan tim darurat, bukan prosedur langkah demi langkah; ini batas yang tipis (bila tidak dihitung, skor 75).",
+    "identifikasi_bahaya_risiko": "Berdasarkan PDF (hal. 5-8): Tabel B.1 memuat 12 aktivitas (pengukuran, mobilisasi, bowplank, galian, geomembran, pengecoran, pembesian, bekisting, lapis pondasi, pipa, listrik) dengan bahaya per aktivitas, dampak, kekerapan x keparahan = tingkat risiko, dan skala prioritas. Sebagian besar spesifik (longsor galian, papan acuan pengecoran tidak kuat, tertimpa besi), namun beberapa generik ('Penggunaan peralatan kerja' untuk instalasi listrik tanpa sengatan listrik, bahaya ketinggian bekisting tidak disebut) dan tidak ada risiko sisa. Anchor 75. Catatan: teks ekstraksi tidak memuat tabel ini (halaman gambar), jadi pipeline berbasis teks hanya melihat narasi proses IBPR dan tiga contoh, yang setara sekitar 50.",
+    "pengendalian_risiko_apd": "Berdasarkan PDF: kolom pengendalian Tabel B.1 per aktivitas, mencakup rekayasa/administratif (pagar pengaman, rambu, petugas pengatur lalu lintas, pelindung gigi/rantai mixer, tangga di samping galian) dan APD (helm, sepatu bot, sarung tangan, kacamata, masker, safety rope), serta hirarki pengendalian dijelaskan di hal. 9. Pengendalian spesifik pada galian, pengecoran, pembesian, bekisting, tetapi generik berulang ('Bekerja dengan prosedur yang benar', 'tenaga profesional') pada bowplank, geomembran, pipa, listrik; tidak ada PTW/LOTO untuk listrik. Anchor 75.",
+    "kepatuhan_regulasi_standar": "Daftar regulasi spesifik dan relevan di B.3: UU 1/1970, UU 2/2017, PP 50/2012, Permen PU 05/PRT/M/2014, Permenaker PER.08/MEN/VII/2010 (APD), PER.15/MEN/VIII/2008 (P3K), OHSAS 18001. Persyaratan kompetensi hanya umum/semi-spesifik ('kompetensi kerja yang dibuktikan dengan sertifikat', 'tenaga kerja kompeten bersertifikat', izin mengemudi), tanpa SIO/Ahli K3/sertifikat tertentu. Anchor 75 (rujukan spesifik, kompetensi umum).",
+    "tanggap_darurat": "Ada struktur dan tanggung jawab Petugas Tanggap Darurat, P3K (ruang P3K, kotak P3K, alat evakuasi dan transportasi), dan Petugas Kebakaran, serta rujukan ke 'prosedur komunikasi tanggap gawat darurat'. Tidak ada prosedur langkah darurat, skenario darurat sesuai pekerjaan, kontak darurat, jalur evakuasi/titik kumpul, APAR, maupun jadwal drill. Anchor 50 (beberapa elemen tanpa prosedur yang jelas)."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "RKK konstruksi lengkap secara struktur dengan Tabel IBPR per aktivitas dan daftar regulasi yang baik, tetapi tanggap darurat hanya berupa penugasan petugas tanpa prosedur. Teks ekstraksi tidak memuat 9 dari 22 halaman (halaman gambar: pakta komitmen, tabel B.1, B.2, penutup E.2-E.3); label ini mengacu pada PDF asli untuk halaman tersebut."
+}

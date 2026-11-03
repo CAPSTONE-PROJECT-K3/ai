@@ -1,0 +1,54 @@
+{
+  "file_name": "jsa_test_001__03-jsa-pekerjaan-bekisting-balok-dan-pelat-lantai.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 50,
+    "kepatuhan_regulasi_standar": 50,
+    "tanggap_darurat": 0
+  },
+  "elements_found": [
+    "Identitas pekerjaan (nama pekerjaan, lokasi, tanggal atau nomor dokumen)",
+    "Urutan langkah kerja",
+    "Potensi bahaya per langkah",
+    "Pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "Penanggung jawab atau pelaksana pekerjaan",
+    "Tanda tangan/persetujuan (disusun, diperiksa, disetujui)"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "PekerjaanBekistingbalok danlantai"},
+      {"page": 1, "quote": "23September2016"},
+      {"page": 1, "quote": "NKJSA003"},
+      {"page": 1, "quote": "PTNindyaKarya( Persero)"},
+      {"page": 1, "quote": "Disetujuioleh /Approvedby"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 1, "quote": "Kejatuhan material dari - atas Tersandung ,tertusuk - Mata terkena benda - asing"},
+      {"page": 1, "quote": "Alat ( Tool ) tidak layak - pakai/Rusak"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 1, "quote": "Topi Pengaman, Kacamata pengaman, Sepatu Boot / Hard Hat, Safety Glass, Safety Lift line , Safety Body Harness"},
+      {"page": 1, "quote": "Lengkapi dengan barricade lokasi"},
+      {"page": 1, "quote": "Pastikan alat ( Tool ) dalam - keadaanbaik&layakpakai"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 1, "quote": "pekerjaanadalahpekerjayang kompetendanmemahamimetode"}
+    ],
+    "tanggap_darurat": []
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/7 elemen ada: nama pekerjaan, tanggal, no JSA; langkah kerja; bahaya; tindakan; daftar APD; perusahaan pelaksana (PT Nindya Karya) dan kolom supervisor/pengawas; kolom Disetujui oleh/Tanda tangan (kosong tetapi dihitung ada). Lokasi tidak tertulis, tetapi nama, tanggal, dan nomor ada. Anchor 100.",
+    "identifikasi_bahaya_risiko": "Bahaya ditulis per langkah (kejatuhan material, tersandung, tertusuk, tangan terjepit, alat rusak), tetapi tidak ada penilaian tingkat risiko sama sekali dan tidak ada risiko sisa. Bahaya utama pekerjaan bekisting balok/pelat di ketinggian (jatuh dari ketinggian, runtuh bekisting/perancah) tidak diidentifikasi walau APD memuat body harness. Anchor 50.",
+    "pengendalian_risiko_apd": "Ada daftar APD dan beberapa kontrol spesifik (barikade lokasi, inspeksi alat, pekerja kompeten, material dibongkar dikumpulkan rapi), tetapi sebagian besar generik ('bekerja dengan fokus dan hati-hati', 'gunakan APD sesuai kebutuhan'). Tidak ada kontrol fall protection, PTW, atau prosedur khusus. Anchor 50.",
+    "kepatuhan_regulasi_standar": "Hanya pernyataan umum tentang pekerja kompeten dan memahami metode kerja; tidak ada rujukan regulasi atau sertifikasi spesifik. Anchor 50.",
+    "tanggap_darurat": "Tidak ada instruksi darurat, kontak, P3K/APAR, titik kumpul, atau rescue plan. Anchor 0."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "JSA bekisting dengan format lengkap (identitas, langkah, bahaya, tindakan, APD, kolom persetujuan) tetapi tanpa penilaian risiko, pengendalian banyak generik, tanpa rujukan regulasi, dan tanpa aspek tanggap darurat. Spasi teks ekstraksi sering menyatu tetapi isi dapat dipahami."
+}

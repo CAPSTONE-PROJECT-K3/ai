@@ -1,0 +1,62 @@
+{
+  "file_name": "hse_plan_test_001__321728259-rencana-k3-proyek-konstruksi-rk3k-pdf.pdf",
+  "category": "hse_plan",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 50,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 50,
+    "kepatuhan_regulasi_standar": 75,
+    "tanggap_darurat": 50
+  },
+  "elements_found": [
+    "identitas proyek/kontraktor dan ruang lingkup pekerjaan",
+    "organisasi K3 beserta tugas dan tanggung jawab",
+    "identifikasi bahaya dan penilaian risiko",
+    "program K3",
+    "APD dan peralatan keselamatan",
+    "pelaporan/investigasi insiden atau pemantauan kinerja K3"
+  ],
+  "elements_missing": [
+    "kebijakan K3/HSE yang ditandatangani pimpinan",
+    "prosedur tanggap darurat"
+  ],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "Pekerjaan : Normalisasi Sungai Serasah Senaning Kab. Batanghari"},
+      {"page": 5, "quote": "B. ORGANISASI K3"},
+      {"page": 7, "quote": "IDENTITAS BAHAYA"},
+      {"page": 15, "quote": "Induksi K3 (Safety Induction)"},
+      {"page": 15, "quote": "Alat Pelindung diri terdiri atas"},
+      {"page": 16, "quote": "Pelaporan dan Pnyelidikan insiden"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 2, "quote": "Tertimbun material"},
+      {"page": 8, "quote": "Tinggi / Sedang"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 3, "quote": "Kewaspadaan pada waktu penggalian tanah"},
+      {"page": 15, "quote": "Jaring pengaman (safety net) Tali Keselamatan (life line)"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 4, "quote": "Peratuan Pemerintan Nomor 50 tahun 2012 tentang Penetapan SMK3"},
+      {"page": 15, "quote": "KEPMENAKER NOR : KEP -196/ MEN/1999"},
+      {"page": 15, "quote": "Surat ijin kelaikan alat"}
+    ],
+    "tanggap_darurat": [
+      {"page": 16, "quote": "Alat Pemadam api ringan (APAR) 10 Kg"},
+      {"page": 15, "quote": "Simulasi K3"},
+      {"page": 13, "quote": "Prediksi dan rencana penanganan kondisi keadaan darurat tempat kerja"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "6/8. Ada identitas CV dan pekerjaan normalisasi sungai, kotak organisasi K3 (penanggung jawab, P3K, kebakaran, emergency), Tabel 1 identifikasi bahaya dan penilaian risiko, Tabel 2 sasaran dan program, daftar biaya K3 yang memuat induksi, safety talk/toolbox, inspeksi dan audit internal, APD, pelaporan dan penyelidikan insiden. Bagian Kebijakan K3 hanya teks ketentuan templat (apa yang harus dimuat), bukan kebijakan perusahaan, jadi dihitung belum ada. Tidak ada prosedur tanggap darurat. Skor 50.",
+    "identifikasi_bahaya_risiko": "Hanya sekitar lima bahaya untuk dua kelompok pekerjaan (terkena peralatan kerja, tertabrak, tertimbun material, percikan tanah), tidak per langkah, sebagian isi kolom tertukar. Ada kolom tingkat risiko berisi 'Tinggi' atau 'Tinggi / Sedang' tanpa nilai terukur, skala prioritas kosong, tanpa risiko sisa. Bahaya khas normalisasi sungai (tenggelam, longsor tebing, alat berat di tepi sungai) tidak tercakup. Anchor 50.",
+    "pengendalian_risiko_apd": "Pengendalian per bahaya sebagian besar generik ('Berhati-hati', 'Kewaspadaan', 'Pengawasan terhadap tenaga kerja', 'Penggunaan Angkutan yang prima'). Daftar anggaran menyebut APD dan alat pelindung spesifik (helm, goggles, sarung tangan, safety shoes, rompi, safety net, life line, guard rail) tetapi tidak dikaitkan dengan bahaya tertentu. Anchor 50.",
+    "kepatuhan_regulasi_standar": "Rujukan spesifik ada: UU 18/1999, PP 50/2012, Kepmenaker KEP-196/MEN/1999, dengan butir ke-3 hanya placeholder. Kompetensi hanya muncul sebagai item anggaran 'Surat ijin operator' dan 'Surat ijin kelaikan alat' tanpa uraian persyaratan, sehingga dianggap umum. Anchor 75.",
+    "tanggap_darurat": "Hanya beberapa elemen: kebutuhan APAR 10 kg, sirine, lampu darurat, peralatan dan ruang P3K, petugas P3K, simulasi K3, serta satu butir templat 'rencana penanganan keadaan darurat'. Tidak ada prosedur, kontak, titik kumpul, atau skenario spesifik. Anchor 50."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "RK3K berbasis templat PUPR yang diisi minimal untuk pekerjaan normalisasi sungai; identifikasi bahaya dan pengendalian tipis dan generik, daftar anggaran K3 cukup rinci. Tabel terpotong lintas halaman di PDF aslinya."
+}

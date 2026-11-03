@@ -1,0 +1,70 @@
+{
+  "file_name": "jsa_test_016__jsa-pengecoran-menggunakan-excavator.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 50,
+    "tanggap_darurat": 25
+  },
+  "elements_found": [
+    "identitas pekerjaan",
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "penanggung jawab/pelaksana",
+    "tanda tangan/persetujuan"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {
+        "page": 1,
+        "quote": "PreparedBy | ReviewBy | ApprovedBy"
+      },
+      {
+        "page": 1,
+        "quote": "PPERequired: Helm Kacamata Vest Masker SarungTangan"
+      },
+      {
+        "page": 1,
+        "quote": "05Januari2022"
+      }
+    ],
+    "identifikasi_bahaya_risiko": [
+      {
+        "page": 1,
+        "quote": "Spotterataupekerjatertabrakbucket excava tor"
+      }
+    ],
+    "pengendalian_risiko_apd": [
+      {
+        "page": 1,
+        "quote": "Pasangbarikadepadajarakamanberinteraksidenganalatberat"
+      },
+      {
+        "page": 1,
+        "quote": "GunakanAPDsepatusafety"
+      }
+    ],
+    "kepatuhan_regulasi_standar": [
+      {
+        "page": 1,
+        "quote": "Vibratorenginedioperasikanolehorangyangkompeten"
+      }
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/7 elemen: identitas (job activity, project, lokasi, tanggal, revisi), 7 langkah, kolom Hazard/Risk/Consequence, Recommended Action, PPE Required (helm, kacamata, vest, masker, sarung tangan), nama pelaksana (SPV/Foreman, HSE, SM) dan kolom tanda tangan (kosong tetap dihitung). Skor 100.",
+    "identifikasi_bahaya_risiko": "Bahaya spesifik per langkah (mobil mixer menabrak, spotter tertabrak bucket excavator, tangan terjepit besi, cipratan beton ke mata, kaki terpukul cangkul) dengan kolom risiko dan akibat, tetapi tidak ada penilaian tingkat risiko/matriks dan risiko sisa; langkah housekeeping 'iritasi kulit' kurang relevan. Anchor 50.",
+    "pengendalian_risiko_apd": "Pengendalian spesifik untuk sebagian besar bahaya (spotter, barikade jarak aman, jarak minimal 1,5 m, area bebas pekerja lain, vibrator dioperasikan orang kompeten) ditambah APD per bahaya (kacamata safety, sepatu safety, sarung tangan). Housekeeping dan toolbox meeting masih generik; tidak ada izin kerja khusus. Anchor 75.",
+    "kepatuhan_regulasi_standar": "Hanya pernyataan umum bahwa personel/operator vibrator harus kompeten/berkeahlian; tidak ada rujukan regulasi, SIO operator excavator, atau sertifikasi spesifik. Anchor 50.",
+    "tanggap_darurat": "Hanya satu sebutan: pada toolbox meeting 'Pastikan posisi muster point di sosialisasikan kepada semua pekerja' (terbaca dari PDF; teks ekstraksi rusak). Tidak ada prosedur, kontak, APAR, atau P3K. Anchor 25."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "JSA pengecoran pile cap dengan excavator berbentuk tabel Hazard-Risk-Consequence-Action, lengkap secara struktur dan pengendalian cukup spesifik, tetapi tanpa penilaian risiko, tanpa rujukan regulasi (hanya 'kompeten'), dan tanggap darurat hanya menyebut muster point. Teks kolom pengendalian langkah 1-2 rusak; PDF halaman 1 dibuka."
+}

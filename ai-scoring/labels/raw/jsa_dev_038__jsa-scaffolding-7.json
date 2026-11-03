@@ -1,0 +1,61 @@
+{
+  "file_name": "jsa_dev_038__jsa-scaffolding-7.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 75,
+    "tanggap_darurat": 50
+  },
+  "elements_found": [
+    "identitas pekerjaan",
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "penanggung jawab atau pelaksana pekerjaan",
+    "tanda tangan/persetujuan"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "INSTAL SCAFFOLDING"},
+      {"page": 8, "quote": "18 April 2019"},
+      {"page": 8, "quote": "Di Review"},
+      {"page": 35, "quote": "TJS - JSA - WK - 022"},
+      {"page": 13, "quote": "Supervisor"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 3, "quote": "Pekerja terjatuh dari ponton -"},
+      {"page": 17, "quote": "Crane tumbang pada saat pengangkatan - , kegagalan pengangkatan sling putus , ."},
+      {"page": 23, "quote": "Terkena bunga api pengelasan -"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 10, "quote": "Ringbuoy harus selalu terpasang di atas ponton dan tersedia tali min 25m"},
+      {"page": 11, "quote": "Pastikan semua pekerja di atas ponton dan yang bekerja di atas air menggunakan life jacket/work vest secara baik dan benar"},
+      {"page": 12, "quote": "Gunakan safety body harness double hook"},
+      {"page": 8, "quote": "Ijin kerja dan JSA sudah dibuat dan disetujui pihak-pihak terkait"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 8, "quote": "Pastikan Alat dan pekerja memiliki SIO dan SIA yang masih berlaku"},
+      {"page": 12, "quote": "Pastikan scaff older kompeten dan di buktikan dengan sertifikat"},
+      {"page": 10, "quote": "Pastikan ijin dari pihak terkait (KSOP) ada"}
+    ],
+    "tanggap_darurat": [
+      {"page": 10, "quote": "Ringbuoy harus selalu terpasang di atas ponton dan tersedia tali min 25m"},
+      {"page": 31, "quote": "Stand by APAR"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/7 elemen JSA ada: judul pekerjaan, proyek, tanggal dan nomor dokumen; langkah bernomor; kolom Resiko & Potensi Bahaya; kolom Rekomendasi; daftar APD berkotak centang; pelaksana kontraktor dan supervisor; blok Dibuat/Di Review/Mengetahui. File memuat dua JSA (instal scaffolding dan instal precast pipe rack) yang ditampilkan sebagai lembar spreadsheet yang terpotong per halaman.",
+    "identifikasi_bahaya_risiko": "Bahaya spesifik per langkah dan relevan (jatuh dari ketinggian/ponton, ponton terguling, crane tumbang/sling putus, tertimpa material, tersengat listrik dan bunga api las, ledakan tabung LPG pada cutting). Tidak ada penilaian tingkat risiko (matriks/nilai) maupun risiko sisa sama sekali, sehingga mengikuti anchor 50.",
+    "pengendalian_risiko_apd": "Pengendalian spesifik untuk sebagian besar bahaya (ring buoy dan tali 25 m, guardrail ponton, batas angin 15 knot dan gelombang 1 m, rigger kompeten dan signalman, flashback arrestor, safety body harness double hook, life jacket) dengan campuran rekayasa, administratif, dan APD. Ijin kerja dan toolbox meeting disebut. Bagian scaffolding cukup tipis dan memakai kalimat generik ('Gunakan APD standar'), jadi 75, bukan 100.",
+    "kepatuhan_regulasi_standar": "Tidak ada rujukan regulasi bernomor atau bernama (UU, Permenaker, SMK3). Persyaratan kompetensi cukup spesifik: SIO dan SIA alat dan operator, scaffolder bersertifikat, rigger kompeten, izin KSOP, SIM/STNK/KEUR. Satu sisi spesifik dan sisi lain tidak ada, sehingga 75.",
+    "tanggap_darurat": "Hanya beberapa elemen terkait pekerjaan: ring buoy dengan tali minimal 25 m, life jacket, APAR stand by untuk cutting, safety man stand by, penghentian kerja saat cuaca buruk. Tidak ada prosedur darurat, kontak darurat, titik kumpul, atau rescue plan yang jelas, sehingga 50."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "JSA tabel Pertamina/WIKA yang memuat dua pekerjaan; bahaya dan pengendalian cukup spesifik dan kompetensi disebut, tetapi tanpa penilaian tingkat risiko, tanpa rujukan regulasi, dan tanpa prosedur darurat. Teks ekstraksi memotong kolom kanan di sebelah kiri halaman (kalimat rekomendasi terpotong), namun isi dapat dipahami dan sudah dicocokkan dengan PDF."
+}

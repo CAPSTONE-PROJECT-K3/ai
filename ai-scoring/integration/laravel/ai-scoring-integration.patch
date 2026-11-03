@@ -1,0 +1,675 @@
+diff -ruN '--exclude=vendor' '--exclude=.env' '--exclude=storage' '--exclude=cache' '--exclude=node_modules' '--exclude=.phpunit.result.cache' backend_orig/.env.example backend_ai/.env.example
+--- backend_orig/.env.example	2026-10-31 16:07:39.398162700 +0800
++++ backend_ai/.env.example	2026-10-31 17:57:35.902101600 +0800
+@@ -63,4 +63,9 @@
+ AWS_BUCKET=
+ AWS_USE_PATH_STYLE_ENDPOINT=false
+ 
++AI_SERVICE_URL=http://127.0.0.1:8001
++AI_SERVICE_SECRET=
++AI_SERVICE_TIMEOUT=300
++AI_SERVICE_DOCUMENT_DISK=
++
+ VITE_APP_NAME="${APP_NAME}"
+diff -ruN '--exclude=vendor' '--exclude=.env' '--exclude=storage' '--exclude=cache' '--exclude=node_modules' '--exclude=.phpunit.result.cache' backend_orig/app/Http/Controllers/Api/AiEvaluationController.php backend_ai/app/Http/Controllers/Api/AiEvaluationController.php
+--- backend_orig/app/Http/Controllers/Api/AiEvaluationController.php	1970-01-01 08:00:00.000000000 +0800
++++ backend_ai/app/Http/Controllers/Api/AiEvaluationController.php	2026-11-03 16:50:53.482087600 +0800
+@@ -0,0 +1,222 @@
++<?php
++
++namespace App\Http\Controllers\Api;
++
++use App\Models\EvaluationDetail;
++use App\Services\AiScoring\AiScoringClient;
++use App\Services\AiScoring\AiScoringException;
++use App\Services\AiScoring\SubmissionDocumentSource;
++use App\Services\EvaluationResultService;
++use DomainException;
++use Illuminate\Http\JsonResponse;
++use Illuminate\Http\Request;
++use Illuminate\Support\Facades\Cache;
++use Illuminate\Support\Facades\DB;
++use InvalidArgumentException;
++
++class AiEvaluationController extends ApiController
++{
++    public function __construct(
++        private readonly AiScoringClient $aiScoringClient,
++        private readonly SubmissionDocumentSource $documentSource,
++        private readonly EvaluationResultService $evaluationResultService
++    ) {}
++
++    public function store(
++        Request $request,
++        int $id
++    ): JsonResponse {
++        $user = $request->user();
++
++        if ($user === null) {
++            return $this->error(
++                'Autentikasi diperlukan',
++                [],
++                401
++            );
++        }
++
++        if ($user->role?->name !== 'auditor') {
++            return $this->error(
++                'Akses ditolak',
++                [],
++                403
++            );
++        }
++
++        $submission = DB::table('submissions')
++            ->where('submission_id', $id)
++            ->first([
++                'submission_id',
++                'job_type_id',
++                'status',
++            ]);
++
++        if ($submission === null) {
++            return $this->error(
++                'Pengajuan tidak ditemukan',
++                [],
++                404
++            );
++        }
++
++        $isAssigned = DB::table('auditor_assignments')
++            ->where('submission_id', $id)
++            ->where('auditor_id', $user->getAuthIdentifier())
++            ->whereIn('status', [
++                'PENDING',
++                'IN_PROGRESS',
++            ])
++            ->exists();
++
++        if (! $isAssigned) {
++            return $this->error(
++                'Pengajuan bukan bagian dari tugas auditor',
++                [],
++                403
++            );
++        }
++
++        if ($submission->status !== 'EVALUATION') {
++            return $this->error(
++                'Pengajuan belum berada pada tahap evaluasi',
++                [],
++                409
++            );
++        }
++
++        $template = DB::table('evaluation_templates')
++            ->where('job_type_id', $submission->job_type_id)
++            ->where('is_active', true)
++            ->orderByDesc('version')
++            ->first(['template_id']);
++
++        if ($template === null) {
++            return $this->error(
++                'Template evaluasi aktif untuk jenis pekerjaan ini belum ada',
++                [],
++                422
++            );
++        }
++
++        $templateId = (int) $template->template_id;
++
++        $criteria = DB::table('evaluation_template_criteria as etc')
++            ->join(
++                'evaluation_criteria as ec',
++                'ec.criterion_id',
++                '=',
++                'etc.criterion_id'
++            )
++            ->where('etc.template_id', $templateId)
++            ->orderBy('etc.sort_order')
++            ->get([
++                'ec.criterion_id',
++                'ec.name',
++                'ec.description',
++                'etc.weight',
++            ])
++            ->map(fn (object $criterion): array => [
++                'criterion_id' => (int) $criterion->criterion_id,
++                'name' => $criterion->name,
++                'weight' => (float) $criterion->weight,
++                'description' => $criterion->description,
++            ])
++            ->all();
++
++        $documents = $this->documentSource->forSubmission($id);
++
++        if ($documents === []) {
++            return $this->error(
++                'Pengajuan tidak memiliki dokumen PDF untuk dinilai',
++                [],
++                422
++            );
++        }
++
++        // Satu pengajuan hanya boleh dinilai sekali dalam satu waktu (mencegah klik ganda memanggil LLM dua kali).
++        $lock = Cache::lock("ai-scoring:submission:{$id}", 600);
++
++        if (! $lock->get()) {
++            return $this->error(
++                'Auto-scoring untuk pengajuan ini sedang berjalan',
++                [],
++                409
++            );
++        }
++
++        // Penilaian LLM butuh puluhan detik; max_execution_time bawaan PHP (30 detik) terlalu pendek.
++        set_time_limit((int) config('services.ai_scoring.timeout', 300) + 30);
++
++        try {
++            $response = $this->aiScoringClient->score(
++                $id,
++                $templateId,
++                $criteria,
++                $documents
++            );
++
++            $evaluation = $this->evaluationResultService->saveAiDraft(
++                $id,
++                $templateId,
++                $response['result'],
++                $response['raw_response'],
++                $response['model_name'],
++                $response['model_version'],
++                (float) $response['inference_duration_sec']
++            );
++        } catch (AiScoringException $exception) {
++            return $this->error(
++                $exception->getMessage(),
++                [],
++                $exception->status
++            );
++        } catch (DomainException $exception) {
++            return $this->error(
++                $exception->getMessage(),
++                [],
++                409
++            );
++        } catch (InvalidArgumentException $exception) {
++            return $this->error(
++                $exception->getMessage(),
++                [],
++                422
++            );
++        } finally {
++            $lock->release();
++        }
++
++        return $this->success(
++            [
++                'evaluation_id' => $evaluation->evaluation_id,
++                'submission_id' => $evaluation->submission_id,
++                'type' => $evaluation->type,
++                'status' => $evaluation->status,
++                'score' => (float) $evaluation->score,
++                'confidence' => $evaluation->confidence !== null
++                    ? (float) $evaluation->confidence
++                    : null,
++                'recommendation' => $evaluation->recommendation,
++                'model_name' => $evaluation->model_name,
++                'model_version' => $evaluation->model_version,
++                'inference_duration_sec' => (float) $evaluation->inference_duration_sec,
++                'details' => $evaluation->details
++                    ->map(
++                        fn (EvaluationDetail $detail): array => [
++                            'criterion_id' => $detail->criterion_id,
++                            'name' => $detail->criterion?->name,
++                            'score' => (float) $detail->score,
++                            'weight' => (float) $detail->weight,
++                            'note' => $detail->note,
++                            'risk_flag' => $detail->risk_flag,
++                        ]
++                    )
++                    ->values()
++                    ->all(),
++            ],
++            'Draft auto-scoring berhasil dibuat',
++            201
++        );
++    }
++}
+diff -ruN '--exclude=vendor' '--exclude=.env' '--exclude=storage' '--exclude=cache' '--exclude=node_modules' '--exclude=.phpunit.result.cache' backend_orig/app/Providers/AppServiceProvider.php backend_ai/app/Providers/AppServiceProvider.php
+--- backend_orig/app/Providers/AppServiceProvider.php	2026-10-31 16:07:41.027723500 +0800
++++ backend_ai/app/Providers/AppServiceProvider.php	2026-10-31 17:57:33.079954700 +0800
+@@ -2,6 +2,8 @@
+ 
+ namespace App\Providers;
+ 
++use App\Services\AiScoring\ErdSubmissionDocumentSource;
++use App\Services\AiScoring\SubmissionDocumentSource;
+ use Illuminate\Support\ServiceProvider;
+ 
+ class AppServiceProvider extends ServiceProvider
+@@ -11,7 +13,10 @@
+      */
+     public function register(): void
+     {
+-        //
++        $this->app->bind(
++            SubmissionDocumentSource::class,
++            ErdSubmissionDocumentSource::class
++        );
+     }
+ 
+     /**
+diff -ruN '--exclude=vendor' '--exclude=.env' '--exclude=storage' '--exclude=cache' '--exclude=node_modules' '--exclude=.phpunit.result.cache' backend_orig/app/Services/AiScoring/AiScoringClient.php backend_ai/app/Services/AiScoring/AiScoringClient.php
+--- backend_orig/app/Services/AiScoring/AiScoringClient.php	1970-01-01 08:00:00.000000000 +0800
++++ backend_ai/app/Services/AiScoring/AiScoringClient.php	2026-11-03 16:50:53.413196900 +0800
+@@ -0,0 +1,100 @@
++<?php
++
++namespace App\Services\AiScoring;
++
++use Illuminate\Http\Client\ConnectionException;
++use Illuminate\Support\Facades\Http;
++
++class AiScoringClient
++{
++    /**
++     * @param  list<array{
++     *     criterion_id: int,
++     *     name: string,
++     *     weight: float,
++     *     description: string|null
++     * }>  $criteria
++     * @param  list<array{
++     *     document_id: int|string,
++     *     document_type: string,
++     *     file_name: string,
++     *     contents: string
++     * }>  $documents
++     * @return array{
++     *     result: array{
++     *         confidence: float,
++     *         recommendation: string,
++     *         details: list<array{criterion_id: int, score: int, note: string, risk_flag: string}>
++     *     },
++     *     raw_response: array<string, mixed>,
++     *     model_name: string,
++     *     model_version: string,
++     *     inference_duration_sec: float,
++     *     score: float,
++     *     recommendation_level: string
++     * }
++     */
++    public function score(
++        int $submissionId,
++        int $templateId,
++        array $criteria,
++        array $documents
++    ): array {
++        $url = config('services.ai_scoring.url');
++        $secret = config('services.ai_scoring.secret');
++
++        if (blank($url) || blank($secret)) {
++            throw new AiScoringException(
++                'Layanan AI belum dikonfigurasi',
++                503
++            );
++        }
++
++        $payload = [
++            'submission_id' => $submissionId,
++            'template_id' => $templateId,
++            'criteria' => $criteria,
++            'documents' => array_map(
++                fn (array $document): array => [
++                    'document_id' => $document['document_id'],
++                    'document_type' => $document['document_type'],
++                    'file_name' => $document['file_name'],
++                    'content_base64' => base64_encode($document['contents']),
++                ],
++                $documents
++            ),
++        ];
++
++        try {
++            $response = Http::baseUrl($url)
++                ->withHeaders([
++                    'X-AI-Service-Secret' => $secret,
++                ])
++                ->timeout((int) config('services.ai_scoring.timeout', 300))
++                ->acceptJson()
++                ->post('/v1/score', $payload);
++        } catch (ConnectionException $exception) {
++            throw new AiScoringException(
++                'Layanan AI tidak dapat dihubungi',
++                503,
++                $exception
++            );
++        }
++
++        if ($response->failed()) {
++            $detail = $response->json('detail');
++            $message = is_array($detail)
++                ? ($detail['message'] ?? null)
++                : $detail;
++
++            throw new AiScoringException(
++                is_string($message) && $message !== ''
++                    ? $message
++                    : 'Layanan AI gagal memproses dokumen',
++                $response->status() === 422 ? 422 : 502
++            );
++        }
++
++        return $response->json();
++    }
++}
+diff -ruN '--exclude=vendor' '--exclude=.env' '--exclude=storage' '--exclude=cache' '--exclude=node_modules' '--exclude=.phpunit.result.cache' backend_orig/app/Services/AiScoring/AiScoringException.php backend_ai/app/Services/AiScoring/AiScoringException.php
+--- backend_orig/app/Services/AiScoring/AiScoringException.php	1970-01-01 08:00:00.000000000 +0800
++++ backend_ai/app/Services/AiScoring/AiScoringException.php	2026-11-03 16:50:53.381550900 +0800
+@@ -0,0 +1,17 @@
++<?php
++
++namespace App\Services\AiScoring;
++
++use RuntimeException;
++use Throwable;
++
++class AiScoringException extends RuntimeException
++{
++    public function __construct(
++        string $message,
++        public readonly int $status = 502,
++        ?Throwable $previous = null
++    ) {
++        parent::__construct($message, 0, $previous);
++    }
++}
+diff -ruN '--exclude=vendor' '--exclude=.env' '--exclude=storage' '--exclude=cache' '--exclude=node_modules' '--exclude=.phpunit.result.cache' backend_orig/app/Services/AiScoring/ErdSubmissionDocumentSource.php backend_ai/app/Services/AiScoring/ErdSubmissionDocumentSource.php
+--- backend_orig/app/Services/AiScoring/ErdSubmissionDocumentSource.php	1970-01-01 08:00:00.000000000 +0800
++++ backend_ai/app/Services/AiScoring/ErdSubmissionDocumentSource.php	2026-11-03 16:50:53.453908400 +0800
+@@ -0,0 +1,85 @@
++<?php
++
++namespace App\Services\AiScoring;
++
++use Illuminate\Support\Facades\DB;
++use Illuminate\Support\Facades\Storage;
++use Illuminate\Support\Str;
++
++/**
++ * Membaca dokumen sesuai ERD proposal (submission_documents, document_types, document_versions).
++ * Tabel-tabel ini belum ada di migrasi; sesuaikan nama kolom bila migrasinya berbeda dari ERD.
++ */
++class ErdSubmissionDocumentSource implements SubmissionDocumentSource
++{
++    public function forSubmission(int $submissionId): array
++    {
++        $disk = Storage::disk(
++            config('services.ai_scoring.document_disk')
++                ?? config('filesystems.default')
++        );
++
++        $documents = DB::table('submission_documents as sd')
++            ->join(
++                'document_types as dt',
++                'dt.document_type_id',
++                '=',
++                'sd.document_type_id'
++            )
++            ->where('sd.submission_id', $submissionId)
++            ->orderBy('sd.submission_document_id')
++            ->get([
++                'sd.submission_document_id',
++                'dt.name',
++                'dt.category',
++            ]);
++
++        $result = [];
++
++        foreach ($documents as $document) {
++            $version = DB::table('document_versions')
++                ->where(
++                    'submission_document_id',
++                    $document->submission_document_id
++                )
++                ->orderByDesc('version_no')
++                ->first([
++                    'file_name',
++                    'file_path',
++                ]);
++
++            if (
++                $version === null
++                || ! Str::endsWith(Str::lower($version->file_name), '.pdf')
++                || ! $disk->exists($version->file_path)
++            ) {
++                continue;
++            }
++
++            $result[] = [
++                'document_id' => $document->submission_document_id,
++                'document_type' => $this->documentType(
++                    $document->name,
++                    $document->category
++                ),
++                'file_name' => $version->file_name,
++                'contents' => $disk->get($version->file_path),
++            ];
++        }
++
++        return $result;
++    }
++
++    private function documentType(
++        string $name,
++        ?string $category
++    ): string {
++        $label = Str::lower("{$name} {$category}");
++
++        return match (true) {
++            Str::contains($label, ['jsa', 'job safety']) => 'jsa',
++            Str::contains($label, ['hse plan', 'hsse plan', 'rk3k', 'rkk', 'rencana k3', 'rencana keselamatan']) => 'hse_plan',
++            default => Str::snake($name),
++        };
++    }
++}
+diff -ruN '--exclude=vendor' '--exclude=.env' '--exclude=storage' '--exclude=cache' '--exclude=node_modules' '--exclude=.phpunit.result.cache' backend_orig/app/Services/AiScoring/SubmissionDocumentSource.php backend_ai/app/Services/AiScoring/SubmissionDocumentSource.php
+--- backend_orig/app/Services/AiScoring/SubmissionDocumentSource.php	1970-01-01 08:00:00.000000000 +0800
++++ backend_ai/app/Services/AiScoring/SubmissionDocumentSource.php	2026-11-03 16:50:53.423296900 +0800
+@@ -0,0 +1,18 @@
++<?php
++
++namespace App\Services\AiScoring;
++
++interface SubmissionDocumentSource
++{
++    /**
++     * Dokumen PDF versi terbaru milik sebuah pengajuan.
++     *
++     * @return list<array{
++     *     document_id: int|string,
++     *     document_type: string,
++     *     file_name: string,
++     *     contents: string
++     * }>
++     */
++    public function forSubmission(int $submissionId): array;
++}
+diff -ruN '--exclude=vendor' '--exclude=.env' '--exclude=storage' '--exclude=cache' '--exclude=node_modules' '--exclude=.phpunit.result.cache' backend_orig/config/services.php backend_ai/config/services.php
+--- backend_orig/config/services.php	2026-10-31 16:07:41.741036700 +0800
++++ backend_ai/config/services.php	2026-10-31 17:57:25.561877600 +0800
+@@ -35,4 +35,11 @@
+         ],
+     ],
+ 
++    'ai_scoring' => [
++        'url' => env('AI_SERVICE_URL', 'http://127.0.0.1:8001'),
++        'secret' => env('AI_SERVICE_SECRET'),
++        'timeout' => env('AI_SERVICE_TIMEOUT', 300),
++        'document_disk' => env('AI_SERVICE_DOCUMENT_DISK'),
++    ],
++
+ ];
+diff -ruN '--exclude=vendor' '--exclude=.env' '--exclude=storage' '--exclude=cache' '--exclude=node_modules' '--exclude=.phpunit.result.cache' backend_orig/routes/api.php backend_ai/routes/api.php
+--- backend_orig/routes/api.php	2026-10-31 16:07:42.835717700 +0800
++++ backend_ai/routes/api.php	2026-10-31 17:57:30.064627500 +0800
+@@ -1,6 +1,7 @@
+ 
+ <?php
+ 
++use App\Http\Controllers\Api\AiEvaluationController;
+ use App\Http\Controllers\Api\AuditorAssignmentController;
+ use App\Http\Controllers\Api\AuditorController;
+ use App\Http\Controllers\Api\ContractEvaluationTemplateController;
+@@ -111,6 +112,10 @@
+     EvaluationController::class, 'storeManual',
+ ]);
+ 
++Route::post('/submissions/{id}/evaluations/ai', [
++    AiEvaluationController::class, 'store',
++]);
++
+ Route::put('/evaluations/{id}', [
+     EvaluationController::class, 'updateManual',
+ ]);
+diff -ruN '--exclude=vendor' '--exclude=.env' '--exclude=storage' '--exclude=cache' '--exclude=node_modules' '--exclude=.phpunit.result.cache' backend_orig/tests/Feature/AiEvaluationTest.php backend_ai/tests/Feature/AiEvaluationTest.php
+--- backend_orig/tests/Feature/AiEvaluationTest.php	1970-01-01 08:00:00.000000000 +0800
++++ backend_ai/tests/Feature/AiEvaluationTest.php	2026-11-03 16:51:15.016164100 +0800
+@@ -0,0 +1,135 @@
++<?php
++
++use App\Models\EvaluationCriterion;
++use App\Models\EvaluationTemplate;
++use App\Models\JobType;
++use App\Models\User;
++use App\Services\AiScoring\SubmissionDocumentSource;
++use Illuminate\Foundation\Testing\RefreshDatabase;
++use Illuminate\Http\Client\Request;
++use Illuminate\Support\Facades\Cache;
++use Illuminate\Support\Facades\DB;
++use Illuminate\Support\Facades\Http;
++
++uses(RefreshDatabase::class);
++
++beforeEach(function () {
++    $this->admin = User::factory()->admin()->create();
++    $this->auditor = User::factory()->auditor()->create();
++    $this->otherAuditor = User::factory()->auditor()->create();
++    $job = JobType::create(['name' => 'Kerja ketinggian', 'is_active' => true]);
++    $this->hazard = EvaluationCriterion::create(['name' => 'Identifikasi Bahaya & Penilaian Risiko', 'evaluation_type' => 'AI', 'is_active' => true]);
++    $this->control = EvaluationCriterion::create(['name' => 'Pengendalian Risiko & APD', 'evaluation_type' => 'AI', 'is_active' => true]);
++    $this->template = EvaluationTemplate::create(['name' => 'Template AI', 'job_type_id' => $job->job_type_id, 'version' => 1, 'is_active' => true]);
++    DB::table('evaluation_template_criteria')->insert([
++        ['template_id' => $this->template->template_id, 'criterion_id' => $this->hazard->criterion_id, 'weight' => 60, 'sort_order' => 1],
++        ['template_id' => $this->template->template_id, 'criterion_id' => $this->control->criterion_id, 'weight' => 40, 'sort_order' => 2],
++    ]);
++    DB::table('contractors')->insert(['contractor_id' => 1, 'company_name' => 'PT Uji']);
++    DB::table('submissions')->insert(['submission_id' => 1, 'submission_no' => 'AI-1', 'contractor_id' => 1, 'job_type_id' => $job->job_type_id, 'status' => 'SUBMITTED', 'submitted_at' => now()]);
++
++    $this->actingAs($this->admin)->postJson('/api/submissions/1/assignments', ['auditor_id' => $this->auditor->user_id])->assertCreated();
++    DB::table('submissions')->where('submission_id', 1)->update(['status' => 'EVALUATION']);
++
++    $this->documents = [['document_id' => 10, 'document_type' => 'jsa', 'file_name' => 'jsa.pdf', 'contents' => '%PDF-1.4 isi']];
++    app()->instance(SubmissionDocumentSource::class, new class($this) implements SubmissionDocumentSource
++    {
++        public function __construct(private $test) {}
++
++        public function forSubmission(int $submissionId): array
++        {
++            return $this->test->documents;
++        }
++    });
++
++    config(['services.ai_scoring.url' => 'http://ai.test', 'services.ai_scoring.secret' => 'rahasia']);
++});
++
++function aiServiceResponse($test): array
++{
++    return [
++        'result' => [
++            'confidence' => 0.82,
++            'recommendation' => 'Rekomendasi AI: Lulus Bersyarat (skor 72.0/100).',
++            'details' => [
++                ['criterion_id' => $test->hazard->criterion_id, 'score' => 75, 'note' => 'Bahaya spesifik per langkah.', 'risk_flag' => 'LOW'],
++                ['criterion_id' => $test->control->criterion_id, 'score' => 50, 'note' => 'Pengendalian masih generik.', 'risk_flag' => 'MEDIUM'],
++            ],
++        ],
++        'raw_response' => ['prompt_version' => 'v1'],
++        'model_name' => 'openai/gpt-6-luna',
++        'model_version' => 'openai/gpt-6-luna+prompt-v2',
++        'inference_duration_sec' => 12.5,
++        'score' => 65.0,
++        'recommendation_level' => 'CONDITIONAL',
++    ];
++}
++
++it('creates an AI draft from the scoring service and lets the auditor approve it', function () {
++    Http::fake(['ai.test/v1/score' => Http::response(aiServiceResponse($this))]);
++
++    $id = $this->actingAs($this->auditor)->postJson('/api/submissions/1/evaluations/ai')
++        ->assertCreated()
++        ->assertJsonPath('data.status', 'DRAFT')
++        ->assertJsonPath('data.score', 65)
++        ->assertJsonPath('data.details.1.risk_flag', 'MEDIUM')
++        ->json('data.evaluation_id');
++
++    Http::assertSent(function (Request $request) {
++        return $request->hasHeader('X-AI-Service-Secret', 'rahasia')
++            && $request['submission_id'] === 1
++            && count($request['criteria']) === 2
++            && $request['criteria'][0]['name'] === 'Identifikasi Bahaya & Penilaian Risiko'
++            && base64_decode($request['documents'][0]['content_base64']) === '%PDF-1.4 isi';
++    });
++    $this->assertDatabaseHas('evaluations', ['evaluation_id' => $id, 'type' => 'AI', 'model_name' => 'openai/gpt-6-luna']);
++    $this->assertDatabaseHas('audit_logs', ['action' => 'AI_SCORING', 'user_id' => $this->auditor->user_id]);
++
++    $this->putJson("/api/evaluations/{$id}/approve")->assertOk()->assertJsonPath('data.status', 'COMPLETED');
++    $this->postJson('/api/submissions/1/evaluations/ai')->assertConflict();
++});
++
++it('rejects auditors who are not assigned to the submission', function () {
++    Http::fake();
++    $this->actingAs($this->otherAuditor)->postJson('/api/submissions/1/evaluations/ai')->assertForbidden();
++    Http::assertNothingSent();
++});
++
++it('returns a clear error when the scoring service fails', function () {
++    Http::fake(['ai.test/v1/score' => Http::response(['detail' => ['message' => 'Keluaran LLM tetap tidak valid']], 502)]);
++
++    $this->actingAs($this->auditor)->postJson('/api/submissions/1/evaluations/ai')
++        ->assertStatus(502)
++        ->assertJsonPath('message', 'Keluaran LLM tetap tidak valid');
++    $this->assertDatabaseCount('evaluations', 0);
++});
++
++it('requires documents and service configuration', function () {
++    Http::fake();
++    $this->documents = [];
++    $this->actingAs($this->auditor)->postJson('/api/submissions/1/evaluations/ai')->assertUnprocessable();
++
++    $this->documents = [['document_id' => 10, 'document_type' => 'jsa', 'file_name' => 'jsa.pdf', 'contents' => 'x']];
++    config(['services.ai_scoring.secret' => null]);
++    $this->postJson('/api/submissions/1/evaluations/ai')->assertStatus(503);
++    Http::assertNothingSent();
++});
++
++it('rejects AI results that do not cover every template criterion', function () {
++    $response = aiServiceResponse($this);
++    array_pop($response['result']['details']);
++    Http::fake(['ai.test/v1/score' => Http::response($response)]);
++
++    $this->actingAs($this->auditor)->postJson('/api/submissions/1/evaluations/ai')->assertUnprocessable();
++    $this->assertDatabaseCount('evaluations', 0);
++});
++
++it('rejects a second run while scoring is still in progress', function () {
++    Http::fake();
++    $lock = Cache::lock('ai-scoring:submission:1', 600);
++    $lock->get();
++
++    $this->actingAs($this->auditor)->postJson('/api/submissions/1/evaluations/ai')->assertConflict();
++    Http::assertNothingSent();
++    $lock->release();
++});

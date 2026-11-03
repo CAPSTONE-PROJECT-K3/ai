@@ -1,0 +1,68 @@
+{
+  "file_name": "hse_plan_dev_001__03-rkk-rencana-keselamatan-kerja.pdf",
+  "category": "hse_plan",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 75,
+    "pengendalian_risiko_apd": 50,
+    "kepatuhan_regulasi_standar": 100,
+    "tanggap_darurat": 50
+  },
+  "elements_found": [
+    "identitas proyek/kontraktor dan ruang lingkup",
+    "kebijakan K3/HSE yang ditandatangani pimpinan",
+    "organisasi K3 beserta tugas dan tanggung jawab",
+    "identifikasi bahaya dan penilaian risiko (HIRADC/IBPR/HIRA)",
+    "program K3 (induction, toolbox meeting, inspeksi, pelatihan)",
+    "APD dan peralatan keselamatan",
+    "prosedur tanggap darurat",
+    "pelaporan/investigasi insiden atau pemantauan kinerja K3 (KPI)"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "Pembangunan Jalan Masuk Pabrik Kakao Sei. Limau Sebatik Tengah"},
+      {"page": 3, "quote": "PAKTA KOMITMEN KESELAMATAN KONSTRUKSI"},
+      {"page": 9, "quote": "Tugas dan tanggung Jawab dan Wewenang tenaga Keselamatan Konstruksi"},
+      {"page": 4, "quote": "membuat identifikasi bahaya, penilaian resiko, skala prioritas, pengendalian resiko"},
+      {"page": 6, "quote": "Melakukan Pelatihan Kepada"},
+      {"page": 17, "quote": "Alat pelindung diri (APD) diberikan kepada pekerja sesuai dengan jenis pekerjaan"},
+      {"page": 10, "quote": "2. Emergency / Kedaruratan"},
+      {"page": 17, "quote": "Rekapitulasi kecelakaan kerja dengan mengacu pada pelaporan dan penyelidikan kecelakaanyang sudah dibuat"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 5, "quote": "Alat berat terguling dari"},
+      {"page": 5, "quote": "aspal panas dari aspal"},
+      {"page": 5, "quote": "distributor--> luka berat"},
+      {"page": 5, "quote": "KEKERAPAN | KEPARAHAN | TINGKATRESIKO"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 6, "quote": "Melakukan Pelatihan Kepada"},
+      {"page": 7, "quote": "Helm, Kaca mata,"},
+      {"page": 17, "quote": "Setiap Operator alat angkat harus memiliki SIO (Surat Izin Operasi) atau bersertifikat yang di keluarkan oleh Badan yang berwenang"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 8, "quote": "PeraturanPemerintahNo 50Tahun2012tentangpenerapanSMK3"},
+      {"page": 8, "quote": "KualifikasiJuruLas"},
+      {"page": 17, "quote": "Setiap Operator alat angkat harus memiliki SIO (Surat Izin Operasi) atau bersertifikat yang di keluarkan oleh Badan yang berwenang"},
+      {"page": 3, "quote": "Menggunakan Tenaga kerja yang berkompeten dan bersertifikat;"}
+    ],
+    "tanggap_darurat": [
+      {"page": 10, "quote": "Mengkoordidnir pelaksanaan penanganan kondisi darurat, evakuasi dan evaluasi kondisi darurat secara keseluruhan"},
+      {"page": 10, "quote": "Mendata seluruh personil dan menugaskan tim P3K dalam pencarian orang yang hilang"},
+      {"page": 10, "quote": "Melakukan Koordinasi dengan pihak instansi pemadam kebakaran dan instansi terkait"},
+      {"page": 17, "quote": "Prediksi dan rencana penanganan kondisi keadaan darurat tempat kerja"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "8/8 elemen ada (RK3K format SMKK): identitas CV. Prakarsa Adi Perkasa dan paket jalan masuk pabrik kakao, pernyataan pimpinan dan Pakta Komitmen ditandatangani direktur, penanggung jawab K3 dengan uraian tugas, tabel IBPR (B.1), rencana tindakan dan program pelatihan (B.2), ketentuan APD, tugas tim Emergency/P3K/Kebakaran, serta pelaporan dan evaluasi kinerja K3 (rekapitulasi kecelakaan). Elemen 7 ada tetapi tipis (hanya tim dan tugas, tanpa prosedur rinci).",
+    "identifikasi_bahaya_risiko": "Tabel B.1 per pekerjaan jalan (mobilisasi, lapis pondasi agregat A dan B, lapis resap pengikat, lapis permukaan penetrasi macadam) memuat bahaya spesifik: alat berat terguling dari trailer, tertimbun material dari dump truck, terbentur alat berat, tersiram aspal panas dari asphalt distributor, kecelakaan lalu lintas saat perjalanan. Ada penilaian kekerapan x keparahan, tingkat risiko, dan skala prioritas. Tidak ada risiko sisa dan beberapa bahaya utama terlewat (debu, panas, kebisingan), dan bahaya tertimbun dan terbentur diulang pada hampir semua langkah. Kolom tabel di teks ekstraksi acak, dikonfirmasi dari PDF halaman 5. Sesuai anchor 75.",
+    "pengendalian_risiko_apd": "Pengendalian hanya spesifik pada mobilisasi (alat berat di jalur tronton, tronton di landasan kuat, alat berat diikat). Untuk empat pekerjaan lain isinya identik dan generik: APD (helm, masker, sepatu, sarung tangan) dan rambu/semboyan K3L sesuai SOP. Tidak ada pengendalian spesifik aspal panas, dump truck, atau lalu lintas. B.2 hanya berisi pelatihan, rambu, barikade. Mengandalkan APD dan kalimat generik, jadi 50.",
+    "kepatuhan_regulasi_standar": "Daftar regulasi panjang dan bernomor (UU 1/1970, UU 18/1999, PP 50/2012, Pedoman SMK3 Konstruksi, Kep Menaker 186/1999, beberapa Permenaker termasuk juru las, APAR, pelaporan kecelakaan) plus OHSAS 18001 dan ISO 14001. Kompetensi spesifik: operator alat angkat wajib SIO atau sertifikat, tenaga kerja bersertifikat. Keduanya spesifik, jadi 100.",
+    "tanggap_darurat": "Ada struktur peran: penanggung jawab keadaan darurat, tim P3K, dan unit kebakaran dengan tugas (koordinasi penanganan dan evakuasi, pendataan personil, koordinasi pemadam kebakaran), serta butir D.1 tentang rencana penanganan keadaan darurat. Tidak ada prosedur langkah-langkah, kontak darurat, jalur evakuasi atau titik kumpul, daftar sarana (APAR, kotak P3K), latihan, atau skenario khusus pekerjaan jalan. Sesuai anchor 50."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "RK3K berbasis template SMKK dengan daftar regulasi kuat dan tabel IBPR yang cukup spesifik untuk pekerjaan jalan, tetapi pengendalian generik dan tanggap darurat hanya berupa peran tanpa prosedur. Tabel halaman 5 sampai 7 acak pada ekstraksi teks dan diperiksa langsung dari PDF."
+}

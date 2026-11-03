@@ -1,0 +1,67 @@
+{
+  "file_name": "hse_plan_dev_019__rencana-keselematan-kerja-rkk.pdf",
+  "category": "hse_plan",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 50,
+    "kepatuhan_regulasi_standar": 100,
+    "tanggap_darurat": 75
+  },
+  "elements_found": [
+    "identitas proyek/kontraktor dan ruang lingkup pekerjaan",
+    "kebijakan K3/HSE yang ditandatangani pimpinan",
+    "organisasi K3 beserta tugas dan tanggung jawab",
+    "identifikasi bahaya dan penilaian risiko (HIRADC/IBPR/HIRA)",
+    "program K3 (induction, toolbox meeting, inspeksi, pelatihan)",
+    "APD dan peralatan keselamatan",
+    "prosedur tanggap darurat",
+    "pelaporan/investigasi insiden atau pemantauan kinerja K3 (KPI)"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "REHABILITASI DAN RENOVASI SARANA PRASARANA MADRASAH KOTA"},
+      {"page": 2, "quote": "PAKTA KOMITMEN KESELAMATAN KONSTRUKSI"},
+      {"page": 31, "quote": "Direktur dan/atau Pimpinan Cabang PT. TASTIA PERMATA SEJAHTERA mengesahkan Kebijakan K3."},
+      {"page": 10, "quote": "Penanggung Jawab QA (Quality Assurance)"},
+      {"page": 32, "quote": "KEKERAPAN | KEPARAHAN | TINGKAT RESIKO"},
+      {"page": 37, "quote": "Program K3 meliputi sumber daya, jangka waktu, indicator pencapaian, monitoring dan penanggung"},
+      {"page": 11, "quote": "Helm Proyek, disarankan dipakai setiap kelapangan dan diwajibkan dipakai pada tempat-tempat"},
+      {"page": 11, "quote": "PENANGANAN BILA TERJADI KEBAKARAN"},
+      {"page": 46, "quote": "CONTOH FORMULIR LAPORAN KECELAKAAN KERJA"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 32, "quote": "KEKERAPAN | KEPARAHAN | TINGKAT RESIKO"},
+      {"page": 33, "quote": "Terjadi insiden berupa pekerja terjatuh didalam lubang galian,"},
+      {"page": 33, "quote": "Terjadi insiden, pekerja terjatuh dari ketinggian, kepala terbentur,"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 32, "quote": "AkanDisediakanSepatuBoat"},
+      {"page": 12, "quote": "Life Jacket (Pelampung), untuk bekerja diatas air dipakai setiap menggunakan transportasi air"},
+      {"page": 13, "quote": "Operator mempunyai surat ijin mengoperasikan peralatan"},
+      {"page": 11, "quote": "Peralatan Pemadam Api / Fire Extinguisher , harus disediakan pada tempat-tempat rawan"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 30, "quote": "Peraturan Pemerintah Nomor 50 tahun 2012 tentang Penerapan SMK 3:"},
+      {"page": 31, "quote": "kesehatan kerja (K3), berpedoman pada Permen PU. Nomor : 09/PRT/M/2008 tentang Pedoman Sistem"},
+      {"page": 30, "quote": "- Setiap Operator alat angkat harus memiliki SIO (Surat Izin Operasi) alat yang di keluarkan"}
+    ],
+    "tanggap_darurat": [
+      {"page": 11, "quote": "Tangani segera apabila ada kecelakaan Kerja dan utamakan keselamatan Jiwa Manusia"},
+      {"page": 11, "quote": "Jika terjadi kebakaran besar yang tidak dapat ditangani sendiri,utamakan manusia dengan"},
+      {"page": 12, "quote": "Perlengkapan P3K harus diperiksa kembali kelengkapannya setelah dipergunakan"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "8/8 elemen ada (anchor 100): lembar pengesahan dan ruang lingkup (identitas), Pakta Komitmen dan Kebijakan K3 oleh Direktur, struktur organisasi dan tanggung jawab (Manajer Proyek, Penanggung Jawab QA, Pelaksana), Tabel 1 IBPR, sasaran dan program K3 (Tabel 2), bagian APD, penanganan kecelakaan dan kebakaran, serta pemeriksaan/evaluasi kinerja dengan formulir inspeksi dan laporan kecelakaan (halaman 43-46 berupa formulir kosong).",
+    "identifikasi_bahaya_risiko": "Ada Tabel 1 per kelompok pekerjaan dengan kekerapan, keparahan, tingkat risiko, dan skala prioritas, serta daftar bahaya per jenis pekerjaan di halaman 15-29 tanpa nilai risiko. Namun banyak butir generik/berulang: kalimat 'gangguan kesehatan akibat kondisi lingkungan tempat kerja tidak memenuhi syarat' ada di hampir semua kelompok, dan bahaya pekerjaan kusen, halaman, dan elektrikal adalah salinan yang sama (debu keramik, terpeleset saat pemasangan atap spandek) tanpa sengatan listrik pada Tabel 1 bagian elektrikal. Tidak ada risiko sisa. Anchor 50 (batas dengan 75, dipilih yang lebih rendah).",
+    "pengendalian_risiko_apd": "Kolom pengendalian Tabel 1 identik untuk semua pekerjaan: sepatu boot, sarung tangan, perlengkapan P3K, rambu peringatan, 'peralatan kerja yang sesuai standard'. Tidak ada pengendalian rekayasa/administratif per bahaya (perancah, harness, LOTO, penyangga galian, PTW). Bagian umum menambah beberapa hal spesifik: daftar APD (helm, sepatu, masker, sarung tangan, kacamata, life jacket, body protector tukang las), operator ber-izin, penyimpanan bahan mudah terbakar, pemeriksaan kendaraan, APAR. Mengandalkan APD dan generik. Anchor 50.",
+    "kepatuhan_regulasi_standar": "Rujukan spesifik dengan nomor: UU 1/1970, UU 18/1999, UU 13/2003, PP 50/2012, Permenaker PER.05/MEN/1996, Permen PU 09/PRT/M/2008 (sebagian sudah usang tetapi tetap spesifik). Persyaratan kompetensi spesifik: operator alat angkat wajib SIO dari badan berwenang, operator alat wajib surat izin, pengemudi wajib SIM, tenaga kerja kompeten bersertifikat (Pakta Komitmen). Anchor 100.",
+    "tanggap_darurat": "Ada flow chart safety plan (kecelakaan ringan/berat/meninggal), langkah penanganan kecelakaan dan kebakaran, tabel penanganan P3K per jenis cedera (perdarahan, keracunan, luka bakar, gigitan ular, sengatan lebah, panas), unit P3K/Emergency/Kebakaran di bagan organisasi, isi kotak P3K, APAR, life jacket, alat komunikasi. Tidak ada kontak darurat bernomor (hanya contoh rambu 119), jalur evakuasi/titik kumpul, atau drill; skenario cukup generik. Anchor 75."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "RK3K proyek renovasi madrasah dengan kerangka SMK3 lengkap, tabel risiko berangka, dan rujukan regulasi serta SIO yang spesifik, tetapi isi bahaya dan pengendalian pada tabel banyak disalin berulang dan mengandalkan APD. Teks ekstraksi tabel (hal. 15-29, 32-36, 38-41) banyak tergabung dan halaman 9 (rambu keselamatan) hanya gambar; isi dinilai dari teks dan PDF asli."
+}

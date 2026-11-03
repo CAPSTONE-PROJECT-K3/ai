@@ -1,0 +1,55 @@
+{
+  "file_name": "jsa_dev_035__jsa-penggalian.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 50,
+    "tanggap_darurat": 50
+  },
+  "elements_found": [
+    "identitas pekerjaan",
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "penanggung jawab atau pelaksana pekerjaan",
+    "tanda tangan/persetujuan"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "DeskripsiTugas/Task: Penggalian | Tanggal:"},
+      {"page": 1, "quote": "APDyangdiperlukan: FRC SafetyHead SafetyGlass SafetyShoes"},
+      {"page": 7, "quote": "PersetujuanJSAolehPersonManagingControlofWork: Nama: | TandaTangandanTanggal:"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 4, "quote": "Pergerakanexcavatordapatberpotensi tabrakpekerjaataufasilitassekitaryang mengakibatkanincident(injury/Mvc)"},
+      {"page": 4, "quote": "Operatordapattersengataruslistrik ketki apenggalianmengenaifasilitas dibawahtanahmengekibatkancedera"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 4, "quote": "Pasangbarricadesekelilingareapenggalian"},
+      {"page": 4, "quote": "Jagajarakamandenganexcavatorminimumradius10 meterradiusswing"},
+      {"page": 4, "quote": "Arus listrik harus dimatki an (de-energized)"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 1, "quote": "SopExcavator SOPPenggalian"}
+    ],
+    "tanggap_darurat": [
+      {"page": 1, "quote": "DalamkeadaanDarurat Hubungi:"},
+      {"page": 1, "quote": "Emergency | Responder: | Telp#: 0 800 1 800 123 - - - -"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/7 elemen ada (template JSA gaya operator migas): deskripsi tugas Penggalian, organisasi PT UGMBMS (lokasi, tanggal, nomor PPHA/PTW masih kosong); langkah 1-3; bahaya; safeguard/mitigasi; APD yang diperlukan; kolom pekerja penanggung jawab pelaksanaan dan verifikasi safeguard, Company/Contractor Rep, Person Managing Control of Work, pernyataan anggota tim; kolom tanda tangan (kosong tetapi tersedia). Halaman 5 hanya tabel kosong.",
+    "identifikasi_bahaya_risiko": "Bahaya sangat spesifik per langkah (human performance, grafitasi/excavator terpuruk, gerakan/swing excavator, bahaya listrik fasilitas bawah tanah). Tidak ada penilaian tingkat risiko (matriks/nilai) maupun risiko sisa, dan bahaya longsor dinding galian/jatuh ke galian tidak diidentifikasi. Tanpa penilaian risiko maksimal anchor 50.",
+    "pengendalian_risiko_apd": "Safeguard spesifik dan dapat dilaksanakan: spotter, barikade, jarak aman 10 m, klakson/alarm/rotary lamp, de-energize kabel dalam jarak 2 m, persetujuan manager operasi fasilitas, tailgate meeting tiga-arah, SSWA, PTI. Hierarki dipakai (eliminasi, rekayasa, administratif, APD), tetapi APD hanya di header dan sebagian kontrol generik (pandemi, fokus). Anchor 75.",
+    "kepatuhan_regulasi_standar": "Tidak ada regulasi/standar nasional dengan nomor. Ada rujukan prosedur: SOP Excavator, SOP Penggalian, PPHA, General PTW, Specialized Permit, SIMOPs, namun tanpa nomor dokumen dan tanpa persyaratan sertifikasi operator atau personel. Anchor 50.",
+    "tanggap_darurat": "Ada blok 'Dalam keadaan darurat hubungi' (Company Rep, Contractor Rep, Emergency Responder dengan nomor telepon), peralatan peluit, dan daftar kondisi Stop Work Authority (halaman 6). Tidak ada prosedur darurat, evakuasi/titik kumpul, atau skenario spesifik penggalian. Anchor 50."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "JSA penggalian dengan excavator yang kaya detail safeguard dan bahaya spesifik, tetapi tanpa penilaian tingkat risiko, tanpa rujukan regulasi bernomor, dan darurat hanya berupa kontak serta stop work authority. Halaman 5 kosong di PDF; ekstraksi tidak kehilangan isi."
+}

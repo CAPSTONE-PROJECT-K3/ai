@@ -1,0 +1,61 @@
+{
+  "file_name": "jsa_test_014__jsa-pemasangan-oil-boom.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 50,
+    "tanggap_darurat": 50
+  },
+  "elements_found": [
+    "identitas pekerjaan",
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "penanggung jawab atau pelaksana pekerjaan",
+    "tanda tangan/persetujuan"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 1, "quote": "Lokasi Kerja: OIL WHARF :"},
+      {"page": 1, "quote": "Deskripsi Tugas/Task : Pemasangan oil boom"},
+      {"page": 1, "quote": "APD yang diperlukan : Safety Helmet, Safety Shoes, Safety Glaasses, Sarung Tangan,Life Jacket"},
+      {"page": 1, "quote": "Contractor Rep:"},
+      {"page": 7, "quote": "Persetujuan JSA oleh Person Managing Control of Work:"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 2, "quote": "11 MOTION:Pergerakanmooringboat/speed . . boatyangtidakstabilkarenakondisiarus air/gelombangbisamengakibatkancrewjatuh kelaut"},
+      {"page": 3, "quote": "31 MOTION:Talioilboombisaputusdan . . melentingmengenaipekerja"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 2, "quote": "111 Posisikanmooring . . . boat/speedboatsedekat mungkindengantiangwalk way/dolphindanikat mooringboatpadatiang untukmenguncipergerakan mooringboat"},
+      {"page": 2, "quote": "113 PakaiLifeJacket . . ."},
+      {"page": 3, "quote": "311 Janganberada . . . disekitarareadidepan bolderataudibelakang boldertapiberadadizona"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 1, "quote": "Prosedur yang diperlukan (spt. Operation, Maintenance, Safety, D&C, dll.): GPTW. SOP"},
+      {"page": 6, "quote": "1.Crew Patuh Terhadap “TENET OPERATION CPI”untuk setiap pekerjaan dalam Fasilitas"},
+      {"page": 6, "quote": "7. Crew yang sudah terlatih"}
+    ],
+    "tanggap_darurat": [
+      {"page": 1, "quote": "Dalam keadaan Darurat"},
+      {"page": 1, "quote": "Emergency Responder:"},
+      {"page": 1, "quote": "0800 1800 123"},
+      {"page": 6, "quote": "kondisi iklim yang tidak bagus, APD yang tidak berfungsi,kondisi perlatan/perkakas yang tidak layak, kondisi badan tidak fit, perobahan tempat dan jenis pekerjaan yang"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/7 elemen (templat Upstream Gas JSA): lokasi OIL WHARF, organisasi PT Dian Bahari Sejati, deskripsi tugas pemasangan oil boom (tanggal kosong, nomor PPHA/PTW kosong); 6 langkah kerja; informasi bahaya; safeguard/mitigasi; APD yang diperlukan; Company Rep, Contractor Rep dan kolom pekerja yang bertanggung jawab atas safeguard; pernyataan anggota tim dan persetujuan Person Managing Control of Work dengan kolom nama/tanda tangan (kosong, dihitung ada).",
+    "identifikasi_bahaya_risiko": "Bahaya spesifik dan relevan (crew jatuh ke laut akibat gerakan mooring boat, tangan terluka tali/besi tiang, propeller menggulung tali, tali putus melenting, risiko biologis housekeeping) dengan klasifikasi jenis bahaya (MOTION/MECHANICAL/BIOLOGICAL). Namun butir langkah 1, 4, 5 berulang, dan tidak ada penilaian tingkat risiko atau risiko sisa. Anchor 50.",
+    "pengendalian_risiko_apd": "Safeguard spesifik dan dapat dilaksanakan untuk tiap langkah: posisi dan ikat mooring boat ke tiang, teman pendamping, life jacket, sarung tangan, gulungan tali tidak dijatuhkan ke air, sinkronisasi komunikasi dengan juru mudi, zona aman jauh dari bolder (line of fire). Ada rujukan GPTW/SOP dan kolom PPHA/PTW serta stop work authority. Namun kontrol per bahaya ringkas, beberapa generik ('harus ada teman pendamping'), dan APD per bahaya terbatas pada life jacket/sarung tangan. Ragu 75 vs 100; dipilih 75.",
+    "kepatuhan_regulasi_standar": "Tidak ada regulasi atau standar nasional/internasional dengan nomor. Hanya rujukan sistem/standar klien yang disebut nama (GPTW, PPHA, HAZID Tool, 'TENET OPERATION CPI') dan persyaratan personel umum ('Crew yang sudah terlatih'), tanpa sertifikasi spesifik. Anchor 50.",
+    "tanggap_darurat": "Ada kontak darurat (Company Rep, Contractor Rep, Emergency Responder dengan nomor telepon) dan kondisi stop work authority (iklim buruk, APD tidak berfungsi, peralatan tidak layak, badan tidak fit). Tidak ada prosedur darurat untuk skenario man overboard atau tali putus, titik kumpul, atau rescue plan. Anchor 50."
+  },
+  "text_quality": "baik",
+  "overall_note": "JSA templat operator migas yang terisi dengan bahaya dan safeguard spesifik untuk pekerjaan di atas air, tetapi tanpa penilaian tingkat risiko, rujukan regulasi hanya sistem klien, dan tanggap darurat berupa kontak dan stop work tanpa prosedur. Teks ekstraksi kehilangan banyak spasi tetapi terbaca."
+}

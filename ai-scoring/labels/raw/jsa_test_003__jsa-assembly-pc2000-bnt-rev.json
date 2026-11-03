@@ -1,0 +1,61 @@
+{
+  "file_name": "jsa_test_003__jsa-assembly-pc2000-bnt-rev.pdf",
+  "category": "jsa",
+  "rubric_version": "v1",
+  "labeler": "claude-sonnet-subagent",
+  "scores": {
+    "kelengkapan_dokumen": 100,
+    "identifikasi_bahaya_risiko": 50,
+    "pengendalian_risiko_apd": 75,
+    "kepatuhan_regulasi_standar": 75,
+    "tanggap_darurat": 25
+  },
+  "elements_found": [
+    "identitas pekerjaan",
+    "urutan langkah kerja",
+    "potensi bahaya per langkah",
+    "pengendalian per bahaya",
+    "APD yang dibutuhkan",
+    "penanggung jawab atau pelaksana pekerjaan",
+    "tanda tangan/persetujuan"
+  ],
+  "elements_missing": [],
+  "evidence": {
+    "kelengkapan_dokumen": [
+      {"page": 2, "quote": "Date : 15 September 2007"},
+      {"page": 2, "quote": "Jenis Pekerjaan : Mounting Boom & Mounting Counterweight"},
+      {"page": 2, "quote": "Pama Bontang / asemmbly area"},
+      {"page": 2, "quote": "Supervisor: USMAN"},
+      {"page": 2, "quote": "Review by Site Manager :"},
+      {"page": 2, "quote": "Approved by Pama Safety Dept :"},
+      {"page": 2, "quote": "Helmet, Safety Shoes, Safety Glasses, Sarung tangan kulit, Rompi"}
+    ],
+    "identifikasi_bahaya_risiko": [
+      {"page": 2, "quote": "Terkena pecahan hammer"},
+      {"page": 11, "quote": "Terpapar tekanan oli"}
+    ],
+    "pengendalian_risiko_apd": [
+      {"page": 1, "quote": "Pasang sackle 25 ton pada posisi 4x lifting area dan hindarkan tangan dari titik jepit"},
+      {"page": 1, "quote": "Ikuti satu komando (Operator hanya mendengar aba aba dari satu orang)"},
+      {"page": 9, "quote": "Mekanikharuspakaisafetyharnessbekerjadiketinggiandiatas2meter"},
+      {"page": 11, "quote": "Pastikan starting system & lock out system sudah berfungsi baik"}
+    ],
+    "kepatuhan_regulasi_standar": [
+      {"page": 1, "quote": "Operator crane harus mempunyai simper"},
+      {"page": 11, "quote": "Unit di hidupkan oleh mekanik yang berpengalaman dan memiliki outority"},
+      {"page": 2, "quote": "Ikuti Prosedure Manual Lifting"}
+    ],
+    "tanggap_darurat": [
+      {"page": 11, "quote": "Siapkan APAR di dekat engine"}
+    ]
+  },
+  "notes": {
+    "kelengkapan_dokumen": "7/7. Kumpulan 7 lembar JSA perakitan PC2000 dengan nomor dokumen, tanggal (15 September 2007), nama pekerjaan, lokasi Pama Bontang/assembly area, urutan langkah, bahaya, tindakan/prosedur, daftar APD, Supervisor dan pekerja (Mekanik, Helper), serta kolom Analysis by, Review by Site Manager, dan Approved by Pama Safety Dept (kolom tanda tangan tersedia). Lembar pertama tanggalnya masih kosong tetapi lembar lain lengkap.",
+    "identifikasi_bahaya_risiko": "Bahaya per langkah cukup spesifik untuk pekerjaan lifting dan perakitan (tertimpa, terjepit, tertabrak, terjatuh, pecahan hammer, panas, bising, tekanan oli, sesak napas), namun berupa daftar bahaya berulang (tertimpa/terjepit/terbentur) dan tidak ada penilaian tingkat risiko sama sekali, tidak ada risiko sisa. Anchor 50.",
+    "pengendalian_risiko_apd": "Pengendalian umumnya spesifik dan dapat dilaksanakan: demarkasi area swing crane, simper operator, shackle 25 ton di 4 titik angkat, satu komando, area bawah beban bebas orang, batas angkat manual 15 kg, safety harness di atas 2 m, tiga tumpuan di tangga, lock out system, APAR dekat engine, masker filter carbon. Daftar APD di header spesifik, tetapi banyak baris hanya 'Gunakan PPE, sarung tangan, kacamata' (generik). Tidak ada PTW formal. Anchor 75.",
+    "kepatuhan_regulasi_standar": "Tidak ada rujukan regulasi bernomor. Persyaratan kompetensi spesifik: operator crane dan Manitou wajib punya simper/license, mekanik berpengalaman dan berwenang untuk menghidupkan unit, Prosedur Manual Lifting dan Prosedur Pengoperasian Crane (prosedur internal disebut nama saja). Anchor 75.",
+    "tanggap_darurat": "Hanya disinggung sekilas lewat 'Siapkan APAR di dekat engine' dan 'Siapkan tempat oil tumpahan'. Tidak ada kontak darurat, titik kumpul, atau rencana penyelamatan untuk kerja ketinggian. Anchor 25."
+  },
+  "text_quality": "sebagian rusak",
+  "overall_note": "JSA perakitan PC2000 dengan pengendalian lifting yang cukup spesifik dan persyaratan simper, tetapi tanpa penilaian risiko dan tanggap darurat hanya APAR. Halaman 3 sampai 5 hanya sisa potongan kolom tabel dari halaman PDF yang terpisah."
+}
