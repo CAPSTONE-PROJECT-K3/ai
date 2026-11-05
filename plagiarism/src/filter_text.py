@@ -2,8 +2,8 @@ from pathlib import Path
 import json
 import re
 
-INPUT_FILE = Path("data/processed/documents_clean.json")
-OUTPUT_FILE = Path("data/processed/documents_filtered.json")
+INPUT_FILE = Path("plagiarism/data/processed/documents_clean.json")
+OUTPUT_FILE = Path("plagiarism/data/processed/documents_filtered.json")
 
 DISCLAIMER_PATTERNS = [
     r"in preparing any country program or strategy",

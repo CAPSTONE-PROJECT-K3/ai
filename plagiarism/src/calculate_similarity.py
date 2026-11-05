@@ -4,8 +4,8 @@ import numpy as np
 from sklearn.metrics.pairwise import cosine_similarity
 
 
-INPUT_FILE = Path("data/processed/embeddings.json")
-OUTPUT_FILE = Path("data/processed/similarity_checks.json")
+INPUT_FILE = Path("plagiarism/data/processed/embeddings.json")
+OUTPUT_FILE = Path("plagiarism/data/processed/similarity_checks.json")
 
 LOW_THRESHOLD = 0.50
 HIGH_THRESHOLD = 0.75
@@ -18,6 +18,68 @@ def get_risk_flag(score):
         return "MEDIUM"
     else:
         return "LOW"
+
+def compare_embeddings(chunks_a, chunks_b):
+
+    if not chunks_a or not chunks_b:
+        return []
+
+    embeddings_a = np.array([
+        item["embedding"]
+        for item in chunks_a
+    ])
+
+    embeddings_b = np.array([
+        item["embedding"]
+        for item in chunks_b
+    ])
+
+    print()
+    print("Menghitung cosine similarity...")
+
+    similarity_matrix = cosine_similarity(
+        embeddings_a,
+        embeddings_b
+    )
+
+    results = []
+
+    for i, current_item in enumerate(chunks_a):
+
+        best_score = -1.0
+        best_match_index = None
+
+        for j, score in enumerate(similarity_matrix[i]):
+
+            if score > best_score:
+                best_score = float(score)
+                best_match_index = j
+
+        if best_match_index is not None:
+            matched_item = chunks_b[best_match_index]
+
+            risk_flag = get_risk_flag(best_score)
+
+            result = {
+                "chunk_id": current_item["chunk_id"],
+                "document_id": current_item["document_id"],
+                "document_type": current_item["document_type"],
+                "page": current_item["page"],
+                "text": current_item["text"],
+
+                "matched_chunk_id": matched_item["chunk_id"],
+                "matched_document_id": matched_item["document_id"],
+                "matched_document_type": matched_item["document_type"],
+                "matched_page": matched_item["page"],
+                "matched_text": matched_item["text"],
+
+                "similarity_score": round(best_score, 6),
+                "risk_flag": risk_flag
+            }
+
+            results.append(result)
+
+    return results
 
 
 def main():
@@ -52,6 +114,9 @@ def main():
         for j, score in enumerate(similarity_matrix[i]):
 
             if i == j:
+                continue
+
+            if current_item["document_id"] == data[j]["document_id"]:
                 continue
 
             if score > best_score:

@@ -3,8 +3,8 @@ from pypdf import PdfReader
 import json
 
 
-INPUT_DIR = Path("data/raw")
-OUTPUT_FILE = Path("data/processed/documents.json")
+INPUT_DIR = Path("plagiarism/data/raw")
+OUTPUT_FILE = Path("plagiarism/data/processed/documents.json")
 
 
 def extract_pdf_text(pdf_path):

@@ -1,0 +1,423 @@
+{
+  "candidate_document": "HSEPlanPTANSTEK(1).pdf",
+  "total_candidate_chunks": 72,
+  "total_reference_documents": 5,
+  "total_reference_chunks": 3280,
+  "indication_threshold": 0.8,
+  "llm_threshold": 0.7,
+  "similarity_score": 0.0,
+  "indicated_chunk_count": 0,
+  "indicated_sections": [],
+  "matched_documents": [
+    {
+      "document_id": "Dokumen-Contoh-HSE-PLAN",
+      "matched_chunk_count": 56,
+      "indicated_chunk_count": 0,
+      "average_similarity": 0.688288
+    },
+    {
+      "document_id": "ADB-50182-001_udZaryl",
+      "matched_chunk_count": 16,
+      "indicated_chunk_count": 0,
+      "average_similarity": 0.702537
+    }
+  ],
+  "llm_analysis": [
+    {
+      "chunk_id": "HSEPlanPTANSTEK(1)_0001",
+      "matched_chunk_id": "Dokumen-Contoh-HSE-PLAN_0922",
+      "matched_document_id": "Dokumen-Contoh-HSE-PLAN",
+      "similarity_score": 0.723472,
+      "analysis": {
+        "classification": "unrelated",
+        "substantive_similarity": false,
+        "requires_human_review": false,
+        "reason": "Dokumen A hanya memuat judul HSE Plan dan identitas perusahaan/pekerjaan, sedangkan Dokumen B berisi rujukan peraturan ketenagakerjaan. Tidak terdapat kesamaan isi atau redaksi spesifik yang berarti."
+      }
+    },
+    {
+      "chunk_id": "HSEPlanPTANSTEK(1)_0004",
+      "matched_chunk_id": "Dokumen-Contoh-HSE-PLAN_0922",
+      "matched_document_id": "Dokumen-Contoh-HSE-PLAN",
+      "similarity_score": 0.715011,
+      "analysis": {
+        "classification": "unrelated",
+        "substantive_similarity": false,
+        "requires_human_review": false,
+        "reason": "Dokumen A hanya memuat judul HSE Plan dan identitas perusahaan/proyek, sedangkan Dokumen B berisi kutipan dasar peraturan ketenagakerjaan. Tidak terdapat kesamaan isi atau redaksi yang berarti."
+      }
+    },
+    {
+      "chunk_id": "HSEPlanPTANSTEK(1)_0005",
+      "matched_chunk_id": "ADB-50182-001_udZaryl_0420",
+      "matched_document_id": "ADB-50182-001_udZaryl",
+      "similarity_score": 0.722727,
+      "analysis": {
+        "classification": "common_hse_content",
+        "substantive_similarity": false,
+        "requires_human_review": false,
+        "reason": "Kesamaan hanya terdapat pada istilah umum dan judul dokumen \"HSE Plan\" serta penyebutan Indonesia. Tidak ada kesamaan redaksi, struktur, atau isi teknis yang spesifik."
+      }
+    },
+    {
+      "chunk_id": "HSEPlanPTANSTEK(1)_0006",
+      "matched_chunk_id": "Dokumen-Contoh-HSE-PLAN_1167",
+      "matched_document_id": "Dokumen-Contoh-HSE-PLAN",
+      "similarity_score": 0.730514,
+      "analysis": {
+        "classification": "unrelated",
+        "substantive_similarity": false,
+        "requires_human_review": false,
+        "reason": "Dokumen A berisi profil umum perusahaan dan komitmen layanan, sedangkan Dokumen B membahas mobilisasi, pengawasan, dan orientasi K3. Tidak terdapat kesamaan isi, struktur, atau redaksi spesifik yang berarti."
+      }
+    },
+    {
+      "chunk_id": "HSEPlanPTANSTEK(1)_0008",
+      "matched_chunk_id": "Dokumen-Contoh-HSE-PLAN_0688",
+      "matched_document_id": "Dokumen-Contoh-HSE-PLAN",
+      "similarity_score": 0.711974,
+      "analysis": {
+        "classification": "unrelated",
+        "substantive_similarity": false,
+        "requires_human_review": false,
+        "reason": "Dokumen A membahas kewajiban kepatuhan dan ruang lingkup proyek perbaikan, sedangkan Dokumen B berisi definisi pelaksana pekerjaan, vendor, dan manufaktur. Kesamaan hanya pada istilah umum terkait perusahaan dan kontraktor."
+      }
+    },
+    {
+      "chunk_id": "HSEPlanPTANSTEK(1)_0009",
+      "matched_chunk_id": "Dokumen-Contoh-HSE-PLAN_1164",
+      "matched_document_id": "Dokumen-Contoh-HSE-PLAN",
+      "similarity_score": 0.757405,
+      "analysis": {
+        "classification": "common_hse_content",
+        "substantive_similarity": false,
+        "requires_human_review": false,
+        "reason": "Kedua teks sama-sama membahas tanggung jawab kontraktor dan aspek keselamatan dan kesehatan kerja, tetapi fokusnya berbeda. Dokumen A membahas tanggung jawab pencegahan kecelakaan dan penyakit akibat kerja pada pekerjaan tertentu, sedangkan Dokumen B membahas pelatihan, briefing bahaya, APD, P3K, pemadaman kebakaran, dan penilaian risiko. Tidak terdapat kesamaan redaksi atau struktur yang cukup spesifik untuk menunjukkan penyalinan langsung."
+      }
+    },
+    {
+      "chunk_id": "HSEPlanPTANSTEK(1)_0012",
+      "matched_chunk_id": "ADB-50182-001_udZaryl_0420",
+      "matched_document_id": "ADB-50182-001_udZaryl",
+      "similarity_score": 0.719229,
+      "analysis": {
+        "classification": "common_hse_content",
+        "substantive_similarity": false,
+        "requires_human_review": false,
+        "reason": "Kemiripan hanya pada istilah umum dan judul dokumen HSE, seperti 'HSE Plan', 'Indonesia', serta elemen administratif. Tidak terdapat kesamaan redaksi atau isi spesifik yang menunjukkan penyalinan langsung."
+      }
+    },
+    {
+      "chunk_id": "HSEPlanPTANSTEK(1)_0013",
+      "matched_chunk_id": "Dokumen-Contoh-HSE-PLAN_1001",
+      "matched_document_id": "Dokumen-Contoh-HSE-PLAN",
+      "similarity_score": 0.722156,
+      "analysis": {
+        "classification": "unrelated",
+        "substantive_similarity": false,
+        "requires_human_review": false,
+        "reason": "Dokumen A membahas kepatuhan terhadap peraturan dan penerapan prinsip PDCA, sedangkan Dokumen B membahas spesifikasi kendaraan serta kewajiban SIM bagi pengemudi. Kesamaan hanya berupa istilah umum terkait persyaratan dan peraturan, tanpa kesamaan isi atau redaksi yang spesifik."
+      }
+    },
+    {
+      "chunk_id": "HSEPlanPTANSTEK(1)_0014",
+      "matched_chunk_id": "Dokumen-Contoh-HSE-PLAN_0688",
+      "matched_document_id": "Dokumen-Contoh-HSE-PLAN",
+      "similarity_score": 0.701649,
+      "analysis": {
+        "classification": "unrelated",
+        "substantive_similarity": false,
+        "requires_human_review": false,
+        "reason": "Dokumen A membahas tujuan dan kebijakan K3L proyek, sedangkan Dokumen B berisi definisi pelaksana pekerjaan, vendor/subkontraktor, dan manufaktur. Tidak terdapat kesamaan isi, struktur, atau redaksi yang substantif."
+      }
+    },
+    {
+      "chunk_id": "HSEPlanPTANSTEK(1)_0021",
+      "matched_chunk_id": "Dokumen-Contoh-HSE-PLAN_0719",
+      "matched_document_id": "Dokumen-Contoh-HSE-PLAN",
+      "similarity_score": 0.756905,
+      "analysis": {
+        "classification": "common_hse_content",
+        "substantive_similarity": false,
+        "requires_human_review": false,
+        "reason": "Keduanya membahas tugas dan tanggung jawab personel proyek terkait koordinasi, pelaporan, dan penerapan HSE, tetapi redaksi, struktur, jabatan, dan rincian tugas berbeda. Kesamaan tersebut merupakan konten umum dalam HSE Plan."
+      }
+    },
+    {
+      "chunk_id": "HSEPlanPTANSTEK(1)_0024",
+      "matched_chunk_id": "Dokumen-Contoh-HSE-PLAN_0779",
+      "matched_document_id": "Dokumen-Contoh-HSE-PLAN",
+      "similarity_score": 0.754455,
+      "analysis": {
+        "classification": "common_hse_content",
+        "substantive_similarity": false,
+        "requires_human_review": false,
+        "reason": "Kedua teks membahas penilaian risiko dan identifikasi bahaya, yang merupakan topik serta tahapan umum dalam dokumen HSE/K3. Tidak terdapat kesamaan redaksi spesifik atau struktur kalimat yang menunjukkan penyalinan langsung."
+      }
+    },
+    {
+      "chunk_id": "HSEPlanPTANSTEK(1)_0025",
+      "matched_chunk_id": "ADB-50182-001_udZaryl_0382",
+      "matched_document_id": "ADB-50182-001_udZaryl",
+      "similarity_score": 0.764461,
+      "analysis": {
+        "classification": "common_hse_content",
+        "substantive_similarity": false,
+        "requires_human_review": false,
+        "reason": "Kesamaan terbatas pada praktik umum HSE/K3, yaitu penyusunan JSA sebelum pekerjaan dan keterkaitannya dengan izin kerja. Tidak terdapat kesamaan redaksi atau struktur yang cukup spesifik untuk mengindikasikan penyalinan langsung."
+      }
+    },
+    {
+      "chunk_id": "HSEPlanPTANSTEK(1)_0028",
+      "matched_chunk_id": "ADB-50182-001_udZaryl_0420",
+      "matched_document_id": "ADB-50182-001_udZaryl",
+      "similarity_score": 0.727664,
+      "analysis": {
+        "classification": "common_hse_content",
+        "substantive_similarity": false,
+        "requires_human_review": false,
+        "reason": "Kesamaan hanya pada istilah umum dan identitas dokumen HSE, seperti nama Indonesia serta judul HSE Plan. Tidak terdapat kesamaan isi, redaksi spesifik, atau struktur substantif yang menunjukkan penyalinan langsung."
+      }
+    },
+    {
+      "chunk_id": "HSEPlanPTANSTEK(1)_0034",
+      "matched_chunk_id": "ADB-50182-001_udZaryl_0420",
+      "matched_document_id": "ADB-50182-001_udZaryl",
+      "similarity_score": 0.729809,
+      "analysis": {
+        "classification": "common_hse_content",
+        "substantive_similarity": false,
+        "requires_human_review": false,
+        "reason": "Kesamaan hanya berupa istilah umum pada judul dokumen, yaitu HSE Plan, serta kata Indonesia. Tidak terdapat kesamaan isi, redaksi spesifik, atau struktur substantif yang menunjukkan penyalinan langsung."
+      }
+    },
+    {
+      "chunk_id": "HSEPlanPTANSTEK(1)_0035",
+      "matched_chunk_id": "Dokumen-Contoh-HSE-PLAN_1164",
+      "matched_document_id": "Dokumen-Contoh-HSE-PLAN",
+      "similarity_score": 0.782467,
+      "analysis": {
+        "classification": "common_hse_content",
+        "substantive_similarity": false,
+        "requires_human_review": false,
+        "reason": "Kedua teks membahas kompetensi atau pengetahuan personel terkait K3, tetapi fokus, rincian, dan redaksinya berbeda. Kesamaan hanya berupa topik umum dalam dokumen HSE/K3."
+      }
+    },
+    {
+      "chunk_id": "HSEPlanPTANSTEK(1)_0036",
+      "matched_chunk_id": "Dokumen-Contoh-HSE-PLAN_1164",
+      "matched_document_id": "Dokumen-Contoh-HSE-PLAN",
+      "similarity_score": 0.768739,
+      "analysis": {
+        "classification": "common_hse_content",
+        "substantive_similarity": false,
+        "requires_human_review": false,
+        "reason": "Kedua teks sama-sama membahas kompetensi atau pengetahuan personel dalam konteks K3, tetapi fokus dan redaksinya berbeda. Dokumen A membahas kompetensi pengawas teknik dan alokasi pekerja konstruksi, sedangkan Dokumen B membahas pelatihan K3, briefing bahaya, serta pengetahuan petugas keselamatan. Kesamaan hanya pada tema umum pengelolaan kompetensi HSE/K3."
+      }
+    },
+    {
+      "chunk_id": "HSEPlanPTANSTEK(1)_0037",
+      "matched_chunk_id": "Dokumen-Contoh-HSE-PLAN_1164",
+      "matched_document_id": "Dokumen-Contoh-HSE-PLAN",
+      "similarity_score": 0.764516,
+      "analysis": {
+        "classification": "common_hse_content",
+        "substantive_similarity": false,
+        "requires_human_review": false,
+        "reason": "Kedua teks hanya berkaitan secara umum dengan kompetensi atau pengetahuan personel K3. Dokumen A merujuk kompetensi Pengawas K3 dan lampiran, sedangkan Dokumen B membahas pelatihan serta pengetahuan minimum petugas keselamatan. Tidak terdapat kesamaan redaksi, struktur, atau rincian isi yang spesifik."
+      }
+    },
+    {
+      "chunk_id": "HSEPlanPTANSTEK(1)_0038",
+      "matched_chunk_id": "Dokumen-Contoh-HSE-PLAN_1126",
+      "matched_document_id": "Dokumen-Contoh-HSE-PLAN",
+      "similarity_score": 0.734559,
+      "analysis": {
+        "classification": "unrelated",
+        "substantive_similarity": false,
+        "requires_human_review": false,
+        "reason": "Dokumen A membahas kompetensi dan asal tenaga kerja proyek, sedangkan Dokumen B membahas pengembangan daftar periksa serta tujuan pedoman peningkatan kinerja K3. Tidak terdapat kesamaan isi atau redaksi yang spesifik; kemiripan skor kemungkinan berasal dari istilah umum dalam konteks proyek dan K3."
+      }
+    },
+    {
+      "chunk_id": "HSEPlanPTANSTEK(1)_0041",
+      "matched_chunk_id": "Dokumen-Contoh-HSE-PLAN_0734",
+      "matched_document_id": "Dokumen-Contoh-HSE-PLAN",
+      "similarity_score": 0.751947,
+      "analysis": {
+        "classification": "common_hse_content",
+        "substantive_similarity": false,
+        "requires_human_review": false,
+        "reason": "Kedua teks hanya membahas pelatihan sebagai unsur umum dalam dokumen HSE/K3. Dokumen A berfokus pada lokasi dan penyedia pelatihan, sedangkan Dokumen B menjelaskan program pelatihan berdasarkan tuntutan pekerjaan dan potensi bahaya; tidak terdapat kesamaan redaksi atau struktur yang spesifik."
+      }
+    },
+    {
+      "chunk_id": "HSEPlanPTANSTEK(1)_0044",
+      "matched_chunk_id": "Dokumen-Contoh-HSE-PLAN_1068",
+      "matched_document_id": "Dokumen-Contoh-HSE-PLAN",
+      "similarity_score": 0.72923,
+      "analysis": {
+        "classification": "common_hse_content",
+        "substantive_similarity": false,
+        "requires_human_review": false,
+        "reason": "Kesamaan terbatas pada topik dan istilah umum HSE/K3 mengenai rencana serta tim tanggap darurat. Dokumen A memuat daftar potensi keadaan darurat dan prosedur jatuh dari ketinggian, sedangkan Dokumen B berisi struktur kesiapsiagaan, tim, evakuasi medis, rumah sakit, dan kontak darurat. Tidak terdapat kesamaan redaksi atau struktur spesifik yang menunjukkan penyalinan langsung."
+      }
+    },
+    {
+      "chunk_id": "HSEPlanPTANSTEK(1)_0046",
+      "matched_chunk_id": "ADB-50182-001_udZaryl_0420",
+      "matched_document_id": "ADB-50182-001_udZaryl",
+      "similarity_score": 0.718399,
+      "analysis": {
+        "classification": "common_hse_content",
+        "substantive_similarity": false,
+        "requires_human_review": false,
+        "reason": "Kesamaan hanya pada istilah umum seperti nama Indonesia dan judul HSE Plan. Selebihnya, Dokumen A berisi identitas perusahaan, tanggal, dan revisi, sedangkan Dokumen B memuat identitas proyek serta butir total tenaga kerja; tidak ada redaksi spesifik atau isi substantif yang sama."
+      }
+    },
+    {
+      "chunk_id": "HSEPlanPTANSTEK(1)_0048",
+      "matched_chunk_id": "Dokumen-Contoh-HSE-PLAN_0922",
+      "matched_document_id": "Dokumen-Contoh-HSE-PLAN",
+      "similarity_score": 0.7569,
+      "analysis": {
+        "classification": "unrelated",
+        "substantive_similarity": false,
+        "requires_human_review": false,
+        "reason": "Dokumen A membahas kartu peserta karyawan dan sertifikat BPJS Ketenagakerjaan, sedangkan Dokumen B memuat rujukan peraturan tentang pelayanan kesehatan tenaga kerja. Tidak terdapat kesamaan isi atau redaksi yang substantif."
+      }
+    },
+    {
+      "chunk_id": "HSEPlanPTANSTEK(1)_0049",
+      "matched_chunk_id": "ADB-50182-001_udZaryl_0420",
+      "matched_document_id": "ADB-50182-001_udZaryl",
+      "similarity_score": 0.716071,
+      "analysis": {
+        "classification": "unrelated",
+        "substantive_similarity": false,
+        "requires_human_review": false,
+        "reason": "Kesamaan hanya pada istilah umum seperti Indonesia dan HSE Plan. Dokumen A membahas kartu BPJS Ketenagakerjaan serta lampiran kontak darurat, sedangkan Dokumen B memuat identitas proyek dan bagian total tenaga kerja; tidak ada kesamaan isi atau redaksi yang spesifik."
+      }
+    },
+    {
+      "chunk_id": "HSEPlanPTANSTEK(1)_0051",
+      "matched_chunk_id": "ADB-50182-001_udZaryl_0420",
+      "matched_document_id": "ADB-50182-001_udZaryl",
+      "similarity_score": 0.726774,
+      "analysis": {
+        "classification": "unrelated",
+        "substantive_similarity": false,
+        "requires_human_review": false,
+        "reason": "Dokumen A membahas inspeksi dan kelayakan peralatan kerja, sedangkan Dokumen B hanya memuat identitas HSE Plan serta butir total tenaga kerja. Kesamaan terbatas pada istilah umum seperti HSE Plan, Indonesia, dan Project, tanpa kesamaan isi atau redaksi yang spesifik."
+      }
+    },
+    {
+      "chunk_id": "HSEPlanPTANSTEK(1)_0052",
+      "matched_chunk_id": "Dokumen-Contoh-HSE-PLAN_1001",
+      "matched_document_id": "Dokumen-Contoh-HSE-PLAN",
+      "similarity_score": 0.741029,
+      "analysis": {
+        "classification": "common_hse_content",
+        "substantive_similarity": false,
+        "requires_human_review": false,
+        "reason": "Kedua teks hanya sama-sama membahas kepatuhan peralatan terhadap persyaratan yang berlaku, yang merupakan topik umum dalam dokumen HSE/K3. Dokumen A berfokus pada sertifikasi alat, sedangkan Dokumen B membahas spesifikasi peralatan kendaraan dan SIM pengemudi; tidak terdapat kesamaan redaksi atau struktur yang spesifik."
+      }
+    },
+    {
+      "chunk_id": "HSEPlanPTANSTEK(1)_0053",
+      "matched_chunk_id": "Dokumen-Contoh-HSE-PLAN_1001",
+      "matched_document_id": "Dokumen-Contoh-HSE-PLAN",
+      "similarity_score": 0.782671,
+      "analysis": {
+        "classification": "common_hse_content",
+        "substantive_similarity": false,
+        "requires_human_review": false,
+        "reason": "Kesamaan hanya pada topik umum HSE/K3 mengenai kelayakan dan persyaratan peralatan. Dokumen A membahas inspeksi peralatan kerja, sedangkan Dokumen B membahas spesifikasi kendaraan dan SIM pengemudi; tidak terdapat kesamaan redaksi atau struktur yang spesifik."
+      }
+    },
+    {
+      "chunk_id": "HSEPlanPTANSTEK(1)_0054",
+      "matched_chunk_id": "Dokumen-Contoh-HSE-PLAN_1001",
+      "matched_document_id": "Dokumen-Contoh-HSE-PLAN",
+      "similarity_score": 0.780083,
+      "analysis": {
+        "classification": "common_hse_content",
+        "substantive_similarity": false,
+        "requires_human_review": false,
+        "reason": "Kedua teks hanya sama-sama membahas peralatan yang harus memenuhi persyaratan. Dokumen A mengatur penggantian peralatan dan persetujuan pemberi kerja, sedangkan Dokumen B membahas spesifikasi peralatan kendaraan serta SIM pengemudi. Tidak terdapat kesamaan redaksi atau struktur yang spesifik."
+      }
+    },
+    {
+      "chunk_id": "HSEPlanPTANSTEK(1)_0057",
+      "matched_chunk_id": "Dokumen-Contoh-HSE-PLAN_0965",
+      "matched_document_id": "Dokumen-Contoh-HSE-PLAN",
+      "similarity_score": 0.759885,
+      "analysis": {
+        "classification": "common_hse_content",
+        "substantive_similarity": false,
+        "requires_human_review": false,
+        "reason": "Kedua teks sama-sama membahas Alat Pelindung Diri (APD), tetapi dengan fokus berbeda: Dokumen A mengatur penyediaan dan penggantian APD, sedangkan Dokumen B membahas kurangnya pemahaman, analisis kebutuhan, dan anggaran APD. Kesamaan terutama berasal dari istilah dan topik HSE/K3 yang umum, tanpa redaksi atau struktur spesifik yang sama."
+      }
+    },
+    {
+      "chunk_id": "HSEPlanPTANSTEK(1)_0063",
+      "matched_chunk_id": "Dokumen-Contoh-HSE-PLAN_1039",
+      "matched_document_id": "Dokumen-Contoh-HSE-PLAN",
+      "similarity_score": 0.719861,
+      "analysis": {
+        "classification": "unrelated",
+        "substantive_similarity": false,
+        "requires_human_review": false,
+        "reason": "Dokumen A membahas pengelolaan limbah dan kewajiban pemeriksaan kesehatan personel, sedangkan Dokumen B berisi langkah pemeriksaan keselamatan kendaraan sebelum digunakan. Tidak terdapat kesamaan isi, redaksi, atau struktur yang substantif."
+      }
+    },
+    {
+      "chunk_id": "HSEPlanPTANSTEK(1)_0064",
+      "matched_chunk_id": "Dokumen-Contoh-HSE-PLAN_0915",
+      "matched_document_id": "Dokumen-Contoh-HSE-PLAN",
+      "similarity_score": 0.718839,
+      "analysis": {
+        "classification": "common_hse_content",
+        "substantive_similarity": false,
+        "requires_human_review": false,
+        "reason": "Kedua teks hanya membahas topik umum pelayanan dan pemeriksaan kesehatan tenaga kerja dalam konteks K3. Dokumen A memuat kewajiban pemeriksaan tahunan dan pelaporan hasil, sedangkan Dokumen B membahas pembinaan, pengawasan, serta pencegahan penyakit berdasarkan peraturan. Tidak terdapat kesamaan redaksi atau struktur yang spesifik."
+      }
+    },
+    {
+      "chunk_id": "HSEPlanPTANSTEK(1)_0067",
+      "matched_chunk_id": "Dokumen-Contoh-HSE-PLAN_1047",
+      "matched_document_id": "Dokumen-Contoh-HSE-PLAN",
+      "similarity_score": 0.763421,
+      "analysis": {
+        "classification": "common_hse_content",
+        "substantive_similarity": false,
+        "requires_human_review": false,
+        "reason": "Kedua teks sama-sama membahas kelayakan dan standar keselamatan kendaraan dalam konteks HSE/K3, tetapi tidak memiliki kesamaan redaksi atau struktur yang spesifik. Topik pemeriksaan dan keselamatan sarana transportasi merupakan materi umum dalam dokumen HSE Plan."
+      }
+    },
+    {
+      "chunk_id": "HSEPlanPTANSTEK(1)_0068",
+      "matched_chunk_id": "ADB-50182-001_udZaryl_0420",
+      "matched_document_id": "ADB-50182-001_udZaryl",
+      "similarity_score": 0.731401,
+      "analysis": {
+        "classification": "unrelated",
+        "substantive_similarity": false,
+        "requires_human_review": false,
+        "reason": "Kesamaan hanya pada istilah umum seperti \"Indonesia\" dan \"HSE Plan\". Isi Dokumen A membahas header dokumen serta memasuki wilayah kerja, sedangkan Dokumen B memuat identitas proyek dan total tenaga kerja; tidak ada kesamaan redaksi atau isi yang substantif."
+      }
+    },
+    {
+      "chunk_id": "HSEPlanPTANSTEK(1)_0070",
+      "matched_chunk_id": "Dokumen-Contoh-HSE-PLAN_1006",
+      "matched_document_id": "Dokumen-Contoh-HSE-PLAN",
+      "similarity_score": 0.772371,
+      "analysis": {
+        "classification": "common_hse_content",
+        "substantive_similarity": false,
+        "requires_human_review": false,
+        "reason": "Keduanya membahas keselamatan kendaraan dalam konteks HSE/K3, tetapi fokusnya berbeda: Dokumen A mengatur kelengkapan izin dan dokumen kendaraan/pengemudi, sedangkan Dokumen B mengatur perilaku pengemudi, pelaporan kecelakaan, dan keselamatan penumpang. Tidak terdapat kesamaan redaksi atau struktur yang spesifik."
+      }
+    }
+  ]
+}
