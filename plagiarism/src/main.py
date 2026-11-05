@@ -97,12 +97,14 @@ def plagiarism_check(
     file: UploadFile = File(...),
     plagiarism_check_id: int = Form(...),
     version_id: int = Form(...),
+    authorization: str | None = Header(default=None),
     x_ai_service_secret: str = Header(
         default=None,
         alias="X-AI-Service-Secret"
     )
 ):
-    verify_service_secret(x_ai_service_secret)
+    bearer = authorization[7:] if authorization and authorization.startswith("Bearer ") else None
+    verify_service_secret(x_ai_service_secret or bearer)
 
     if not file.filename or not file.filename.lower().endswith(".pdf"):
         raise HTTPException(
@@ -170,6 +172,7 @@ def plagiarism_check(
             "message": "Pemeriksaan plagiarisme selesai.",
             "data": {
                 "plagiarism_check_id": plagiarism_check_id,
+                "matched_version_id": None,
                 "version_id": version_id,
                 "status": "COMPLETED",
                 "similarity_score": results["similarity_score"],

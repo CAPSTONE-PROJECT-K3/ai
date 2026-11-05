@@ -3,13 +3,10 @@ from pathlib import Path
 import json
 
 
-INPUT_FILE = Path(
-    "plagiarism/data/processed/embeddings.json"
-)
+ROOT = Path(__file__).resolve().parents[1]
+INPUT_FILE = ROOT / "data/processed/embeddings.json"
 
-OUTPUT_FILE = Path(
-    "plagiarism/data/reference_index/reference_embeddings.json"
-)
+OUTPUT_FILE = ROOT / "data/reference_index/reference_embeddings.json"
 
 MODEL_NAME = "all-MiniLM-L6-v2"
 

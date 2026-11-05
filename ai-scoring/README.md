@@ -15,12 +15,12 @@ py -3.12 -m venv .venv
 ```
 
 Salin `.env.example` menjadi `.env`, lalu isi `LLM_API_KEY` (key OpenRouter) dan `AI_SERVICE_SECRET` (string acak,
-nilainya sama dengan `AI_SERVICE_SECRET` di `.env` backend).
+nilainya sama dengan `SCORING_AI_TOKEN` di `.env` backend).
 
 ## Menjalankan layanan
 
 ```bash
-.venv/Scripts/python.exe -m uvicorn app.main:app --port 8001
+.venv/Scripts/python.exe -m uvicorn app.main:app --port 8002
 ```
 
 - `GET /health`: status, model, dan versi prompt.
