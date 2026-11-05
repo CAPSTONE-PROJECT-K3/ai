@@ -10,4 +10,4 @@ venv/
 .vscode/
 .idea/
 
-plagiarism/data/raw/
+data/raw/

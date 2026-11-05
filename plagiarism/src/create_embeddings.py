@@ -10,18 +10,10 @@ OUTPUT_FILE = Path("plagiarism/data/processed/embeddings.json")
 MODEL_NAME = "all-MiniLM-L6-v2"
 
 
-def main():
-
-    print("Membaca chunks...")
-
-    with open(INPUT_FILE, "r", encoding="utf-8") as file:
-        chunks = json.load(file)
-
-    print(f"Jumlah chunk: {len(chunks)}")
+def create_embeddings(chunks):
 
     if not chunks:
-        print("Tidak ada chunk untuk diproses.")
-        return
+        return []
 
     print()
     print(f"Memuat model: {MODEL_NAME}")
@@ -56,6 +48,24 @@ def main():
         }
 
         results.append(result)
+
+    return results
+
+
+def main():
+
+    print("Membaca chunks...")
+
+    with open(INPUT_FILE, "r", encoding="utf-8") as file:
+        chunks = json.load(file)
+
+    print(f"Jumlah chunk: {len(chunks)}")
+
+    if not chunks:
+        print("Tidak ada chunk untuk diproses.")
+        return
+
+    results = create_embeddings(chunks)
 
     OUTPUT_FILE.parent.mkdir(
         parents=True,

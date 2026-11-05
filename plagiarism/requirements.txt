@@ -3,3 +3,8 @@ cryptography
 sentence-transformers
 scikit-learn
 numpy
+openai
+python-dotenv
+fastapi
+uvicorn
+python-multipart
