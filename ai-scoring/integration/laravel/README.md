@@ -128,4 +128,12 @@ Pemetaan ke UI `DetailPenilaianAI.jsx`:
   (100 Sangat Baik, 75 Baik, 50 Cukup, 25 Kurang, 0 Tidak Ada).
 - Temuan dan kutipan bukti ada di `raw_response.llm_output.findings` dan `raw_response.llm_output.criteria[].evidence`
   (butuh `include_raw=1`).
+- Sejak 7 Nov 2026, `note` setiap kriteria di bawah 100 (termasuk skor 75) berisi
+  `"Agar mencapai 100, perbaiki: (1) …; (2) …."`, dan `recommendation` menyebut semua kriteria < 100 beserta
+  potensi kenaikan poinnya. Versi terstruktur ada di `raw_response.improvement_plan[]`
+  (`criterion_id`, `name`, `score`, `weight`, `potential_gain`, `issues[]`, `target`), sudah urut dari dampak
+  terbesar.
+- **Usulan untuk Frontend:** `aiService.js` (`findings`) saat ini hanya memasukkan `risk_flag` selain `NONE`/`LOW`,
+  jadi kriteria bernilai 75 tidak muncul di "Temuan & Anomali Utama AI". Ganti filternya menjadi `item.score < 100`
+  supaya semua kekurangan tampil. Halaman hasil kontraktor (`SubmissionResults`) juga belum menampilkan `details[].note`.
 - Hapus fallback ke data mock saat request gagal. Kalau dibiarkan, UI terlihat berhasil padahal backend mati.

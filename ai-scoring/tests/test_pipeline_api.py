@@ -37,6 +37,54 @@ def test_pipeline_returns_save_ai_draft_payload():
     assert outcome.raw_response["attempts"][0]["errors"] == []
 
 
+def mixed_llm_output() -> str:
+    # Bobot rubrik: 20, 25, 25, 15, 15. Kriteria 4 sengaja tanpa missing_elements.
+    plan = {1: (100, []), 2: (75, ["Penilaian risiko sisa"]), 3: (50, ["APD spesifik per bahaya", "Izin kerja (PTW)."]),
+            4: (75, []), 5: (25, ["Kontak darurat", "Titik kumpul"])}
+    quote = "Gunakan full body harness double lanyard"
+    return json.dumps({
+        "criteria": [
+            {"criterion_id": cid, "score": score, "confidence": 0.8, "justification": f"Penilaian kriteria {cid}",
+             "missing_elements": missing, "evidence": [{"chunk_id": "d1-c001", "quote": quote}]}
+            for cid, (score, missing) in plan.items()
+        ],
+        "summary": "Ringkasan dokumen.",
+        "findings": [],
+    })
+
+
+def test_feedback_covers_every_criterion_below_100_not_only_below_50():
+    criteria = default_criteria()
+    outcome = score_documents([jsa_document()], criteria, FakeLlmClient([mixed_llm_output()]), max_context_tokens=24000)
+    notes = {detail["criterion_id"]: detail["note"] for detail in outcome.result["details"]}
+
+    assert "Agar mencapai 100" not in notes[1]
+    assert notes[2] == "Penilaian kriteria 2. Agar mencapai 100, perbaiki: (1) Penilaian risiko sisa."
+    assert notes[3].endswith("perbaiki: (1) APD spesifik per bahaya; (2) Izin kerja (PTW).")
+    # Skor 75 tanpa missing_elements tetap diberi target dari anchor 100 rubrik.
+    assert notes[4].endswith("penuhi syarat rubrik: " + criteria[3].anchors["100"])
+
+    plan = outcome.raw_response["improvement_plan"]
+    assert [item["criterion_id"] for item in plan] == [3, 5, 2, 4]
+    assert [item["potential_gain"] for item in plan] == [12.5, 11.25, 6.25, 3.75]
+    assert sum(item["potential_gain"] for item in plan) == pytest.approx(100 - outcome.score)
+
+    recommendation = outcome.result["recommendation"]
+    assert "Agar mencapai 100, perbaiki 4 kriteria" in recommendation
+    names = [criteria[cid - 1].name for cid in (3, 5, 2, 4)]
+    assert all(name in recommendation for name in names)
+    assert [recommendation.index(name) for name in names] == sorted(recommendation.index(name) for name in names)
+    assert criteria[0].name + " (skor" not in recommendation
+
+
+def test_recommendation_says_nothing_left_when_all_criteria_are_100():
+    outcome = run(FakeLlmClient([valid_llm_output(score=100)]))
+
+    assert outcome.raw_response["improvement_plan"] == []
+    assert "Semua kriteria sudah bernilai 100." in outcome.result["recommendation"]
+    assert all("Agar mencapai 100" not in detail["note"] for detail in outcome.result["details"])
+
+
 def test_pipeline_retries_with_validation_feedback():
     llm = FakeLlmClient(["bukan json", valid_llm_output()])
     outcome = run(llm)

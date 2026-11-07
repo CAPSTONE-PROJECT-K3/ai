@@ -253,9 +253,16 @@ Konvensi yang sudah diterapkan di `app/scoring/pipeline.py` (beri tahu Backend/F
 - `recommendation_level` dari skor agregat: ≥ 75 `QUALIFIED`, ≥ 50 `CONDITIONAL`, selain itu `REJECTED`. Nilainya
   memakai enum `decisions.decision_status` dan disimpan di `raw_response`.
 - `confidence` = rata-rata keyakinan LLM × rasio kutipan terverifikasi × 0,9 bila konteks dipangkas.
-- `raw_response` berisi `prompt_version`, `provider`, `model`, `llm_output` (termasuk `evidence` dan
-  `findings`), `dropped_evidence`, `context` (token, cakupan, chunk), `attempts` (latensi, usage, error
-  validasi), dan `usage` total.
+- Umpan balik diberikan untuk **setiap kriteria di bawah 100**, bukan hanya yang ≤ 50 (permintaan user 7 Nov
+  2026, supaya kontraktor bisa mengincar nilai 100). `note` = justifikasi + `"Agar mencapai 100, perbaiki: (1) …;
+  (2) …."` dari `missing_elements` LLM. Bila LLM tidak menyebut kekurangan, dipakai anchor 100 rubrik.
+  `recommendation` menyebut semua kriteria < 100, urut dari `potential_gain` terbesar
+  (`bobot × (100 − skor) / 100`, jumlahnya = 100 − skor agregat). Perubahan ini hanya di pipeline, bukan
+  prompt, jadi skor dan metrik v2 tidak berubah.
+- `raw_response` berisi `prompt_version`, `provider`, `model`, `improvement_plan` (daftar terstruktur kriteria
+  < 100: `criterion_id`, `name`, `score`, `weight`, `potential_gain`, `issues`, `target`), `llm_output`
+  (termasuk `evidence` dan `findings`), `dropped_evidence`, `context` (token, cakupan, chunk), `attempts`
+  (latensi, usage, error validasi), dan `usage` total.
 - `model_version` = `"<model-id>+prompt-<versi>"`, misalnya `openai/gpt-6-luna+prompt-v1`.
 
 Alur setelah draft: auditor yang ditugaskan memanggil `PUT /api/evaluations/{id}/approve`, lalu status menjadi
@@ -267,6 +274,13 @@ dengan bobot 0.4.
 ## 7. Celah yang sudah diketahui (cek ulang sebelum mengerjakan)
 
 Daftar ini adalah kondisi kode per 31 Okt 2026. Verifikasi dulu karena bisa sudah berubah.
+
+**Pembaruan 7 Nov 2026 (dari `origin/main` backend dan frontend):** celah 1 sudah ditutup karena backend punya
+`POST /api/submissions/{id}/evaluations/ai` sendiri (`app/Services/AiScoringService.php`,
+`app/Services/Ai/ScoringAiClient.php`, env `SCORING_AI_ENDPOINT`/`SCORING_AI_TOKEN`, port 8002, lihat
+`backend/docs/auto-scoring.md`), jadi patch di `integration/laravel/` tidak dipakai lagi. Celah 2 juga sudah
+ditutup karena `aiService.js` tidak lagi memakai mock. Celah 4 sudah ditutup: backend mengirim PDF versi terbaru
+dari `document_versions`. Celah 3 tertutup sebagian karena frontend sudah memetakan `details[]` ke kartu aspek.
 
 1. **Belum ada endpoint pemicu auto-scoring di backend.** Frontend memanggil `POST /api/ai/evaluate`
    `{ submission_id }` dan `POST /api/submissions/{id}/ai-approval` (`frontend/src/services/aiService.js:124`,
